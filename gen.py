@@ -28,7 +28,7 @@ TOOLS = {
     'elev8or': ('Elev8or', 'DMs', 'Comment-to-DM automation for Instagram.', 'Free plan', '/go/elev8or/', True, '#e8244f', '<b>E</b>'),
 }
 GET = ['The Content Engine skill pack for your Claude, plus a setup guide', 'Weekly scout of winning reels in your niche', 'Hooks and scripts written in your voice', '11 designed reel styles that render to a finished 1080×1920 mp4', 'Captions, music and sound effects, plus your voiceover if you add one', 'Comment-to-DM guide that turns views into sales', 'Bonus: 10 animation prompts']
-SALE = '<span data-after="$29"><s class="was">$190</s> $19</span>'
+SALE = '$19'
 PACKS = [
     ('Content Engine', SALE, 'Claude makes your reels, start to finish.', GET[:-1], GET[-1]),
     ('Ops Engine', 'Soon', 'The boring admin, handled.', ['SOP rewriter: one action per step', 'Quote and invoice drafter', 'Staff training game builder'], ''),
@@ -49,7 +49,7 @@ def page(path, title, desc, body, on=''):
 <meta name="color-scheme" content="dark"><meta name="theme-color" content="#0a0c0d"><link rel="icon" href="/favicon.svg?v=2"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/style.css?v=1122">
 <script src="/build.js"></script></head>
 <body>
-<a class="ann" href="/content-engine/"><span data-after="The Content Engine · &lt;b&gt;$29 one-time, 7-day guarantee&lt;/b&gt;">Black Friday · Content Engine · <b>90% off: <s>$190</s> $19</b> · <span class="cd" data-cd>Ends Sat 28 Nov</span></span> →</a>
+<a class="ann" href="/content-engine/"><span>The Content Engine · <b>$19 one-time, 7-day guarantee</b></span> →</a>
 <nav class="top"><a class="logo" href="/">{LOGO}titoro</a>{nav}<a class="cta" href="/content-engine/">Get the Content Engine</a><div class="menu"><style>.menu{{position:relative;margin-left:4px}}.menu button{{-webkit-appearance:none;appearance:none;background:none;color:inherit;font:inherit;padding:0;cursor:pointer;width:40px;height:40px;border-radius:50%;border:1px solid #8884;display:block;line-height:0;touch-action:manipulation}}.menu button svg{{width:18px;height:18px;pointer-events:none}}.menu>div{{display:none;position:absolute;right:0;top:calc(100% + 14px);min-width:220px;padding:8px;border-radius:18px;background:var(--card);border:1px solid #8883;box-shadow:0 24px 50px -20px #000a;z-index:99}}.menu.open>div{{display:grid}}.menu>div a{{padding:11px 14px;border-radius:12px;font-weight:600;font-size:15px;white-space:nowrap;color:inherit;text-align:left}}.menu>div a:hover{{background:#8882}}@media (max-width:860px){{nav.top .logo{{margin-right:2px}}nav.top a.cta{{padding:9px 11px;font-size:13px}}.menu{{margin-left:0}}.menu button{{width:36px;height:36px}}}}@media (max-width:374px){{nav.top a.cta{{padding:8px 9px;font-size:12px}}nav.top{{padding-left:12px}}}}</style><button type="button" aria-label="Menu" onclick="this.parentNode.classList.toggle('open')"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button><div><a href="/">Home</a><a href="/content-engine/">Content Engine</a><a href="/free/">Free playbooks</a><a href="/engines/">Engines</a><a href="/tools/">Tools I use</a><a href="/fable/">Fable 5.2 setup</a><a href="https://orcaagentics.xyz" target="_blank" rel="noopener">Done-For-You</a><a href="/disclosure/">Disclosure</a></div><script>document.addEventListener("click",function(e){{var m=document.querySelector(".menu");if(m&&!m.contains(e.target))m.classList.remove("open")}})</script></div></nav>
 {body}
 <div class="wrap"><footer data-b="footer">
@@ -175,7 +175,7 @@ FAQ = [('Who is this for?', 'Business owners and creators who want to post reels
        ('Can someone just run it for me?', 'Yes. My agency, orca.agentics, builds and runs the whole system for your business. Packages from $1,200 USD.'),
        ('Is this official Anthropic stuff?', 'No. This is my own system. Not affiliated with or endorsed by Anthropic.')]
 TIERS = [('Free playbooks', '$0', 'Learn the system piece by piece', ['Every playbook from my reels', 'Copy-paste prompts and steps', 'New ones every week'], 'Get the free playbooks', '/free/', ''),
-         ('Content Engine', SALE, '<span data-after="Claude makes your reels">Black Friday · 90% off</span>', GET, 'Get the Content Engine', '/content-engine/', '<span data-cd data-after="">Ends Sat 28 Nov</span> One-time payment · 7-day money-back guarantee'),
+         ('Content Engine', SALE, 'Claude makes your reels', GET, 'Get the Content Engine', '/content-engine/', 'One-time payment · 7-day money-back guarantee'),
          ('Done-For-You', 'from $1,200', 'For established businesses', ['Your content system built for you', 'Reels, DMs and admin running on AI', 'Set up and run by orca.agentics', 'Priced in USD'], 'Apply at orca.agentics', 'https://orcaagentics.xyz', 'orcaagentics.xyz')]
 PRICING = ''.join(f"""<div class="tier{' main' if i == 1 else ''}"><span class="mono">{n}</span><div class="price">{pr}</div><p class="tsub">{sub}</p><ul>{''.join(f'<li>{x}</li>' for x in items)}</ul><a class="btn{'' if i == 1 else ' alt'}" href="{u}"{' target="_blank" rel="noopener"' if u.startswith('http') else ''}>{cta} {ARROW}</a>""" + (f'<span class="mono small">{note}</span>' if note else '') + '</div>' for i, (n, pr, sub, items, cta, u, note) in enumerate(TIERS))
 BUILDER = f"""<div class="builder"><div class="bcol">
@@ -191,20 +191,12 @@ MOTION = """<div class="motion">
 <div class="mk"><div class="mkv dm"><span class="cmt">Add a comment… <b>PYRAMID</b></span><span class="toast">📩 Guide sent</span></div><b>Comment-to-DM ending</b><p>The keyword types itself, then the DM lands.</p></div>
 </div>"""
 home = f"""
-<div class="bfpop" id="bfpop" hidden role="dialog" aria-modal="true" aria-labelledby="bft"><div class="bfbox">
-<button class="bfx" aria-label="Close">×</button>
-<span class="mono bftag">Black Friday · 90% off · <span class="cd" data-cd>Ends Sat 28 Nov</span></span>
-<h3 id="bft">The Content Engine</h3>
-<p class="bfp"><s>$190</s> <b>$19</b> <small>one-time</small></p>
-<ul>{"".join(f"<li>{x}</li>" for x in GET)}</ul>
-<div class="bfc"><a class="btn" href="https://buy.stripe.com/5kQ5kv2V9e970hC4tfg3600">Get the Content Engine {ARROW}</a><a class="btn alt" href="/content-engine/">Find out more</a></div>
-<p class="small">7-day money-back guarantee · Needs a paid Claude plan</p></div></div>
 <header class="wrap hero ctr" data-b="hero">
-  <p class="mono pill2"><span class="dot"></span><span data-after="Content Engine · now live">Black Friday · Content Engine 90% off</span></p>
+  <p class="mono pill2"><span class="dot"></span>Content Engine · now live</p>
   <h1>Turn Claude into your <span class="serif">content team</span>.</h1>
   <p class="sub">The Content Engine gives Claude my exact reel system: winning topics, hooks, scripts, motion-graphic styles, voiceover and captions. Pick a style. Claude makes the reel.</p>
   <div class="ctarow" style="justify-content:center;margin-top:0"><a class="btn xl" href="/content-engine/">Get the Content Engine {ARROW}</a><a class="btn alt" href="/free/">Get the free playbooks</a></div>
-  <p class="mono note">Runs on your own Claude · <span data-after="$29 one-time"><s>$190</s> $19 for Black Friday</span></p>
+  <p class="mono note">Runs on your own Claude · $19 one-time</p>
   <div class="show">
     <div class="laptop"><div class="lscreen"><iframe data-src="/build/?embed" title="12 AI agents building titoro.xyz" loading="lazy" tabindex="-1"></iframe><span class="lcap mono">● Live · 12 agents building this site</span></div><div class="lbase"></div></div>
     <div class="sw sp1">{sphone(STYLES[0][2])}<span class="bt mono">orca.agentics</span></div><div class="sw sp2">{sphone(STYLES[1][2])}<span class="bt mono">Animas</span></div>
@@ -334,7 +326,7 @@ for p in POSTS:
 ''', 'free')
 
 # ---------- packs ----------
-pcs = ''.join(f'''<div class="pk{" main" if i == 0 else ""}"><span class="mono soon">{"Available now" if i == 0 else "Coming soon"}</span><h3>{n}</h3><p>{d}</p>''' + ('<a class="btn" href="/content-engine/" style="margin:12px 0">Get it · 90% off →</a>' if i == 0 else '') + (f'<ul>{"".join(f"<li>{x}</li>" for x in items)}</ul>' if items else '') + (f'<p class="bonus">{b}</p>' if b else '') + f'<div class="price">{pr}</div></div>' for i, (n, pr, d, items, b) in enumerate(PACKS))
+pcs = ''.join(f'''<div class="pk{" main" if i == 0 else ""}"><span class="mono soon">{"Available now" if i == 0 else "Coming soon"}</span><h3>{n}</h3><p>{d}</p>''' + ('<a class="btn" href="/content-engine/" style="margin:12px 0">Get it · $19 →</a>' if i == 0 else '') + (f'<ul>{"".join(f"<li>{x}</li>" for x in items)}</ul>' if items else '') + (f'<p class="bonus">{b}</p>' if b else '') + f'<div class="price">{pr}</div></div>' for i, (n, pr, d, items, b) in enumerate(PACKS))
 page('engines/index.html', 'Engines · titoro', 'My most-used AI playbooks, installed in Claude as skills. Content Engine and Ops Engine.', f'''
 <header class="wrap phead" data-b="header"><p class="mono eyebrow"><b>Engines</b> Works with Claude</p><h1>Playbooks teach you how. Engines <span class="serif">run it for you</span>.</h1><p class="lead">My most-used playbooks, installed in Claude as skills, so you just ask and it runs them your way. Every skill is one I use myself, tested before it goes on sale.</p></header>
 <section class="wrap" data-b="packs"><div class="packs" style="margin-top:20px">{pcs}</div></section>
