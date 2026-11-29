@@ -1443,4 +1443,164 @@ Want to see the logo on a shopfront, cup or tote bag? Higgsfield's connector can
 ## Watch out for
 - Check it's not too close to an existing brand. In Malaysia, search MyIPO before you print anything.
 - Treat the 6 ideas as round one, then refine.'''),
+dict(kw='YOUTUBE', cat='business', mins=5, plan='Free and open source (MIT). Made for Claude Code', reel=None,
+  title='14 YouTube skills for Claude, in one free repo',
+  desc='claude-youtube gives Claude 14 YouTube commands: channel audits, SEO, retention scripts, hooks, thumbnails, calendars, Shorts and more.',
+  get=['What the 14 commands do', 'How to install the skill', 'The 3 commands to run first', 'What needs an API key (nothing, by default)'],
+  tools=['claude'], related='CHART', pack=None,
+  body='''**claude-youtube** is a free, open-source Claude Code skill by Agrici Daniel (MIT licence). It turns Claude into a YouTube strategist with **14 commands**, all starting with `/youtube`. No API key is needed: you can paste your channel data in by hand.
+
+## The 14 commands
+- `/youtube audit`: a full channel health check (SEO, performance, content, monetization)
+- `/youtube seo`: titles, description, tags and chapters for one video
+- `/youtube script`: a retention-focused script with hook, content blocks and CTA
+- `/youtube hook`: 5 hook options, each with a drop-off risk rating
+- `/youtube thumbnail`: a thumbnail brief with A/B variants
+- `/youtube strategy`: positioning, content pillars and a 30/60/90-day plan
+- `/youtube calendar`: a monthly content calendar
+- `/youtube shorts`: a Shorts script and metadata
+- `/youtube analyze`: reads your analytics and gives priority actions
+- `/youtube repurpose`: turns one video into posts for other platforms
+- `/youtube monetize`: a revenue plan across 7 income streams
+- `/youtube competitor`: competitor research
+- `/youtube metadata`: a copy-ready upload package
+- `/youtube ideate`: 10 ranked video ideas
+
+## What you need
+- Claude Code (included with Claude Pro and above).
+- Optional: a YouTube Data API key if you want it to pull your channel stats automatically.
+
+## Install it (2 minutes)
+```
+git clone https://github.com/AgriciDaniel/claude-youtube.git
+cp -r claude-youtube/skills/claude-youtube ~/.claude/skills/claude-youtube
+```
+Restart Claude Code, then type `/youtube audit` to check it's there.
+
+## Run these 3 first
+1. `/youtube audit` and paste your channel link and your last 10 video titles with their views.
+2. `/youtube ideate` to get 10 ranked ideas from that audit.
+3. `/youtube hook` on your best idea, then `/youtube script`.
+
+## Watch out for
+- Without an API key it only knows what you paste in. The more real numbers you give it, the better the audit.
+- Treat the scripts as a first draft and say them out loud before you film.
+
+Repo: https://github.com/AgriciDaniel/claude-youtube'''),
+dict(kw='GOOGLE', cat='business', mins=4, plan='Free (Apache-2.0). Works with Claude Code', reel=None,
+  title="Google's official skills library for Claude",
+  desc='google/skills is Google’s own library of agent skills for Firebase, Cloud Run, the Gemini API and more. One command installs it.',
+  get=['What google/skills is', 'The install command', 'The three skills to start with', 'Prompts for each one'],
+  tools=['claude'], related='YOUTUBE', pack=None,
+  body='''**google/skills** is Google's official repository of agent skills (Apache-2.0 licence, 25k+ stars on GitHub). A skill is a set of instructions Claude loads when your task needs it, so it follows Google's own playbook instead of guessing from old docs.
+
+## What you need
+- Claude Code (included with Claude Pro and above), or any agent that supports skills.
+- Node.js, for the `npx` install.
+- A Google Cloud or Firebase account for the things you actually build (both have free tiers).
+
+## Install it (1 minute)
+```
+npx skills add google/skills
+```
+You can pick which skills to install from the list. Claude then loads the right one automatically when your task matches.
+
+## Start with these three
+**1. Firebase: a client portal or app backend**
+```
+Using the Firebase skill, build a simple client portal for my [BUSINESS]. Clients log in with Google, see their invoices and upload files. Walk me through each step and tell me what to click in the Firebase console.
+```
+
+**2. Cloud Run: get an app live**
+```
+Using the Cloud Run skill, deploy the app in this folder. Explain each command before you run it, keep it on the free tier where possible, and give me the live URL at the end.
+```
+
+**3. Gemini API: build your own AI tool**
+```
+Using the Gemini API skill, build a small tool that reads a customer email and drafts a reply in my tone. Keep my API key in an .env file, never in the code.
+```
+
+## Watch out for
+- Cloud services can cost money once you pass the free tier. Set a budget alert in Google Cloud before you deploy.
+- Never paste API keys into a chat. Keep them in .env files.
+
+Repo: https://github.com/google/skills'''),
+dict(kw='VOX', cat='business', mins=5, plan='All three are free and open source. Vox Director needs an Atlas Cloud key', reel=None,
+  title='3 free repos so your AI videos stop looking the same',
+  desc='Vox Director, Anidoodle and Bang Motion: three free skills that give Claude three different video styles.',
+  get=['The three repos and what each one makes', 'How to install each one', 'What each one costs to run', 'Which one to use when'],
+  tools=['claude'], related='CHART', pack=None,
+  body='''Most AI videos look the same because everyone uses the same tool with the same settings. These three free, open-source skills give Claude three very different looks. Pick one per video.
+
+## 1. Vox Director: a Vox-style collage explainer
+By Alisa0808 (MIT, 3k+ stars). One topic in, a finished paper-collage explainer out: script, keyframes, motion, voice-over, music and captions.
+```
+git clone https://github.com/Alisa0808/vox-director.git ~/.claude/skills/vox-director
+```
+Needs ffmpeg and an **Atlas Cloud API key** (it generates the images, video and voice there; new accounts get free credits). Then ask: *"Make me a 30-second Vox-style collage video about [TOPIC], 9:16."*
+
+## 2. Anidoodle: drawn entirely in code
+By alexgreensh (Apache-2.0, 2k+ stars). Illustrations, loops and short films where every frame is drawn by code, in dozens of hand-drawn styles. No image generation, so no image credits.
+```
+git clone https://github.com/alexgreensh/anidoodle
+```
+Follow the README to add it to Claude Code, then ask for a short drawn film about your topic.
+
+## 3. Bang Motion: openers that move like a real shoot
+By Bang Tutorial (MIT, 3k+ stars). Openers, promos, kinetic typography and explainers with real camera moves, built as a single web page you can record.
+```
+/plugin marketplace add bangtutorial/bang-motion
+/plugin install bang-motion@bang-motion
+```
+Run those inside Claude Code, then ask for an opener for your brand.
+
+## Which one when
+- Explaining an idea or a news story: **Vox Director**
+- Something warm and hand-made: **Anidoodle**
+- A punchy intro or product promo: **Bang Motion**
+
+## Watch out for
+- Vox Director spends Atlas Cloud credits on every run. Check the cost before long videos.
+- Never paste API keys into a chat. Keep them in an .env file.'''),
+dict(kw='RECIPE', cat='business', mins=5, plan='Free. Works with any Claude plan that accepts images', reel=None,
+  title='Find your visual style: the free Claude style recipe prompt',
+  desc='Send Claude screenshots of 3 videos you love. It breaks each style into parts and writes your own style recipe plus editing instructions.',
+  get=['The full style recipe prompt', 'What screenshots to send', 'How to turn the recipe into editing instructions', 'Credit: the idea behind it'],
+  tools=['claude'], related='HOOK', pack=None,
+  body='''Most content looks the same because people can't put the style they like into words. @kallaway's team built a Visual Style Builder that breaks a creator's style into parts (typography, layouts, motion, colour, b-roll) so you can mix the parts into your own recipe. Their tool is theirs (comment "style" on his post to get it). This is a free Claude version of the same idea.
+
+## What to send
+- 3 videos you love, from 3 different creators.
+- For each one, 3 or 4 screenshots: the hook, a text-heavy moment, a b-roll moment and the ending.
+
+## The prompt
+Attach the screenshots, then paste:
+```
+You are a visual style director. I've attached screenshots from 3 videos I love (Video 1, 2 and 3).
+
+For EACH video, break the style into these parts and describe each one so an editor could recreate it:
+1. Typography: fonts (or the closest free font), sizes, case, colours, where text sits, how many words show at once.
+2. Layout: framing, split screens, safe zones, where the person or product sits.
+3. Motion and pacing: how often the shot changes, transitions, how text animates in.
+4. Colour grade: overall mood, contrast, the 3-5 main colours as hex codes.
+5. B-roll and graphics: what kinds of cut-aways, screenshots or graphics appear.
+6. Creator character: energy, camera distance, wardrobe or set details that repeat.
+
+Then build MY STYLE RECIPE: pick the strongest part from each video (say which video each part comes from) and combine them into one consistent style. Make sure the parts work together.
+
+Finish with:
+- A one-paragraph style summary I can give a human editor.
+- Step-by-step editing instructions for one 30-second vertical video in this style (fonts, sizes, colours, cut timing, transitions).
+- 3 things to avoid so it doesn't look like a copy of any one creator.
+```
+
+## Use the recipe
+1. Save the recipe as a note and paste it at the start of every editing chat.
+2. Ask Claude: "Apply my style recipe to this script" to get shot-by-shot directions.
+3. After 3 videos, send screenshots of your own and ask what drifted from the recipe.
+
+## Watch out for
+- Mix, don't copy. The goal is your own combination, not someone else's look.
+- Fonts: if it names a paid font, ask for the closest free Google Font.'''),
 ]
