@@ -1603,4 +1603,173 @@ Finish with:
 ## Watch out for
 - Mix, don't copy. The goal is your own combination, not someone else's look.
 - Fonts: if it names a paid font, ask for the closest free Google Font.'''),
+
+dict(kw='SKILL', cat='business', mins=5, plan='Free and open source (Apache-2.0). Needs Python 3.12 or 3.13', reel=None,
+  title='Scan any Claude skill before you install it (NVIDIA SkillSpector)',
+  desc="NVIDIA's free SkillSpector scans an agent skill for prompt injection, data leaks and hidden commands before you install it.",
+  get=['Why skills are a security risk', 'The one-line install', 'How to scan a folder, a repo or a zip', 'How to read the result'],
+  tools=['claude'], related='SKILLS', pack=None,
+  body='''Skills run on trust: your agent follows whatever instructions are inside them. In the research dataset behind SkillSpector (31,132 skills analysed), **26.1% contained at least one vulnerability** and **5.2% showed likely malicious intent**.
+
+SkillSpector is NVIDIA's free, open-source scanner (Apache-2.0) that answers one question: *is this skill safe to install?* It works for skills used by Claude Code, Codex CLI and Gemini CLI.
+
+## 1. Install it
+Use Python 3.12 or 3.13.
+```
+python -m pip install --upgrade skillspector
+```
+Or with uv:
+```
+uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git
+```
+Check it worked: `skillspector --version`
+
+## 2. Scan before you install
+Point it at the skill folder you downloaded:
+```
+skillspector scan ./my-skill/
+```
+It checks for prompt injection, data leaks, hidden commands and other risky patterns, then tells you whether the skill looks safe to install.
+
+## 3. Make it a habit
+- Scan every skill you get from a stranger, a repo or a zip.
+- If the report flags something, open that file and read it before you install.
+
+## Watch out for
+- A clean scan is not a guarantee. Still read what you install, especially anything that runs commands.
+- Repo: [github.com/NVIDIA/skillspector](https://github.com/NVIDIA/skillspector)'''),
+dict(kw='LOOP', cat='content', mins=5, plan='Free. Works with any Claude plan', reel=None,
+  title='The 4-step story loop: a Claude prompt that rewrites any script',
+  desc='Stakes, question, head fake, re-hook. The prompt that rewrites your script so people stay to the end.',
+  get=['The 4 steps of the loop', 'The full Claude prompt', 'How to use it on your next script'],
+  tools=['claude'], related='HOOK', pack=None,
+  body='''Videos rarely flop because of the edit. They flop because people already know how the story ends. The fix is a loop with four steps, repeated until the end.
+
+## The 4 steps
+1. **Stakes.** Someone to root for, something to lose, and a clock.
+2. **The big question.** Give just enough context that a question pops into their head.
+3. **The head fake.** Lead them to expect A, then snap the story to B.
+4. **The re-hook.** The second one loop closes, open the next.
+
+## The prompt
+Paste this into Claude, then paste your script under it.
+```
+You are a short-form video script editor. Rewrite my script so it runs on a story loop:
+
+1. STAKES: in the first 3 seconds, show who the viewer should root for, what they could lose, and the time pressure.
+2. BIG QUESTION: give just enough context that one clear question forms in the viewer's head. Don't answer it yet.
+3. HEAD FAKE: lead the viewer to expect one answer (A), then reveal the real one (B).
+4. RE-HOOK: the moment a loop closes, open the next question in the same sentence.
+
+Repeat the loop until the end. The final payoff closes the last loop.
+
+Rules:
+- Keep my facts, my offer and my call to action. Don't invent claims.
+- Short spoken sentences. No filler like "in this video".
+- Keep it within 10% of my original length.
+
+Give me:
+1. The rewritten script, one line per sentence.
+2. Under it, mark where each STAKES / QUESTION / HEAD FAKE / RE-HOOK happens.
+
+My script:
+[PASTE SCRIPT]
+```
+
+## How to use it
+- Run it on your next script before you record.
+- Read the marks: if a section has no re-hook, ask Claude to add one there.'''),
+dict(kw='ANATOMY', cat='content', mins=5, plan='Free and open source (MIT). No API keys', reel=None,
+  title='Anatomy: a free Claude skill that explains ideas with machines',
+  desc='Describe an idea and Claude invents a physical machine whose working is the idea, then builds it as an interactive isometric figure.',
+  get=['What Anatomy makes', 'The one-line install', 'Prompts to try', 'Where to use the figures'],
+  tools=['claude'], related='ANIMATE', pack=None,
+  body='''Anatomy is a free skill (MIT) by wheresryan22. Ask Claude for a figure that explains an idea, and it invents a physical thing whose working *is* the concept (a lock, a dial gauge, a cabinet of drawers), then builds it from dozens of small shaded parts in a framed card with a title, a hint and a live readout. It moves when you touch it.
+
+## 1. Install it (Claude Code)
+```
+npx skills add wheresryan22/anatomy -g -a claude-code
+```
+Or with git:
+```
+git clone https://github.com/wheresryan22/anatomy.git ~/.claude/skills/anatomy
+```
+No API keys, nothing else to install.
+
+## 2. Prompts to try
+```
+Use the anatomy skill to explain how caching works, as an interactive figure.
+```
+```
+Use the anatomy skill to explain how our [SERVICE] works for a customer, step by step.
+```
+
+## 3. Where to use them
+- Landing pages and docs that need one clear diagram.
+- Screen-record the figure moving and use it as B-roll in your reels.
+
+Repo: [github.com/wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)'''),
+dict(kw='FOLDER', cat='basics', mins=6, plan='Works with any Claude Code plan', reel=None,
+  title='The Claude Code starter folder: CLAUDE.md, skills, commands and hooks',
+  desc='Set up your project folder once so every Claude Code session starts with your rules, playbooks, shortcuts and checks.',
+  get=['The folder layout', 'A CLAUDE.md template', 'One skill, one command and one hook to copy'],
+  tools=['claude'], related='SETUP', pack=None,
+  body='''Most people run Claude Code in an empty folder, so they repeat the same instructions every session. Set these four things up once.
+
+## The layout
+```
+my-project/
+  CLAUDE.md
+  .claude/
+    skills/
+      slides/SKILL.md
+    commands/
+      review.md
+    settings.json
+```
+
+## 1. CLAUDE.md: the rules it reads every session
+Claude Code reads this file at the start of every session in the folder.
+```
+# Project rules
+- Stack: TypeScript, Next.js
+- Keep functions short. No new dependencies without asking.
+- Never touch /legacy.
+- Run the tests before you say a task is done.
+- Brand voice: plain, no hype.
+```
+
+## 2. Skills: playbooks it loads only when needed
+Each skill is a folder with a SKILL.md. Claude reads the description and only loads the rest when a task matches.
+```
+---
+name: slides
+description: Use when making a sales or pitch deck for the business.
+---
+1. Ask for the audience and the one decision the deck must get.
+2. Max 10 slides, one idea per slide, our brand colours.
+```
+
+## 3. Commands: your shortcuts
+A markdown file in .claude/commands becomes a slash command. `review.md` gives you `/review`.
+```
+Review the changes since the last commit. List bugs first, then risky changes, then small fixes. Don't edit anything.
+```
+
+## 4. Hooks: checks that run on their own
+In `.claude/settings.json`, this runs a check after every file Claude edits:
+```
+{
+  "hooks": {
+    "PostToolUse": [
+      { "matcher": "Edit|Write",
+        "hooks": [ { "type": "command", "command": "npm run lint --silent" } ] }
+    ]
+  }
+}
+```
+Swap `npm run lint` for whatever check your project uses.
+
+## Watch out for
+- Hooks run commands on your machine. Only add commands you understand.'''),
 ]
