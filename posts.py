@@ -1772,4 +1772,129 @@ Swap `npm run lint` for whatever check your project uses.
 
 ## Watch out for
 - Hooks run commands on your machine. Only add commands you understand.'''),
+  dict(kw='SELL', cat='business', mins=8, plan='Claude Pro or Max (or a ChatGPT plan with Codex)', reel=None,
+  title='Sellbird: free, open-source outreach that runs on your Claude plan',
+  desc='Stop sending cold emails to people who were never going to buy. Sellbird picks who to write to first, then drafts a personal email you approve.',
+  get=['What Sellbird does, step by step', 'What you need before you start', 'The one-line setup with Claude Code', 'What it costs'],
+  tools=['claude'], related='COWORK', pack=None,
+  body='''Most cold emails fail before anyone reads them, because they go to people who were never going to buy. Sellbird flips the order: it picks **who** to write to first, then writes to them.
+
+It is free and open source (AGPL-3.0), runs on your own machine, and by default **nothing is sent until you approve it**.
+
+Repo: [github.com/ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)
+
+## What it does
+1. **Finds companies** that match your customer (free via OpenStreetMap, or a paid source that shows its cost first).
+2. **Reads their website** for the buying signals you confirm, like "no online booking" or "hiring a dispatcher". No AI cost for this step.
+3. **Finds who decides**: the owner or manager named on their own site.
+4. **Checks the email address** before anything is sent.
+5. **Writes a short, personal email** that says why that person was picked, then waits for your OK.
+6. **Handles replies**: drafts answers, honours opt-outs, and hands you anything it shouldn't answer alone.
+
+## What you need
+- Python 3.11 or newer
+- **Claude Pro or Max** with Claude Code signed in (`claude login`), or a ChatGPT plan with the Codex CLI
+- A mailbox to send from (ideally a separate sending domain, warmed up first)
+- An email address checker (Reoon has a free tier)
+
+## Setup: let Claude do it
+```
+git clone https://github.com/ethanplusai/sellbird.git
+cd sellbird
+claude
+```
+Then type: **set up Sellbird for me**. The repo's CLAUDE.md turns Claude Code into the setup guide: it checks what's missing, installs it, asks what you sell and who you sell to.
+
+## What it costs
+- No API key and no per-token bill: it thinks through your Claude Pro or Max plan.
+- Finding businesses: $0 on the default source.
+- Reading their websites: $0.
+- Sending: your mailbox (about $7 a month for Google Workspace).
+
+## Watch out for
+- Cold email has rules (opt-outs, sending limits, local laws). Keep the daily limit low and warm up your mailbox first.
+- Read every draft before you approve it.'''),
+
+  dict(kw='COWORK', cat='business', mins=5, plan='Claude Cowork or Claude Code', reel=None,
+  title="Anthropic's free plugins that give Claude a real job (sales, marketing, finance, legal and more)",
+  desc='Anthropic open-sourced plugins that turn Claude into a specialist for a role. Here is what each one does and how to install them.',
+  get=['All 11 plugins and what they do', 'How to install in Cowork or Claude Code', 'The sales commands to try first'],
+  tools=['claude'], related='SELL', pack=None,
+  body='''Claude doesn't have to be "just a chatbot". Anthropic open-sourced **Knowledge Work Plugins**: plugins that turn Claude into a specialist for a role, with skills, slash commands and connectors to your tools. They're free.
+
+Repo: [github.com/anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
+
+## The 11 plugins
+- **productivity**: tasks, calendars, daily workflows
+- **sales**: research prospects, prep calls, review pipeline, draft outreach, battlecards
+- **customer-support**: triage tickets, draft replies, escalations, help-centre articles
+- **product-management**: specs, roadmaps, user research, stakeholder updates
+- **marketing**: content, campaigns, brand voice, competitor briefs, reports
+- **legal**: contract review, NDA triage, compliance, risk
+- **finance**: journal entries, reconciliations, statements, variance analysis
+- **data**: SQL, analysis, dashboards
+- **enterprise-search**: one search across email, chat, docs and wikis
+- **bio-research**: literature and research databases for life sciences
+- **cowork-plugin-management**: build or customise your own plugins
+
+(The repo keeps growing; check it for newer ones.)
+
+## Install in Claude Cowork
+Go to [claude.com/plugins](https://claude.com/plugins/) and install the ones you want.
+
+## Install in Claude Code
+```
+claude plugin marketplace add anthropics/knowledge-work-plugins
+claude plugin install sales@knowledge-work-plugins
+```
+Swap `sales` for any plugin name above.
+
+## Try these first (sales)
+- `/sales:account-research`: who a company is and what they need
+- `/sales:call-prep`: your notes before a call
+- `/sales:draft-outreach`: an email written for that person
+
+## Make it yours
+The plugins are plain markdown and JSON. Add your product, your customers and your tone to the skill files and Claude works the way your business does.'''),
+
+  dict(kw='BLUEPRINT', cat='basics', mins=6, plan='Works with any Claude Code plan', reel=None,
+  title='Stop Claude Code breaking your app: write a blueprint first',
+  desc='Every new Claude chat starts blank, so it guesses. Have Claude interview you, write BLUEPRINT.md, and point CLAUDE.md at it.',
+  get=['Why Claude Code breaks your app by week four', 'The interview prompt (copy-paste)', 'The CLAUDE.md line that makes it stick'],
+  tools=['claude'], related='FOLDER', pack=None,
+  body='''If you started your app by typing "build me an app", Claude made hundreds of decisions you never saw. Every new chat starts blank, so it guesses again, and each guess drifts further from what you meant. That's why things break by week four.
+
+The fix takes 15 minutes: write a blueprint before any more code.
+
+## Step 1: the interview prompt
+Paste this into Claude Code in your project folder:
+```
+Before we write or change any code, interview me about this app.
+Ask one question at a time and wait for my answer. Cover:
+1. Who it's for and the one problem it solves for them
+2. Every screen, and what the user can do on each
+3. Every flow, step by step (sign up, the main task, settings, errors)
+4. The data we store and where it comes from
+5. What the app must NOT do
+6. Decisions already made (stack, styling, services) and why
+
+When you have enough, write BLUEPRINT.md in the project root with sections:
+Who it's for, Screens, Flows, Data, Rules, Decisions.
+Keep it short and plain. Don't write any code yet.
+```
+
+## Step 2: make every chat read it
+Add this to the top of **CLAUDE.md** (create it if you don't have one):
+```
+Read BLUEPRINT.md before any change.
+If a request conflicts with it, stop and ask me before coding.
+When we agree a change, update BLUEPRINT.md in the same task.
+```
+
+## Step 3: keep it alive
+- New feature? Ask Claude to add it to BLUEPRINT.md first, then build it.
+- Something broke? Ask: "Which part of BLUEPRINT.md did this change break?"
+
+## Why it works
+Claude Code reads CLAUDE.md at the start of every session, so every new chat starts from your plan instead of a guess.''')
 ]
