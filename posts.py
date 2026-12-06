@@ -1896,5 +1896,66 @@ When we agree a change, update BLUEPRINT.md in the same task.
 - Something broke? Ask: "Which part of BLUEPRINT.md did this change break?"
 
 ## Why it works
-Claude Code reads CLAUDE.md at the start of every session, so every new chat starts from your plan instead of a guess.''')
+Claude Code reads CLAUDE.md at the start of every session, so every new chat starts from your plan instead of a guess.'''),
+  dict(kw='HANDOFF', cat='basics', mins=4, plan='Works with any Claude Code plan', reel=None,
+  title='The handoff file: start a fresh Claude Code session without losing your place',
+  desc='Long sessions fill the context and Claude starts forgetting. Have it write HANDOFF.md, open a clean session, and pick up exactly where you left off.',
+  get=['Why long sessions get worse', 'The copy-paste handoff prompt', 'How to start the new session'],
+  tools=['claude'], related='BLUEPRINT', pack=None,
+  body='''Every message you send adds to Claude Code's context. In a long session it fills up, older details get squeezed out or summarised, and Claude starts forgetting things you told it an hour ago. The fix is not to keep pushing. Start a fresh session, but hand it a note first.
+
+## Step 1: before you close the old session
+Paste this:
+```
+Write HANDOFF.md in the project root so a brand-new session can continue this work.
+Use these sections, short and plain:
+## Goal: what we're building and why
+## Done: what's finished and working (with file names)
+## Failed: what we tried that didn't work, and why
+## Decisions: choices we made that must not change (e.g. "Postgres, not SQLite")
+## Next step: the exact next action, specific enough to start immediately
+Only include what a new session needs. No chat history.
+```
+
+## Step 2: open a new session
+Run `/clear` (or open a new terminal and run `claude`), then type:
+```
+Read HANDOFF.md and continue from the next step.
+```
+
+## Tips
+- Do it before the session gets slow or confused, not after.
+- Keep HANDOFF.md in the repo so you can reuse it tomorrow.
+- Long-term rules belong in CLAUDE.md; HANDOFF.md is for where you are right now.'''),
+
+  dict(kw='HARNESS', cat='business', mins=6, plan='Harness²: Linux, Python 3.12, Vertex AI · Lessons file: any Claude Code plan', reel=None,
+  title="Google's Harness²: agents that improve their own setup (and the lessons file you can use today)",
+  desc='Google Research open-sourced Harness², which re-runs a task with different prompts, memory, tools and skills and keeps what works. Plus a simple version for Claude Code.',
+  get=['What Harness² actually does', 'What you need to run it', 'The LESSONS.md prompt for Claude Code'],
+  tools=['claude'], related='HANDOFF', pack=None,
+  body='''## What Harness² is
+A research framework from Google Cloud AI Research and Northwestern University, open source under Apache-2.0.
+
+Repo: [github.com/google-research/harness2](https://github.com/google-research/harness2)
+
+A **harness** is everything around a model that lets it act as an agent: system prompt, guardrails, memory, tool guidance, subagents, skills, scripts and plugins. Harness² improves that setup instead of retraining the model:
+1. It runs a task with the current setup.
+2. It proposes edits (new instructions, memory, tools, skills) and runs the same task again with each.
+3. It compares the runs, keeps what worked, and saves lessons to guide the next task.
+
+The model weights never change.
+
+## What you need to run it
+Linux, Python 3.12, uv, Node.js 20+ and a Google Cloud (Vertex AI) project. It runs on the OpenCode and Codex executors and is built for research benchmarks. The README warns that executor network access is unrestricted and Codex runs with its sandbox off, so treat it as research code.
+
+## The version you can use in Claude Code today
+Add this to CLAUDE.md:
+```
+After every task, update LESSONS.md:
+- Add one line for any mistake you made and how to avoid it next time.
+- Add one line for anything that worked well and should be repeated.
+- Keep it under 40 lines; merge duplicates.
+Before starting any task, read LESSONS.md.
+```
+Your agent stops repeating the same mistakes, with no extra tools.''')
 ]
