@@ -2192,4 +2192,152 @@ the hook, the first visual, the length, the ending, or the caption. Label them A
 and tell me what each one is testing.
 ```
 Post all five as trials. After a day or two, compare views, watch time and shares. Share the winner to everyone, then paste the results back into the same Project and ask what to test next.'''),
+  dict(kw='RIVAL', cat='business', mins=4, plan='Free with a Meta AI account (rolling out, may not be in every country yet)', reel=None,
+  title='Meta AI can now study similar brands on Instagram for you (prompts inside)',
+  desc='Meta AI can read your own Facebook and Instagram numbers, compare you with similar brands using their public posts, and send you a report on a schedule. The prompts to copy.',
+  get=['Where to find it', 'How to connect your accounts', '6 prompts to copy', 'What it can and cannot see'],
+  tools=[], related='SYSTEM', pack=None,
+  body='''## What it is
+Meta added business features to Meta AI. Once you connect your accounts it can work with your own Facebook and Instagram data (reach, saves, shares, comments, profile visits) and your Meta ads. It can also look at publicly available posts and engagement from similar brands and tell you how you compare.
+
+Official page: [ai.meta.com/meta-ai-for-business](https://ai.meta.com/meta-ai-for-business/)
+
+## Where to find it
+Open the Meta AI app or go to meta.ai and sign in with the account that owns your business Page and Instagram. If you do not see the business options yet, it has not reached your account or country. Check again in a few weeks.
+
+## Connect
+Follow the prompt inside Meta AI to connect your Facebook Page and Instagram professional account. Only connect accounts you own.
+
+## Prompts to copy
+```
+Which of my Instagram posts performed best last month, and why?
+```
+```
+What should I post more of next month, and what should I stop?
+```
+```
+Show my organic performance against top competitor brands.
+```
+```
+Look at similar brands in my niche. What are they posting that gets saved and shared, and where can I stand out?
+```
+```
+Which of my reels lost people in the first seconds? What do they have in common?
+```
+```
+Send me an updated report on this every Monday.
+```
+
+## What it can and cannot see
+- Your side: your real account numbers, because you connected them.
+- Their side: only publicly available posts and engagement. It does not see their private insights, so treat the comparison as a guide.
+- Check any number that matters against your own Insights before you act on it.'''),
+  dict(kw='GRAPH', cat='basics', mins=4, plan='Any Claude Code plan', reel=None,
+  title='Graphify: give Claude Code a map of your whole project',
+  desc='A free open-source skill that turns a folder of code, docs, PDFs and images into a knowledge graph, so Claude checks the map before it digs through files.',
+  get=['The 2 install commands', 'How to build your first graph', 'How to make Claude use it every time'],
+  tools=['claude'], related='LIMIT', pack=None,
+  body='''## What it is
+Graphify reads a folder and builds a knowledge graph of it: the files, the functions and ideas inside them, and how they connect. Your code is parsed on your own machine and nothing leaves it. Docs, PDFs and images go through your AI assistant for an optional second pass.
+
+Repo: [github.com/safishamsi/graphify](https://github.com/safishamsi/graphify) (over 150,000 stars)
+
+## Install
+You need Python 3.11 or newer.
+```
+pip install graphifyy
+graphify install
+```
+The package name really has two y's. The command is still `graphify`. The second line adds the skill to Claude Code.
+
+## Build your first graph
+Open Claude Code in your project folder and type:
+```
+/graphify .
+```
+You get a `graphify-out/` folder with:
+- `graph.html`: the map. Open it in a browser, click around, search.
+- `GRAPH_REPORT.md`: the key ideas, surprising connections and questions worth asking.
+- `graph.json`: the full graph, for Claude to query later.
+
+## Make Claude use it every time
+Run this once in the project:
+```
+graphify claude install
+```
+It tells Claude Code to check the graph before it searches files.
+
+## Not just code
+It works on a folder of notes, research papers or client documents too. Point it at the folder and ask Claude questions like "what connects these two topics?"
+
+## Worth knowing
+- The code pass uses no AI credits. The pass over docs, PDFs and images uses your assistant, so it counts against your usage.
+- Rebuild the graph after big changes.'''),
+  dict(kw='FILM', cat='content', mins=5, plan='Claude Code, free Blender, and paid cloud GPUs if you want speed', reel=None,
+  title='A 2-minute animated film from one Claude prompt: how it was done',
+  desc='One creator had Claude build a 52-shot Blender film from a single prompt, then rent cloud GPUs to render it. What actually happened, the catch, and free links to try it yourself.',
+  get=['What Claude actually did', 'The catch nobody mentions', 'Free Blender skills for Claude', 'A small first project'],
+  tools=['claude'], related='SKILL', pack=None,
+  body='''## What happened
+A creator gave Claude one prompt and let it work in Blender, the free 3D program. By the creator's own account:
+- Claude wrote about 12,500 lines of Blender Python.
+- It built 5 characters and props and 7 sets, and animated 52 shots.
+- It started seven copies of itself to build the sets at the same time.
+- It rented 89 cloud GPUs and rendered 3,220 frames, 36 machines at a time.
+- The whole thing took about 4.5 hours and cost a little over $20.
+
+These are the creator's figures. They have not been checked by anyone else.
+
+## The catch
+The same creator says a similar prompt on a computer without the cloud GPU setup gave a clearly worse result. The prompt was not the magic. The setup was: Claude could run Blender itself, look at its own renders, and rent machines to render fast.
+
+## Try it yourself (free parts)
+1. Install [Blender](https://www.blender.org/) (free).
+2. Use Claude Code, so Claude can run scripts and look at the renders.
+3. Start from free skills that already work: [claude-blender-skills](https://github.com/mromidev/claude-blender-skills). They cover a 10-second drone shot, a forest scene and a 20-second car film.
+
+## A small first project
+Do not start with two minutes. Start with ten seconds:
+```
+Using Blender on this computer, make a 10 second shot: a small robot walks across a desk
+and stops at a coffee cup. Write one Python script that builds the scene, the camera move
+and the animation. Render 3 test frames first and show me. Fix what looks wrong before
+rendering the full shot. Ask before installing anything.
+```
+
+## About cost
+Rendering on your own computer is free but slow. Cloud GPUs are fast and cost money by the hour. Set a spending limit before you let any agent rent machines.'''),
+  dict(kw='ROCKET', cat='basics', mins=3, plan='Any Claude plan', reel=None,
+  title='Claude built a rocket engine you can take apart in your browser',
+  desc='An interactive Raptor 3 built by Claude, with cutaway and exploded views, propellant flow and a working throttle. Plus the free skill and a prompt to build any machine the same way.',
+  get=['The rocket engine link', 'The free Machine Skill', 'A prompt that works without the skill'],
+  tools=['claude'], related='FILM', pack=None,
+  body='''## The rocket engine
+Someone asked Claude to explain how a rocket engine works. It built an interactive SpaceX Raptor 3 that runs in a browser. You can switch between whole, cutaway and exploded views, follow the liquid oxygen and methane through both turbopumps, move the throttle and watch the shock diamonds shift, with live readouts for thrust, chamber pressure and burn rate.
+
+Open it here: [airsup.ai/rocket-engine](https://airsup.ai/rocket-engine)
+
+It is a teaching model built by an AI, not an engineering tool.
+
+## The free skill
+Machine Skill is a free, open-source Claude skill (MIT licence). You type one line and Claude looks up the real machine, then builds it as a 3D simulation in a single HTML file.
+```
+/machine a turbofan jet engine, the kind that pushes a widebody off the runway
+/machine a refinery process pump, cut open for plant training
+/machine a mechanical watch movement, the escapement ticking
+```
+Guide and install steps: [chen.media guide](https://chen.media/guides/one-sentence-to-a-jet-engine-you-can-throttle) (the install steps ask for your email).
+
+## No skill? Use this prompt
+```
+Explain how a [machine] works by building it.
+Make one HTML file with a 3D model I can rotate. Use real proportions and name your sources.
+Add three views: whole, cutaway and exploded. Label every main part.
+Animate what flows through it, and give me one control that changes how it runs.
+Show 3 live readouts. Tell me what is simplified.
+```
+Works best in Claude Code or in a Claude chat with artifacts turned on.
+
+## Use it for your business
+Swap the machine for your own product, a process on your shop floor, or the thing you always have to explain to customers.'''),
 ]
