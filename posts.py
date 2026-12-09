@@ -2020,5 +2020,176 @@ When you hand a job to a worker, tell it which brain/ files it needs.
 ```
 
 ## A note on cost
-Running several agents uses more tokens than one chat. The saving comes from who does the work: Haiku is far cheaper per token than Opus, so let Opus plan and review, and keep the bulk of the work on Haiku.''')
+Running several agents uses more tokens than one chat. The saving comes from who does the work: Haiku is far cheaper per token than Opus, so let Opus plan and review, and keep the bulk of the work on Haiku.'''),
+  dict(kw='LIMIT', cat='basics', mins=4, plan='Any paid Claude plan', reel=None,
+  title='Why your Claude limit runs out so fast, and the 4 fixes',
+  desc='Every message makes Claude re-read the whole chat, so long chats burn your limit far faster than short ones. The maths, plus the four habits that stretch the same plan.',
+  get=['Why long chats cost more', 'The 3 commands: /clear, /compact, /context', 'The CLAUDE.md size rule', 'When to use Opus and when to use Sonnet'],
+  tools=['claude'], related='GOD', pack=None,
+  body='''## Why it runs out
+Claude has no memory between messages. Every time you send one, the whole conversation so far is sent again and read again. So message 1 reads 1 message, message 2 reads 2, and message 50 reads all 50.
+
+Add that up for one 50-message chat: 1 + 2 + ... + 50 = **1,275** messages read.
+Split the same work into ten chats of 5 messages: 10 x (1 + 2 + 3 + 4 + 5) = **150**.
+That is 8.5 times less reading for the same number of messages. Real chats vary because messages differ in length, but the shape holds: the longer the chat, the more each new message costs.
+
+## Fix 1: new task, new chat
+In Claude Code, type:
+```
+/clear
+```
+The conversation resets. Your CLAUDE.md project notes are loaded again automatically, so Claude still knows the project. In the Claude app, just start a new chat for each new task.
+
+## Fix 2: mid-task, compact
+If you are in the middle of something and the chat is long:
+```
+/compact
+```
+Claude replaces the conversation with a short summary and carries on. You can tell it what to keep:
+```
+/compact keep the file list and the decisions we made
+```
+
+## Fix 3: see what is using your space
+```
+/context
+```
+This shows what is filling the context window: the conversation, files Claude has read, tools and memory files. If one thing is huge, that is what to cut.
+
+Keep CLAUDE.md short. Anthropic's own guidance is to aim for under 200 lines per file, because it is loaded into every session. Put rarely needed detail in separate files and point to them.
+
+## Fix 4: pick the model on purpose
+Opus uses your limit several times faster per turn than Sonnet. Use Opus for the hard thinking (planning, a tricky bug), then switch:
+```
+/model
+```
+and do the building on Sonnet.
+
+## Cheat sheet
+- New task: `/clear`
+- Long task: `/compact`
+- Something feels heavy: `/context`
+- CLAUDE.md: under 200 lines
+- Plan on Opus, build on Sonnet'''),
+  dict(kw='WIFI', cat='basics', mins=4, plan='Any Claude Code plan', reel=None,
+  title='Slow Wi-Fi? Let Claude Code find the crowded channel',
+  desc='One read-only prompt that runs a speed test, scans the networks around you, lists the devices on your Wi-Fi and tells you which channel to move your router to.',
+  get=['The Wi-Fi check prompt', 'How to read the result', 'Where to change the channel on your router'],
+  tools=['claude'], related='LIMIT', pack=None,
+  body='''## Why Wi-Fi feels slow
+Your router talks on a channel, and so does every router near you. On the 2.4 GHz band only channels 1, 6 and 11 do not overlap each other. If several neighbours sit on the same channel as you, all of those routers have to take turns, and everything slows down.
+
+## The prompt
+Open Claude Code in any folder and paste this:
+```
+Check my Wi-Fi. Read-only: do not change any setting, and ask before you install anything.
+1. Tell me which network I am on, its band, channel and signal strength.
+2. Run a speed test and give me download, upload and ping.
+3. Scan the Wi-Fi networks around me. Make a table: name, channel, band, signal.
+4. Count how many networks sit on each 2.4 GHz channel, and on each 5 GHz channel.
+5. List every device on my network (IP address, MAC address, maker if you can tell).
+   Flag any device you cannot identify.
+6. Tell me in plain English: is my channel crowded, which channel is quietest,
+   and the one change I should make in my router.
+Use the tools already on this computer. If a step needs admin rights, explain why and ask first.
+```
+Claude picks the right commands for your system (Mac, Windows or Linux) and asks before each one. On some systems the network scan needs location permission or admin rights; Claude will tell you.
+
+## Reading the result
+- **Crowded channel**: move to whichever of 1, 6 or 11 has the fewest and weakest networks. Do not pick the channels in between; they overlap two of the main ones.
+- **If your devices support 5 GHz**: use it for anything close to the router. It has far more room.
+- **Unknown device**: it is usually a TV, a printer or a smart plug. Check the maker name first. If you really cannot place it, change your Wi-Fi password.
+
+## Changing the channel
+Log in to your router (the address is usually printed on its label), open the wireless settings, change Channel from Auto to the one Claude suggested, and save. Run the prompt again to compare the speed.'''),
+  dict(kw='CLASS', cat='content', mins=5, plan='Free and open source (you pay only for the AI model you connect)', reel=None,
+  title='OpenMAIC: turn any PDF into a class with an AI teacher, classmates and a quiz',
+  desc='A free open-source project from Tsinghua University that builds a full lesson around a document: slides, a teacher who explains out loud, AI classmates who discuss, and a graded quiz.',
+  get=['The link', 'The setup steps', 'How to use it for staff training'],
+  tools=['claude'], related='SKILL', pack=None,
+  body='''## What it is
+OpenMAIC (Open Multi-Agent Interactive Classroom) comes from a team at Tsinghua University. You give it a topic or a PDF and it builds a lesson: slides, an AI teacher who talks you through them and draws on a whiteboard, AI classmates who ask questions and debate, and a quiz that is graded straight away.
+
+- Code: [github.com/THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+- Hosted demo: [open.maic.chat](https://open.maic.chat/)
+
+## Try it first
+Open the hosted demo and generate one lesson before you install anything. If access is limited, use the local setup below.
+
+## Run it yourself
+You need Node.js 20 or newer and pnpm 10 or newer.
+```
+git clone https://github.com/THU-MAIC/OpenMAIC.git
+cd OpenMAIC
+pnpm install
+```
+Copy the example environment file to `.env.local` and add the API key for the model you want to use. It works with Claude and with other providers. Then:
+```
+pnpm dev
+```
+and open `http://localhost:3000`.
+
+Not comfortable with a terminal? Open Claude Code in an empty folder and say:
+```
+Set up OpenMAIC from https://github.com/THU-MAIC/OpenMAIC on this computer.
+Follow the README. Ask me before you install anything, and stop when you need my API key.
+```
+
+## Use it for your business
+Students use it to revise. The same thing works for training:
+1. Export your handbook, SOP or price list as a PDF.
+2. Upload it and ask for a lesson for a new team member.
+3. Have them take the class and the quiz.
+4. Export the lesson as PowerPoint if you want to keep or edit it.
+
+Check the lesson once before you hand it to anyone. It is generated from your document, and it can get details wrong.
+
+Check the licence in the repo before you build a paid product on top of it.'''),
+  dict(kw='SYSTEM', cat='content', mins=6, plan='Any Claude plan', reel=None,
+  title='The 5-step Claude content system (with all 5 prompts)',
+  desc='Stop asking Claude for random posts. Connect your numbers, study what works in your niche, write ranked hooks, strip the AI voice, then let trial reels pick the winner.',
+  get=['Prompt 1: read my numbers', 'Prompt 2: break down top posts', 'Prompt 3: ten ranked hooks', 'Prompt 4: humanize', 'Prompt 5: five trial versions'],
+  tools=['claude'], related='SKILL', pack=None,
+  body='''Use one Claude Project for all five steps, so each step can see the one before it.
+
+## Step 1: connect your numbers
+Give Claude your real Instagram data. Either add an analytics connector in Claude's settings (Metricool and Windsor.ai both have one), or export your insights and upload the file. Then:
+```
+Here are my Instagram numbers for the last 90 days.
+Rank my posts by views, then by saves and shares per view.
+Tell me the 3 topics and the 3 formats that beat my average, and the 3 that lose.
+Only use the data. If something is missing, say so.
+```
+
+## Step 2: research
+Collect 5 to 10 posts from your niche that did far better than usual for their account. Paste the links or transcripts.
+```
+Break down each post: the hook (first line, word for word), the structure beat by beat,
+and why it worked for this audience. Then list the patterns that repeat across them.
+Do not copy any wording. I want the patterns only.
+```
+
+## Step 3: hooks
+```
+Topic: [your topic]. Audience: [who].
+Write 10 different openings for the first 3 seconds, each using a different pattern from the research.
+Rank them from strongest to weakest and give one line of reason for each.
+```
+
+## Step 4: humanize
+```
+Here is my script and three things I wrote myself.
+Rewrite the script so it sounds like me. Cut anything that sounds like AI:
+stock phrases, hype words, lists of three, sentences that explain what I am about to say.
+Keep every fact. Short sentences. Show me what you removed.
+```
+
+## Step 5: trial reels
+Instagram's trial reels are shown to people who do not follow you first, so you can test without touching your main page.
+```
+Take the final script and make 5 versions. Change only one thing in each:
+the hook, the first visual, the length, the ending, or the caption. Label them A to E
+and tell me what each one is testing.
+```
+Post all five as trials. After a day or two, compare views, watch time and shares. Share the winner to everyone, then paste the results back into the same Project and ask what to test next.'''),
 ]
