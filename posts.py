@@ -1957,5 +1957,68 @@ After every task, update LESSONS.md:
 - Keep it under 40 lines; merge duplicates.
 Before starting any task, read LESSONS.md.
 ```
-Your agent stops repeating the same mistakes, with no extra tools.''')
+Your agent stops repeating the same mistakes, with no extra tools.'''),
+  dict(kw='GOD', cat='basics', mins=6, plan='Any Claude Code plan with Opus access', reel=None,
+  title="Claude Code 'god mode': one Opus planner, a Haiku crew and a shared brain",
+  desc='Set Claude Code up like a small team: Opus plans on extra high effort, cheap Haiku subagents do the work and check it, auto-compact fires early, and every agent reads the same business notes.',
+  get=['The planner + crew setup', 'The worker subagent file', 'The auto-compact setting', 'The folder layout and shared brain'],
+  tools=['claude'], related='HANDOFF', pack=None,
+  body='''The idea: pay the expensive model to think and the cheap model to do the work. Anthropic built its own Research feature this way, with a lead agent that plans and subagents that search in parallel ([How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)).
+
+## Step 1: the planner
+In your main session, run `/model` and pick Opus, with effort set to extra high (xhigh). Then add this to CLAUDE.md:
+```
+You are the planner. Don't write the code yourself.
+For every task: break it into small jobs, hand each job to the worker subagent,
+then review what comes back against the goal before you report to me.
+```
+
+## Step 2: the crew
+Create `.claude/agents/worker.md`:
+```
+---
+name: worker
+description: Does one small, well-defined job handed over by the planner.
+model: haiku
+---
+Do only the job you were given.
+Before you report back, check your own work: run the tests or re-read the output against the job.
+If it fails, fix it and check again. Report what you changed and how you verified it.
+Read the files in brain/ that are relevant to the job before you start.
+```
+The `model: haiku` line is what makes the crew cheap.
+
+## Step 3: auto-compact at 40%
+In `.claude/settings.json`:
+```
+{
+  "env": { "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "40" }
+}
+```
+Claude Code then compacts the conversation once about 40% of the context is used, leaving room for big tasks. The setting can only make compaction happen earlier than the default, not later.
+
+## Step 4: the folder
+```
+your-project/
+├ CLAUDE.md          ← planner rules
+├ .claude/
+│ ├ settings.json    ← auto-compact
+│ ├ agents/
+│ │ └ worker.md      ← the Haiku crew
+│ └ skills/          ← repeatable jobs as skills
+└ brain/             ← the shared brain
+  ├ business.md      ← what you sell, to whom, prices
+  ├ clients.md       ← current clients and their rules
+  └ voice.md         ← how you write
+```
+When the crew gets something wrong twice, ask the planner to write the fix into the matching skill, so the skills keep improving.
+
+## Step 5: the shared brain
+Keep the facts about your business in `brain/`, in plain Markdown. Add this line to CLAUDE.md so the planner passes the right notes to every worker:
+```
+When you hand a job to a worker, tell it which brain/ files it needs.
+```
+
+## A note on cost
+Running several agents uses more tokens than one chat. The saving comes from who does the work: Haiku is far cheaper per token than Opus, so let Opus plan and review, and keep the bulk of the work on Haiku.''')
 ]
