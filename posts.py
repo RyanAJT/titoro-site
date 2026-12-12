@@ -2307,6 +2307,124 @@ rendering the full shot. Ask before installing anything.
 
 ## About cost
 Rendering on your own computer is free but slow. Cloud GPUs are fast and cost money by the hour. Set a spending limit before you let any agent rent machines.'''),
+  dict(kw='BOSS', cat='business', mins=4, plan='Claude Pro, Max, Team or Enterprise', reel=None,
+  title='Claude for Small Business: the plugin that does the late-night admin',
+  desc="Anthropic's free plugin for paid Claude plans connects your accounting, payments, email and CRM, then runs jobs like chasing invoices and a Monday brief. Setup and every command.",
+  get=['How to install it in 2 minutes', 'Which tools it connects to', 'Every slash command', 'Three jobs to try first'],
+  tools=['claude'], related='SYSTEM', pack=None,
+  body='''## What it is
+Claude for Small Business is an Anthropic plugin with ready-made jobs for owners: bills, payroll, invoices, leads, marketing and reports. It is included with a paid Claude plan (Pro, Max, Team or Enterprise). There is no extra charge for the plugin.
+
+Official guide: [How to install and use the Claude for Small Business plugin](https://claude.com/resources/tutorials/how-to-install-the-claude-for-small-business-plugin)
+
+## Install
+1. Open Claude (the website or the desktop app).
+2. Go to **Customize**, then **Plugins**, then **Discover**.
+3. Pick **Small Business** and click **Add**.
+4. Connect your tools when it asks.
+
+## Tools it connects to
+QuickBooks, Xero, MYOB, Zoho Books, Stripe, PayPal, Square, Shopify, Wix, HubSpot, Salesforce, Gmail, Microsoft 365, Google Calendar and Drive, Docusign, Canva, Mailchimp, Slack, Notion and more. Connect only what you use.
+
+## The slash commands
+Type `/` in the chat:
+- `/monday-brief`: one page with cash, sales, pipeline, calendar and your top priority
+- `/pay-the-bills`: codes bills, checks cash, lines up a payment run for you to approve
+- `/plan-payroll`: checks cash for payroll and drafts reminders for overdue invoices
+- `/close-month`: closes the books and writes the pack for your accountant
+- `/tax-prep`: prepares quarterly taxes or a 1099 list (US)
+- `/restock`: decides what to reorder and drafts purchase orders
+- `/report-pack`: runs your saved reports on a schedule
+- `/call-list`: today's top leads with talking points
+- `/grow-pipeline`: finds prospects and writes outreach
+- `/speed-to-lead`: answers new inquiries after hours with meeting times
+- `/marketing-monday`: weekly growth brief
+- `/reactivate`: finds lapsed customers and drafts win-back messages
+
+You can also ask in plain English, for example "chase my overdue invoices", which uses the invoice-chase skill: it ranks who owes you and drafts a reminder matched to each customer.
+
+## Three jobs to try first
+1. `/monday-brief` every Monday morning.
+2. "Chase my overdue invoices" once a week.
+3. `/speed-to-lead` so late-night inquiries get a reply.
+
+## Worth knowing
+- Nothing is sent, posted or paid until you approve it.
+- Claude can only see what your tool permissions allow.
+- Some features are US-first (payroll and tax). Check what applies where you are.'''),
+  dict(kw='BRANDKIT', cat='content', mins=3, plan='Any Claude plan', reel=None,
+  title='One brand folder that makes everything Claude makes look like you',
+  desc='Put your logo, fonts, colours, photos, past posts and one notes file in a folder, and tell Claude to read it first. The template and the exact instruction.',
+  get=['The folder template', 'What goes in notes.md', 'The one instruction to give Claude'],
+  tools=['claude'], related='FOLDER', pack=None,
+  body='''## The folder
+Make one folder called `brand` with this inside:
+```
+brand/
+  logo/        your logo files (SVG or PNG)
+  fonts/       font names or files
+  colours.md   your colours with hex codes
+  photos/      real photos of your product, shop and team
+  examples/    10 posts, slides or ads you already like
+  notes.md     every "no", and why
+```
+
+## notes.md (the part everyone skips)
+Every time you reject something Claude made, add one line with the reason:
+```
+- never purple: looks cheap on us
+- no stock photos: use real shop shots
+- logo bottom right, never centred
+- headlines in the serif only
+- one accent word per design, not whole blocks of colour
+```
+The reason matters more than the rule. It lets Claude handle cases you never listed.
+
+## Tell Claude to read it first
+**In the Claude app:** make a Project, upload the folder files, and put this in the project instructions.
+**In Claude Code:** put the folder in your project and add this to `CLAUDE.md`.
+```
+Before you make anything visual or write anything public,
+read /brand and follow notes.md. If something in notes.md
+conflicts with my request, ask me first.
+```
+
+## Keep it growing
+Each week, add the new "no" lines and one or two new examples you liked. The folder gets sharper and you stop repeating yourself.'''),
+  dict(kw='VAULT', cat='basics', mins=5, plan='Claude Code (any paid plan), free Obsidian', reel=None,
+  title='One Obsidian vault as shared memory for Claude Code and Codex',
+  desc='Claude forgets your business every new chat. Put it in one Obsidian folder that Claude Code and Codex both read and write. Setup, the two config lines and the free starter.',
+  get=['The vault folders to make', 'The line for CLAUDE.md and AGENTS.md', 'The free open-source starter'],
+  tools=['claude'], related='GOD', pack=None,
+  body='''## The idea
+[Obsidian](https://obsidian.md) is a free notes app. Every note is a plain text (Markdown) file in a folder on your computer, so any AI tool that can read files can read your notes. One folder becomes the memory every assistant shares.
+
+## Make the vault
+```
+vault/
+  business/offer.md        what you sell, prices, who it is for
+  business/customers.md    who buys, what they ask, what they object to
+  decisions.md             what you decided and why, with dates
+  what-worked.md           posts, offers and fixes that worked
+  inbox.md                 where agents add new things they learn
+```
+
+## Point your tools at it
+**Claude Code** reads `CLAUDE.md`. Add:
+```
+Read ~/vault before starting. Add anything new you learn about the business
+to ~/vault/inbox.md with today's date.
+```
+**Codex** reads `AGENTS.md`. Add the same lines.
+
+Now both read the same memory, and what one writes today the other reads tomorrow. Open the vault in Obsidian and use Graph view to see how your notes link.
+
+## Free starter
+[obsidian-mind](https://github.com/breferrari/obsidian-mind) is a free, open-source (MIT) vault set up for Claude Code, Codex CLI and Gemini CLI, with commands and hooks already written. Read its README for install steps; it needs Obsidian and Node.
+
+## Worth knowing
+- Keep passwords and client personal data out of the vault.
+- Review `inbox.md` weekly and move the good lines into the right note.'''),
   dict(kw='ROCKET', cat='basics', mins=3, plan='Any Claude plan', reel=None,
   title='Claude built a rocket engine you can take apart in your browser',
   desc='An interactive Raptor 3 built by Claude, with cutaway and exploded views, propellant flow and a working throttle. Plus the free skill and a prompt to build any machine the same way.',
