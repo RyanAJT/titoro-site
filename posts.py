@@ -2458,4 +2458,114 @@ Works best in Claude Code or in a Claude chat with artifacts turned on.
 
 ## Use it for your business
 Swap the machine for your own product, a process on your shop floor, or the thing you always have to explain to customers.'''),
+  dict(kw='SELL', cat='business', mins=6, plan='Claude Pro or Max, Claude Code', reel=None,
+  title='Sellbird: a free open-source sales agent that runs on your Claude plan',
+  desc='Sellbird finds companies that need what you sell, finds the decision maker, checks the email, then has Claude write and send personal cold emails. Setup and the warm-up step.',
+  get=['What Sellbird does', 'The one-line setup', 'The warm-up step that keeps you out of spam'],
+  tools=['claude'], related='LINKEDIN', pack=None,
+  body='''## What it is
+[Sellbird](https://github.com/ethanplusai/sellbird) is a free, open-source (AGPL-3.0) outbound sales agent for Claude Code. It used to be called Harvey.
+
+You tell it what you sell. It finds companies that fit, finds the person who decides, checks their email address is real, then Claude writes each one a personal cold email, sends it and drafts replies.
+
+It runs on your Claude Pro or Max plan through Claude Code, so there are no API keys and no per-email bill. Nothing is sent until you approve it.
+
+## Setup
+1. Install [Claude Code](https://claude.com/claude-code).
+2. Clone or download the repo and open the folder in Claude Code.
+3. Say:
+```
+set up Sellbird for me
+```
+Claude walks you through the rest. Read the README first so you know what each step does.
+
+## The warm-up step
+Do not send cold email from your main domain or from a brand-new inbox. Use a separate sending domain and warm the inbox up for two to three weeks first. The Sellbird README suggests a warm-up tool such as TrulyInbox. Start with a small daily volume and raise it slowly.
+
+## Worth knowing
+- Cold email rules differ by country (for example CAN-SPAM in the US and GDPR in Europe). Include who you are and an easy way to opt out.
+- Approve every email at the start until you trust the drafts.'''),
+  dict(kw='TERMINAL', cat='business', mins=5, plan='Free', reel=None,
+  title='Fincept Terminal: a free open-source alternative to a Bloomberg Terminal',
+  desc='One Bloomberg Terminal seat costs about $32,000 a year. Fincept Terminal is a free, open-source desktop app with market data, research, news, economic data and AI research.',
+  get=['What Fincept Terminal covers', 'Install steps for Mac and Linux', 'What it will not replace'],
+  tools=[], related='MONEY', pack=None,
+  body='''## The comparison
+A single Bloomberg Terminal subscription is about $32,000 a year. [Fincept Terminal](https://github.com/Fincept-Corporation/FinceptTerminal) is free and open source, with more than 30,000 stars on GitHub.
+
+It puts live market data, company research, news and economic data in one desktop app, with AI research tools built in. It is written in C++ as a native app, so it opens fast with no browser in between.
+
+## Install
+**Mac or Linux (from source):**
+```
+git clone https://github.com/Fincept-Corporation/FinceptTerminal.git
+cd FinceptTerminal
+chmod +x setup.sh && ./setup.sh
+```
+**Or download** a ready-made build (a macOS .dmg is available) from the repo's Releases page.
+
+Check the README for the current requirements before you install.
+
+## What it will not replace
+A trading desk pays for Bloomberg's data licences, chat network and support. For your own investing and research, Fincept covers most of what you would use.
+
+This is a research tool, not financial advice.'''),
+  dict(kw='MONEY', cat='basics', mins=4, plan='Claude Pro, Max or Ultra (US, beta)', reel=None,
+  title='Claude Personal Finance: connect your bank and ask about your money',
+  desc='Claude can now read your bank and card transactions through Plaid and answer questions in plain English. It is read-only. Setup and five questions to ask it first.',
+  get=['How to turn it on', 'What it can and cannot do', 'Five questions worth asking first'],
+  tools=['claude'], related='TERMINAL', pack=None,
+  body='''## What it is
+Personal Finance lets Claude read your bank and card accounts. You connect them through Plaid, then ask about your money in plain English. It can look at up to two years of transactions.
+
+It is read-only. Claude cannot move, spend or invest money.
+
+It is in beta for Pro, Max and Ultra plans, in the US for now. Anthropic's help page: [Personal Finance in Claude](https://support.claude.com/en/articles/18185620).
+
+## Turn it on
+Follow the steps on the help page above to connect your accounts through Plaid.
+
+## Five questions to ask first
+```
+How much do I have left before payday, after the bills due this week?
+What did I spend on food last month, and how does that compare with the month before?
+Which subscriptions am I still paying for? Flag any I have not used lately.
+What were my five biggest one-off purchases this year?
+Where could I cut $200 a month without changing my rent or bills?
+```
+
+## Worth knowing
+- Check the answers against your bank statement before making big decisions.
+- Claude is not a financial adviser.'''),
+  dict(kw='LINKEDIN', cat='content', mins=5, plan='Any Claude plan (Claude Code for the scoring scripts)', reel=None,
+  title='Eleven free Claude skills that run your LinkedIn',
+  desc='A free, open-source pack of eleven Claude skills for LinkedIn: posts from 21 hook formulas, comments, replies, profile score, weekly plan and a humanizer. Install and first prompts.',
+  get=['The eleven skills', 'How to install', 'The first three prompts to try'],
+  tools=['claude'], related='SELL', pack=None,
+  body='''## What it is
+[linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) is a free, open-source (MIT) pack of eleven Claude skills:
+
+- `/li-post` turns one idea into a post, with three hook options from 21 hook formulas.
+- `/li-comment` writes comments on other people's posts.
+- `/li-reply` sorts the comments on your post and drafts replies.
+- `/li-profile` scores your profile out of 100 and rewrites the weakest parts first.
+- `/li-plan` builds a weekly plan of what to post and who to engage with.
+- `/li-human` is the humanizer: it strips AI-style writing and scores the post.
+- `/li-carousel`, `/li-repurpose`, `/li-dm`, `/li-inbox` and `/li-audit` cover document posts, repurposing, DMs, your inbox and post reviews.
+
+No signup, no API key, nothing to connect to LinkedIn. You copy and post yourself, so nothing goes out until you say yes.
+
+## Install
+Easiest: paste the GitHub link into Claude and say:
+```
+install this skill and check that /li-post works
+```
+In Claude Code you can also clone the repo and copy the `skills/li-*` folders into `~/.claude/skills/`. Fill in `voice.md` first; every skill reads it.
+
+## First three prompts
+```
+/li-profile here is my LinkedIn profile: [paste]
+/li-post idea: the one mistake I see new clients make with [topic]
+/li-plan I post 3 times a week, my audience is [who]
+```'''),
 ]
