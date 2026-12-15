@@ -2568,4 +2568,70 @@ In Claude Code you can also clone the repo and copy the `skills/li-*` folders in
 /li-post idea: the one mistake I see new clients make with [topic]
 /li-plan I post 3 times a week, my audience is [who]
 ```'''),
+  dict(kw='BOTS', cat='business', mins=5, plan='Free app, pay per use for the AI', reel=None,
+  title='AnyModelBot: a free open-source team of AI bots on your own computer',
+  desc='AnyModelBot is a free, open-source desktop app for Windows, macOS and Linux. Each bot gets its own job, workspace and memory, and you can message it from Telegram, Slack or Discord.',
+  get=['What AnyModelBot does', 'How to install it', 'What it costs to run'],
+  tools=[], related='FILES', pack=None,
+  body='''## What it is
+[AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) is a free, open-source (MIT) desktop app for Windows, macOS and Linux, with a Docker option too.
+
+You create bots and give each one a job. Every bot has its own persona, default model, workspace and memory. Bots can read and write files, run commands in a sandbox, run background tasks and scheduled rules, and anything that needs your approval waits in a "needs you" queue.
+
+You can also reach your bots from chat apps: Telegram, Slack, Discord, WeChat and Feishu.
+
+## Install
+1. Download the installer for your system from the repo's **Releases** page (each release has a `SHA256SUMS` file to check the download).
+2. On first launch it opens your browser to sign in to Modelflare, so there is no key to copy.
+3. Create a bot, give it a job, and watch it work in the chat.
+
+Running it on a server? Use the Docker image from the README, and do not expose its port to the public internet.
+
+## What it costs
+The app has no subscription. The AI models are pay per use through Modelflare. Each task has a budget that defaults to $1, and scheduled rules default to $0.10 per run and $3 per month. You can change these.'''),
+  dict(kw='FILES', cat='basics', mins=4, plan='Free', reel=None,
+  title='rustyfiles: a free, faster File Explorer for Windows, written in Rust',
+  desc="rustyfiles is a free, open-source file manager for Windows 11 (Mac in beta). In the developer's own test it copied 10,000 small files in 1.8 s versus 25.6 s.",
+  get=['What makes it faster', 'The features worth trying first', 'How to install it (and the warning to click past)'],
+  tools=[], related='BOTS', pack=None,
+  body='''## What it is
+[rustyfiles](https://github.com/gelenmedya/rustyfiles) is a free, open-source (MIT) file manager written in Rust, built to replace File Explorer for everyday work.
+
+In the developer's own benchmark on one PC:
+- copying 10,000 small files: 1.8 s, versus 25.6 s in Windows
+- opening a 100,000-file folder: 281 ms, versus 2,318 ms in File Explorer
+
+## Worth trying first
+- **Space** previews the selected file (video, images, text, code, archives).
+- **ZIP, 7z, RAR, tar and ISO** open like normal folders (ZIP, 7z and tar can be edited).
+- **Ferry** sends files to another computer on the same network, encrypted, after pairing with a six-digit code. It is off until you turn it on.
+- **Folder rules** move, rename or recycle files by name, type, size or age, with a preview and undo.
+
+## Install
+- Windows 11 (x64 or ARM64): download `rustyfiles-win-Setup.exe` from the Releases page, or use Scoop: `scoop bucket add rustyfiles https://github.com/gelenmedya/scoop-rustyfiles` then `scoop install rustyfiles/rustyfiles`.
+- Mac: a beta DMG for Apple silicon on macOS 26.
+
+**The warning:** the Windows installer is not code-signed yet, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**. Every release is scanned on VirusTotal.'''),
+  dict(kw='WAN', cat='content', mins=6, plan='Free (needs a 24 GB GPU or a rented one)', reel=None,
+  title='Wan 2.2: make AI videos on your own computer for free',
+  desc="Wan 2.2 is Alibaba's open-source video model (Apache 2.0). The 5B version runs on a 24 GB card like an RTX 4090. Setup options and a prompt template you can use with Claude.",
+  get=['What hardware you need', 'The easiest way to run it', 'A prompt template for Claude'],
+  tools=['claude'], related='BOTS', pack=None,
+  body='''## What it is
+[Wan 2.2](https://github.com/Wan-Video/Wan2.2) is Alibaba's open-source video model (Apache 2.0). It makes short clips from a text prompt or an image, up to 720p. There is no subscription, no credits and no limit when you run it yourself.
+
+## Hardware
+- **TI2V-5B** (text and image to video, 720p at 24 fps): runs on a 24 GB graphics card such as an RTX 4090.
+- **T2V-A14B / I2V-A14B**: the larger models need far more memory (the official single-GPU command needs 80 GB).
+- No card like that? Rent a cloud GPU by the hour (for example a 24 GB or 48 GB card on RunPod or a similar service).
+
+## Easiest way to run it
+Use **ComfyUI**, which has built-in Wan 2.2 templates for text-to-video and image-to-video. Install ComfyUI, download the Wan 2.2 5B model files, open the template, type your prompt and run.
+
+## Prompt template (paste into Claude)
+```
+Write a Wan 2.2 video prompt for this idea: [your idea].
+Use one sentence each for: subject and action, camera move, lighting, setting, style.
+Keep it under 80 words. Give me 3 versions.
+```'''),
 ]
