@@ -60,6 +60,10 @@ section{padding:100px 0;position:relative}
 .col li{list-style:none;padding:10px 0;border-top:1px solid var(--line);display:flex;gap:12px;font-size:16px}
 .col li::before{content:"✕";color:var(--no);font-weight:800}.col.win li::before{content:"✓";color:var(--ok)}
 /* reels */
+.cats{display:inline-flex;gap:6px;margin-top:36px;padding:6px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.cats button{font:700 16px var(--G);color:var(--ink2);background:none;border:0;padding:10px 18px;border-radius:11px;cursor:pointer}
+.cats button.on{background:var(--ac);color:var(--acink)}
+.cat[hidden]{display:none}
 .reels{display:flex;gap:22px;justify-content:center;margin-top:50px;flex-wrap:wrap}
 .reels figure{width:260px}.reels figcaption{margin-top:14px;font:700 17px var(--G)}.reels figcaption small{display:block;font-weight:400;color:var(--ink2);font-size:14px}
 /* styles */
@@ -114,13 +118,14 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--ink2);font-si
 </div></section>
 
 <section id="see" class="c"><div class="wrap">
-  <span class="mono">The top 3 styles</span>
+  <span class="mono">What it makes</span>
   <h2 style="margin-top:16px">Pick a look. <em>Claude does the rest.</em></h2>
-  <div class="reels" data-r>
-    <figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/faceid2.jpg" data-src="/media/devs/faceid2.mp4"></video></div><figcaption>3D Animated Explainers<small>How things work: cutaways, live readings, camera dives</small></figcaption></figure>
-    <figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/iso.jpg" data-src="/media/styles/iso.mp4"></video></div><figcaption>Isometric<small>Systems, flows and how a business runs</small></figcaption></figure>
-    <figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/reddoc.jpg" data-src="/media/styles/reddoc.mp4"></video></div><figcaption>Red Documentary<small>Exposés, hard truths and big claims</small></figcaption></figure>
+  <div class="cats" role="tablist">
+    <button class="on" data-c="3d">3D Explainers</button><button data-c="mg">Motion Graphics</button><button data-c="pr">Product Reveals</button>
   </div>
+  <div class="reels cat" data-c="3d"><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/faceid2.jpg" data-src="/media/devs/faceid2.mp4"></video></div><figcaption>How Face ID sees you<small>Cutaways, live readings, camera dives</small></figcaption></figure><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/gps.jpg" data-src="/media/devs/gps.mp4"></video></div><figcaption>How GPS finds you<small>A city map that builds itself, then space</small></figcaption></figure></div>
+  <div class="reels cat" data-c="mg" hidden><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/iso.jpg" data-src="/media/styles/iso.mp4"></video></div><figcaption>Isometric<small>Systems, flows, how a business runs</small></figcaption></figure><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/reddoc.jpg" data-src="/media/styles/reddoc.mp4"></video></div><figcaption>Red Documentary<small>Exposés and hard truths</small></figcaption></figure><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/cartoon.jpg" data-src="/media/styles/cartoon.mp4"></video></div><figcaption>Night Cartoon<small>Friendly stories that sell</small></figcaption></figure></div>
+  <div class="reels cat" data-c="pr" hidden><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/product.jpg" data-src="/media/devs/product.mp4"></video></div><figcaption>Sneaker drop<small>Fly-in, light sweep, spec callouts, price</small></figcaption></figure><div class="step" style="width:300px;align-self:center;text-align:left"><span class="n">HOW</span><h3>One product photo in</h3><p>Claude cuts it out, builds the studio, adds the light sweep and spec callouts, and counts up your price. A launch reel without a photoshoot.</p></div></div>
   <p class="small" style="justify-content:center;margin-top:30px"><span><b>+ 10 more styles</b> included in every folder</span></p>
 </div></section>
 
@@ -163,7 +168,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--ink2);font-si
       <ul><li>11 business reel styles</li><li>Scout, hooks and scripts in your voice</li><li>Captions, music and sound effects</li><li>Comment-to-DM guide</li></ul>
       <a class="btn ghost" href="https://buy.stripe.com/5kQ5kv2V9e970hC4tfg3600">Get the Content Engine</a></div>
     <div class="tier hot"><h3>Explainer Folder</h3><div class="p">$49 <small>one-time</small></div><p class="who">For animated explainers like @tito.devs.</p>
-      <ul><li>Everything in the Content Engine</li><li>The cutaway explainer style</li><li>Research and fact-checked scripts</li><li>Animated presenter that moves with the voice</li><li>New styles added free</li></ul>
+      <ul><li>Everything in the Content Engine</li><li>3D explainer and product reveal styles</li><li>Research and fact-checked scripts</li><li>Animated presenter that moves with the voice</li><li>New styles added free</li></ul>
       <a class="btn" href="https://ig.me/m/tito.devs?text=FOLDER">Get the folder →</a></div>
     <div class="tier"><h3>Folder + Your Character</h3><div class="p">$79 <small>one-time</small></div><p class="who">Your own cartoon presenter, like the helmet guy.</p>
       <ul><li>Everything in the Explainer Folder</li><li>A cartoon of you or your brand</li><li>9 poses, ready for every reel</li><li>Set up for you</li></ul>
@@ -193,6 +198,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--ink2);font-si
 <footer><div class="wrap"><span>© tito.devs · a titoro project · created by orca.agentics</span><span><a href="/disclosure/">Disclosure</a> · Not affiliated with Anthropic.</span></div></footer>
 
 <script>
+document.querySelectorAll('.cats button').forEach(b => b.onclick = () => { document.querySelectorAll('.cats button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.cat').forEach(c => { c.hidden = c.dataset.c !== b.dataset.c; c.querySelectorAll('video').forEach(v => { if (!c.hidden) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }); }); });
 // play videos only while on screen; reveal sections on scroll
 const io = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) { if (!v.src && v.dataset.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }), { rootMargin: '200px' });
 document.querySelectorAll('video[data-src]').forEach(v => io.observe(v));
