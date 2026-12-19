@@ -2634,4 +2634,51 @@ Write a Wan 2.2 video prompt for this idea: [your idea].
 Use one sentence each for: subject and action, camera move, lighting, setting, style.
 Keep it under 80 words. Give me 3 versions.
 ```'''),
+  dict(kw='PAPER', cat='content', mins=6, plan='Free (Claude plan you already use)', reel=None,
+  title='Sketch to paper-cutout reel: the prompt and storyboard template',
+  desc='Draw your beats as stick figures, hand Claude the storyboard and a paper style guide, and it writes and renders a paper-cutout explainer video. The template, the style guide and the prompt.',
+  get=['The storyboard template', 'The paper style guide to paste', 'The prompt that builds and renders the reel'],
+  tools=['claude'], related='WAN', pack=None,
+  body='''## How it works
+1. **Sketch every beat** on the storyboard below. Stick figures are fine. One box per line of your script.
+2. **Hand Claude the storyboard and the style guide.** Claude turns each sketch into paper cutouts: torn edges, halftone dots, print grain and one red accent.
+3. **Claude writes the motion** for every beat as code and renders it to an MP4. Change one line (a colour, a word, a timing) and it renders again.
+
+You need Claude Code (or any setup where Claude can run code), so it can write the page and render the video on your computer.
+
+## Storyboard template
+Copy this, one row per beat. Photograph your sketches and attach them, or describe them in words.
+```
+BEAT | LINE (what the voice says)        | SKETCH (what is on screen)       | SECONDS
+1    | Missed a call? That's a customer. | phone ringing, nobody answers    | 3
+2    | Every missed call is lost money.  | cash flying out of a wallet      | 3
+3    | AI picks up and answers for you.  | chat bubble + small robot        | 3
+4    | The booking lands in your diary.  | calendar with a big tick         | 3
+```
+
+## Paper style guide (save as paper-style.md)
+```
+Look: paper cutout collage on a cream sheet (#ece3cf).
+Colours: ink black #141414, cream #ece3cf, off-white #fbf8f1, ONE red accent #e2523f.
+Every shape is a cut-out piece of paper: slightly torn, uneven edges, never perfect vectors.
+Each piece casts a small hard shadow (6-8 px, 30% black) so it looks lifted off the page.
+Fill large areas with halftone dots (black or red, about 11 px apart) instead of flat colour.
+Add a light print-grain texture over the whole card.
+No gradients, no glows, no 3D. Bold, simple shapes a child could cut out.
+Motion: pieces slide or drop in with a quick ease-out and a tiny overshoot; something always moves.
+Format: 1080x1920, 30 fps. Keep everything inside the middle 900 px.
+```
+
+## The prompt (paste into Claude Code)
+```
+Make a paper-cutout explainer reel from my storyboard (attached).
+Follow paper-style.md exactly.
+For each beat, build the scene from my sketch and animate what the line says.
+Write it as one HTML page with a render(t) function, then render it to reel.mp4
+at 1080x1920, 30 fps, using a headless browser and ffmpeg.
+Show me 3 still frames from each beat before the full render.
+```
+
+## Change one line
+After the first render, ask for small changes in plain words: "make the paper teal", "slow beat 2 down", "swap the robot for a phone". Claude edits the code and renders again.'''),
 ]
