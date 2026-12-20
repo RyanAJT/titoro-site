@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>You're in · Explainer Folder · tito.devs</title><meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0a0b0e"><link rel="icon" href="/favicon.svg?v=2">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@500&family=Instrument+Serif:ital@1&display=swap');
+:root{--bg:#0a0b0e;--card:#121317;--card2:#191a20;--line:#ffffff14;--ink:#f4f5f8;--ink2:#9fa4b2;--ac:#3dd6e8;--ac2:#8beaf4;--acd:#127a87;--acink:#04181b;--ok:#2fd18f;--ease:cubic-bezier(.16,1,.3,1);--G:Geist,system-ui,sans-serif;--M:'Geist Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(60% 560px at 70% -120px,#13394233,transparent 70%),var(--bg);color:var(--ink);font:400 17px/1.6 var(--G);overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse 70% 55% at 60% 0%,#000 20%,transparent 75%);opacity:.6}
+a{color:inherit;text-decoration:none}
+em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--ac2);letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:28px}
+.mono{font:500 12.5px var(--M);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+h1{font:900 clamp(44px,6.4vw,84px)/.95 var(--G);letter-spacing:-.055em}
+h2{font:800 clamp(32px,4.4vw,52px)/1 var(--G);letter-spacing:-.045em}
+section{padding-block:96px}
+.lead{color:var(--ink2);font-size:19px;max-width:520px;margin-top:20px}
+
+/* top */
+.top{position:sticky;top:12px;z-index:20;margin-top:12px}
+.top>div{display:flex;align-items:center;justify-content:space-between;height:58px;padding:0 10px 0 18px;border-radius:16px;border:1px solid var(--line);background:#0a0b0ecc;backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:9px;font:800 19px var(--G);letter-spacing:-.03em}.logo svg{width:26px;height:26px}
+.ok{display:inline-flex;align-items:center;gap:8px;font:600 14px var(--G);color:var(--ink2)}.ok i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px #2fd18f22}
+.help{font:600 14px var(--G);padding:9px 14px;border-radius:11px;border:1px solid var(--line)}.help:hover{border-color:var(--ac)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:18px 28px;border-radius:15px;background:var(--ac);color:var(--acink);font:800 18px var(--G);box-shadow:0 6px 0 var(--acd),0 22px 50px #3dd6e833;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--acd),0 26px 60px #3dd6e855}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--acd)}
+.btn svg{width:20px;height:20px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-block:72px 40px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;border:1px solid var(--line);background:#ffffff06;font:600 14px var(--G);margin-bottom:26px}
+.pill b{padding:3px 9px;border-radius:999px;background:#2fd18f1f;color:var(--ok);font:600 12px var(--M);letter-spacing:.06em}
+.dlrow{margin-top:34px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.dlrow small{color:var(--ink2);font-size:14px;line-height:1.4}
+.facts{display:flex;gap:34px;margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
+.facts b{display:block;font:800 30px var(--G);letter-spacing:-.04em}.facts span{font-size:14px;color:var(--ink2)}
+.phone{position:relative;justify-self:center;width:min(300px,78vw)}
+.phone .ph{aspect-ratio:9/16;border-radius:38px;background:#000;padding:8px;border:1px solid #ffffff22;box-shadow:0 50px 90px -40px #000,0 0 0 8px #15161b,0 0 80px #3dd6e822}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:30px;display:block}
+.tagf{position:absolute;padding:10px 14px;border-radius:13px;background:#14151bf0;border:1px solid var(--line);font:600 13px var(--G);white-space:nowrap;box-shadow:0 20px 40px -20px #000;backdrop-filter:blur(8px)}
+.tagf.a{left:-58px;top:18%}.tagf.b{right:-46px;bottom:16%}
+.tagf i{font-style:normal;color:var(--ac)}
+
+/* kit */
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+.head p{color:var(--ink2);max-width:380px}
+.kit{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.sk{position:relative;display:grid;grid-template-columns:132px 1fr;gap:22px;padding:22px;border-radius:22px;background:var(--card);border:1px solid var(--line);transition:border-color .3s,transform .4s var(--ease)}
+.sk:hover{border-color:#3dd6e855;transform:translateY(-3px)}
+.art{height:132px;border-radius:16px;background:var(--card2);border:1px solid var(--line);position:relative;overflow:hidden}
+.sk h3{font:800 22px var(--G);letter-spacing:-.03em;margin:6px 0 4px}
+.sk p{color:var(--ink2);font-size:15px;line-height:1.5}
+.say{display:inline-block;margin-top:12px;font:500 13px var(--M);color:var(--ac2);background:#3dd6e810;border:1px solid #3dd6e82a;padding:6px 10px;border-radius:9px}
+.get{position:absolute;top:18px;right:18px;font:600 13px var(--G);color:var(--ink2);display:flex;align-items:center;gap:6px}
+.get:hover{color:var(--ac)}.get svg{width:15px;height:15px}
+/* tiny illustrations */
+.radar::before,.radar::after{content:"";position:absolute;left:50%;top:50%;width:96px;height:96px;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #3dd6e833}
+.radar::after{width:48px;height:48px}
+.radar i{position:absolute;left:50%;top:50%;width:48px;height:48px;transform-origin:0 0;background:conic-gradient(from 0deg,#3dd6e866,transparent 70deg);border-radius:0 0 48px 0;animation:sweep 3s linear infinite}
+.radar b{position:absolute;margin:-3px;width:7px;height:7px;border-radius:50%;background:var(--ac);box-shadow:0 0 10px var(--ac)}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.lines{padding:20px 16px;display:flex;flex-direction:column;gap:9px}
+.lines span{height:9px;border-radius:5px;background:#ffffff1a}
+.lines span.h{background:var(--ac);width:62%}
+.mini{display:grid;place-items:center}
+.mini div{width:54px;height:96px;border-radius:10px;border:2px solid #ffffff33;padding:8px 6px;display:flex;align-items:end;gap:4px}
+.mini div i{flex:1;background:#ffffff33;border-radius:2px}.mini div i.t{background:var(--ac)}
+.dm{padding:18px 14px;display:flex;flex-direction:column;gap:8px}
+.dm span{font:600 11px var(--G);padding:7px 10px;border-radius:12px;max-width:85%}
+.dm .u{background:#ffffff14;align-self:flex-start;border-bottom-left-radius:4px}
+.dm .m{background:var(--ac);color:var(--acink);align-self:flex-end;border-bottom-right-radius:4px}
+.bonus{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 24px;border-radius:18px;border:1px dashed #ffffff2a}
+.bonus b{font-weight:700}.bonus span{color:var(--ink2);font-size:15px}
+.bonus a{font:700 15px var(--G);color:var(--ac);white-space:nowrap}
+
+/* styles */
+.styles{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 16px}
+.st video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;border:1px solid var(--line);display:block;background:#000;transition:transform .5s var(--ease)}
+.st:hover video{transform:translateY(-6px) rotate(-1deg)}
+.st b{display:block;margin-top:10px;font:700 16px var(--M)}.st span{font-size:13.5px;line-height:1.4;color:var(--ink2);display:block}
+
+/* setup */
+.steps{display:grid;gap:16px}
+.step{display:grid;grid-template-columns:72px 1fr 1fr;gap:28px;align-items:center;padding:28px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.n{font:900 44px var(--G);letter-spacing:-.05em;color:#ffffff26}
+.step h3{font:800 24px var(--G);letter-spacing:-.03em}
+.step p{color:var(--ink2);font-size:15.5px;margin-top:6px}
+.step p b{color:var(--ink);font-weight:600}
+.ui{border-radius:16px;background:#0d0e12;border:1px solid var(--line);padding:16px;font-size:14px}
+.ui .crumb{font:500 12px var(--M);color:var(--ink2);margin-bottom:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.sw{width:38px;height:22px;border-radius:99px;background:var(--ac);position:relative;flex:none}.sw::after{content:"";position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+.file{display:flex;align-items:center;gap:10px;font:500 13px var(--M)}.file::before{content:"";width:16px;height:20px;border-radius:3px;background:#ffffff22}
+.chk{color:var(--ok);font:700 13px var(--G)}
+.copy{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:11px 12px;border-radius:11px;background:#ffffff08;border:1px solid var(--line);color:var(--ink);font:500 14px var(--M);cursor:pointer;text-align:left;margin-top:8px}
+.copy:first-child{margin-top:0}
+.copy:hover{border-color:var(--ac)}
+.copy small{font:600 11px var(--G);color:var(--ink2);text-transform:uppercase;letter-spacing:.06em;flex:none}
+.copy.done small{color:var(--ok)}
+.warn{margin-top:12px;font-size:14px;color:var(--ac2)}
+
+/* help */
+.faq{display:grid;gap:10px;max-width:760px}
+details{border-radius:16px;background:var(--card);border:1px solid var(--line);padding:18px 22px}
+summary{cursor:pointer;font:700 17px var(--G);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--ac);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink2);margin-top:10px;font-size:15.5px}
+.end{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:34px;border-radius:24px;background:linear-gradient(120deg,#0f2a30,#121317 60%);border:1px solid #3dd6e833;margin-top:56px}
+.end h3{font:800 28px var(--G);letter-spacing:-.03em}.end p{color:var(--ink2);margin-top:4px}
+footer{padding:40px 0 70px;color:#6d717c;font-size:13px}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:40px;padding-top:48px}
+  .phone{width:min(240px,62vw)}.tagf.a{left:-40px}.tagf.b{right:-34px}
+  .kit{grid-template-columns:1fr}
+  .styles{grid-template-columns:repeat(2,1fr)}
+  .step{grid-template-columns:1fr;gap:16px}
+  section{padding-block:64px}
+}
+@media (max-width:520px){
+  .wrap{padding-inline:18px}
+  .sk{grid-template-columns:1fr}.art{height:110px}.get{position:static;margin-top:14px;color:var(--ac)}
+  .facts{gap:22px}.facts b{font-size:24px}
+  .tagf{display:none}
+  .ok span{display:none}
+  .bonus{flex-direction:column;align-items:flex-start}
+  .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){.radar i{animation:none}}
+</style>
+<style>.ty{max-width:640px;margin:0 auto;padding:120px 24px 80px}.ty h1{font:800 clamp(38px,6vw,56px)/1.05 var(--G);letter-spacing:-.03em;margin-bottom:18px}.ty p{color:var(--ink2);margin-bottom:16px}.ty ol{margin:28px 0;padding-left:22px}.ty li{margin-bottom:12px}.ty .b{display:inline-block;margin-top:12px;padding:14px 22px;border-radius:12px;background:var(--ac);color:var(--acink);font-weight:700}</style>
+</head><body><main class="ty">
+<h1>You're in. <em>Thank you.</em></h1>
+<p>Your payment went through. Here's what happens next:</p>
+<ol>
+<li><b>Within 24 hours</b> we send the Explainer Folder to the Instagram handle you gave at checkout, from <b>@tito.devs</b>.</li>
+<li id="char" hidden><b>Your character:</b> reply to that DM with 2–3 photos of you (or your logo) and the vibe you want. We send your 9 poses back, ready to drop into reels.</li>
+<li>Open the folder in Claude (Pro or above), type a topic, and your first explainer renders.</li>
+</ol>
+<p>Want it faster, or nothing arrived? DM us and we'll sort it out right away.</p>
+<a class="b" href="https://ig.me/m/tito.devs?text=PAID">DM @tito.devs →</a>
+<p style="margin-top:36px;font-size:14px">7-day money-back guarantee: DM us within 7 days.</p>
+</main><script>if(new URLSearchParams(location.search).has('character'))document.getElementById('char').hidden=false</script></body></html>
