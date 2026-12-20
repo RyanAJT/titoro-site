@@ -1,203 +1,356 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Explainer Folder · animated explainers made by Claude · tito.devs</title>
-<meta name="description" content="Give Claude a topic, get a finished animated explainer reel: script, voice, motion graphics, captions and sound. The folder behind @tito.devs.">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0a0b0e"><link rel="icon" href="/favicon.svg?v=2"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="Make explainer reels people can't scroll past"><meta property="og:description" content="The folder behind @tito.devs. One topic in, one finished animated reel out."><meta property="og:image" content="https://titoro.xyz/media/devs/gps.jpg">
+<title>The Explainer Folder · 3D explainer reels made by Claude · tito.devs</title>
+<meta name="description" content="Give Claude a topic, get a finished 3D explainer reel: research, script, voice, animation, captions and sound. The folder behind @tito.devs. $49 one-time, Content Engine included.">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#07080c"><link rel="icon" href="/favicon.svg?v=2"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Type a topic. Get a 3D explainer reel."><meta property="og:description" content="The folder behind @tito.devs. $49 one-time, Content Engine included."><meta property="og:image" content="https://titoro.xyz/media/devs/r_tap.jpg">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@500&family=Instrument+Serif:ital@1&display=swap');
-:root{--bg:#0a0b0e;--card:#141519;--card2:#1b1c22;--line:#ffffff12;--ink:#f4f5f8;--ink2:#9fa4b2;--ac:#3dd6e8;--ac2:#8beaf4;--acd:#127a87;--acink:#04181b;--ok:#2fd18f;--no:#ef5b5b;--ease:cubic-bezier(.16,1,.3,1);--G:Geist,system-ui,sans-serif}
+:root{--bg:#07080c;--card:#111318;--card2:#181a21;--line:#ffffff12;--line2:#ffffff20;--ink:#f4f5f8;--ink2:#9ba1b0;--ac:#3dd6e8;--ac2:#8beaf4;--acd:#127a87;--acink:#04181b;--ok:#2fd18f;--no:#ef5b5b;--gold:#ffd36b;--ease:cubic-bezier(.16,1,.3,1);--G:Geist,system-ui,sans-serif;--M:'Geist Mono',ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;overflow-x:clip}
-body{background:radial-gradient(70% 520px at 50% -80px,#12324233,transparent 70%),linear-gradient(180deg,#0c0f17 0,#0a0c13 720px,#07080c 1400px,#040506 2600px,#030304 100%);color:var(--ink);font:400 17px/1.6 var(--G);overflow-x:hidden}
-body::before{content:"";position:fixed;inset:-80px;z-index:-1;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%);animation:grid 18s linear infinite}
-@keyframes grid{to{transform:translate(80px,80px)}}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--G);overflow-x:hidden}
 a{color:inherit;text-decoration:none}
+img,video{display:block}
 .wrap{max-width:1200px;margin:0 auto;padding-inline:24px}
-.mono{font:500 12px 'Geist Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ac)}
-em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--ac2);letter-spacing:-.01em}
-h1{font:900 clamp(44px,6.6vw,88px)/.95 var(--G);letter-spacing:-.055em}
-h2{font:800 clamp(34px,4.8vw,60px)/1 var(--G);letter-spacing:-.05em}
-h1 em,h2 em{font-size:1.08em}
-.lead{color:var(--ink2);font-size:19px;max-width:580px;margin-top:18px}
-section{padding:100px 0;position:relative}
+em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--ac2)}
+h1{font:900 clamp(44px,6.2vw,84px)/.95 var(--G);letter-spacing:-.055em}
+h2{font:800 clamp(34px,4.6vw,58px)/1.02 var(--G);letter-spacing:-.05em}
+h1 em,h2 em{font-size:1.08em;letter-spacing:-.02em}
+h3{font:700 20px/1.25 var(--G);letter-spacing:-.02em}
+.lead{color:var(--ink2);font-size:19px;max-width:560px;margin-top:18px}
+.mono{font:500 12px var(--M);letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}
+section{padding:110px 0;position:relative}
 .c{text-align:center}.c .lead{margin-inline:auto}
-.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#ffffff08;font:600 15px var(--G)}
-.badge i{color:var(--ac);font-style:normal}
-.top{position:sticky;top:12px;z-index:30;margin:12px auto 0;max-width:1200px;padding-inline:24px}
-.top>div{display:flex;align-items:center;justify-content:space-between;height:62px;padding:0 10px 0 20px;border-radius:18px;border:1px solid var(--line);background:#0a0b0ecc;backdrop-filter:blur(14px)}
-.logo{display:flex;align-items:center;gap:10px;font:800 20px var(--G);letter-spacing:-.03em}.logo img{width:34px;height:34px;object-fit:contain}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:14px;background:var(--ac);color:var(--acink);font:800 17px var(--G);box-shadow:0 6px 0 var(--acd),0 20px 50px #3dd6e833;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
-.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--acd)}
-.btn.sm{padding:10px 18px;font-size:15px;box-shadow:0 4px 0 var(--acd)}.btn.xl{padding:20px 34px;font-size:20px}
-.btn.ghost{background:var(--card2);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
-.small{font-size:14px;color:var(--ink2);margin-top:14px;display:flex;gap:16px;flex-wrap:wrap}.small b{color:var(--ink);font-weight:600}
-.ph{position:relative;aspect-ratio:9/16;border-radius:30px;padding:8px;background:#050507;box-shadow:0 0 0 1px #ffffff1f,0 30px 60px #000a}
-.ph video{width:100%;height:100%;object-fit:cover;border-radius:23px;display:block;background:#111}
+.head{max-width:760px;margin:0 auto 56px;text-align:center}.head h2{margin-top:14px}
+/* background: moving grid + soft orbs that move with scroll */
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bg::before{content:"";position:absolute;inset:-80px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse 80% 60% at 50% 15%,#000 15%,transparent 75%);animation:grid 20s linear infinite}
+@keyframes grid{to{transform:translate(80px,80px)}}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35}
+.orb.a{width:560px;height:560px;background:#1b6f7c;left:-160px;top:-120px}.orb.b{width:480px;height:480px;background:#173a6e;right:-140px;top:420px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:14px;background:var(--ac);color:var(--acink);font:800 17px var(--G);box-shadow:0 6px 0 var(--acd),0 18px 50px #3dd6e844;transition:transform .2s var(--ease),box-shadow .2s var(--ease);white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--acd),0 24px 60px #3dd6e866}.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--acd)}
+.btn.xl{padding:20px 32px;font-size:19px}.btn.sm{padding:11px 18px;font-size:15px;box-shadow:0 4px 0 var(--acd)}
+.btn .pr{padding:3px 9px;border-radius:8px;background:#04181b22;font-weight:900}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2);box-shadow:none}.ghost:hover{box-shadow:none;background:#ffffff08}
+/* nav */
+.top{position:sticky;top:12px;z-index:40;margin:12px auto 0;max-width:1200px;padding-inline:24px}
+.top>div{display:flex;align-items:center;gap:22px;height:62px;padding:0 10px 0 18px;border-radius:18px;border:1px solid var(--line);background:#0a0b0ecc;backdrop-filter:blur(16px)}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px var(--G);letter-spacing:-.03em;margin-right:auto}.logo img{width:32px;height:32px;object-fit:contain}
+.top nav{display:flex;gap:22px;font:600 15px var(--G);color:var(--ink2)}.top nav a:hover{color:var(--ink)}
+.top .price{font:800 16px var(--G)}.top .price small{color:var(--ink2);font-weight:500;font-size:13px}
 /* hero */
-.hero{padding:70px 0 80px}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.hero .stage{position:relative;width:min(340px,80vw);margin-inline:auto}
-.hero .ph{rotate:3deg;animation:bob 6s ease-in-out infinite;box-shadow:0 0 0 1px #ffffff1f,0 40px 80px #000a,0 0 140px #3dd6e822}
-.hero .mascot{position:absolute;right:-200px;bottom:10px;width:180px;filter:drop-shadow(0 20px 30px #000a);animation:bob 5s ease-in-out infinite reverse}
-.fchip{position:absolute;z-index:2;padding:10px 14px;border-radius:14px;background:#1b1c22e6;border:1px solid var(--line);backdrop-filter:blur(8px);font:700 14px var(--G);white-space:nowrap;box-shadow:0 20px 40px #0008}
-.fchip i{font-style:normal;color:var(--ok);margin-right:6px}
-@keyframes bob{50%{transform:translateY(-10px)}}
-.proof{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
-.stat{padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);min-width:170px}
-.stat b{display:block;font:900 28px var(--G);letter-spacing:-.04em}.stat span{display:block;font-size:13px;line-height:1.35;color:var(--ink2)}
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
-.step{padding:28px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
-.step .n{font:800 15px 'Geist Mono',monospace;color:var(--ac)}
-.step h3{font:800 24px var(--G);letter-spacing:-.03em;margin:10px 0 6px}.step p{color:var(--ink2);font-size:16px}
-.step code{display:block;margin-top:14px;padding:12px 14px;border-radius:12px;background:#07080b;border:1px solid var(--line);font:500 14px 'Geist Mono',monospace;color:var(--ac2)}
-/* compare */
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:50px}
-.col{padding:30px;border-radius:22px;border:1px solid var(--line);background:var(--card)}
-.col.win{background:linear-gradient(180deg,#0f2a2f,#101318);border-color:#3dd6e855}
-.col h3{font:800 22px var(--G);letter-spacing:-.03em;margin-bottom:16px}
-.col li{list-style:none;padding:10px 0;border-top:1px solid var(--line);display:flex;gap:12px;font-size:16px}
-.col li::before{content:"✕";color:var(--no);font-weight:800}.col.win li::before{content:"✓";color:var(--ok)}
-/* reels */
-.cats{display:inline-flex;gap:6px;margin-top:36px;padding:6px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
-.cats button{font:700 16px var(--G);color:var(--ink2);background:none;border:0;padding:10px 18px;border-radius:11px;cursor:pointer}
-.cats button.on{background:var(--ac);color:var(--acink)}
-.cat[hidden]{display:none}
-.reels{display:flex;gap:22px;justify-content:center;margin-top:50px;flex-wrap:wrap}
-.reels figure{width:260px}.reels figcaption{margin-top:14px;font:700 17px var(--G)}.reels figcaption small{display:block;font-weight:400;color:var(--ink2);font-size:14px}
-/* styles */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px;margin-top:50px}
-.grid figure .ph{border-radius:22px;padding:6px}.grid figure .ph video{border-radius:17px}
-.grid figcaption{margin-top:10px;font:700 15px var(--G)}.grid figcaption small{display:block;font-weight:400;color:var(--ink2);font-size:13px}
-.grid .new{position:absolute;top:14px;left:14px;z-index:2;padding:4px 9px;border-radius:8px;background:var(--ac);color:var(--acink);font:800 11px var(--G);letter-spacing:.04em}
-/* benefits */
-.bens{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
-.ben{padding:24px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
-.ben b{display:block;font:800 19px var(--G);letter-spacing:-.02em;margin-bottom:6px}.ben span{color:var(--ink2);font-size:15px}
-/* price */
-.tiers{display:grid;grid-template-columns:1fr;gap:18px;margin:50px auto 0;max-width:440px;align-items:stretch}
-.tier{display:flex;flex-direction:column;padding:30px;border-radius:24px;background:var(--card);border:1px solid var(--line);text-align:left}
-.tier.hot{background:linear-gradient(180deg,#0f2a2f,#101318);border-color:#3dd6e888;box-shadow:0 30px 80px #3dd6e81a;position:relative}
-.tier.hot::before{content:"Everything included";position:absolute;top:-13px;left:30px;padding:5px 12px;border-radius:999px;background:var(--ac);color:var(--acink);font:800 12px var(--G)}
-.tier h3{font:800 22px var(--G);letter-spacing:-.03em}.tier .p{font:900 50px var(--G);letter-spacing:-.05em;margin:10px 0 2px}.tier .p small{font:500 15px var(--G);color:var(--ink2);letter-spacing:0}
-.tier .who{color:var(--ink2);font-size:15px;min-height:46px}
-.tier ul{margin:20px 0 26px;flex:1}.tier li{list-style:none;padding:8px 0;display:flex;gap:10px;font-size:15px;border-top:1px solid var(--line)}.tier li::before{content:"✓";color:var(--ok);font-weight:800}
-.tier .btn{width:100%}
-.dfy{margin-top:18px;padding:22px 28px;border-radius:20px;border:1px solid var(--line);background:var(--card);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;text-align:left}
-.dfy b{font:800 19px var(--G)}.dfy span{color:var(--ink2);font-size:15px;display:block}
+.hero{padding:70px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 8px;border-radius:999px;border:1px solid var(--line2);background:#ffffff08;font:600 14px var(--G)}
+.badge b{padding:3px 9px;border-radius:999px;background:var(--ac);color:var(--acink);font-size:12px}
+.buy{margin-top:30px;padding:20px;border-radius:22px;border:1px solid var(--line2);background:linear-gradient(180deg,#151820,#0e1015);box-shadow:0 30px 80px -30px #000;max-width:540px}
+.buy .row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.buy .amt{font:900 52px/1 var(--G);letter-spacing:-.05em}.buy .amt small{font:500 15px var(--G);color:var(--ink2);letter-spacing:0;margin-left:6px}
+.buy .inc{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:10px;background:#ffffff0a;border:1px solid var(--line);font:600 13px var(--G);color:#dfe4ec}
+.chip svg{width:15px;height:15px;color:var(--ac)}
+.trust{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;color:var(--ink2);font-size:14px}.trust span{display:inline-flex;align-items:center;gap:6px}.trust svg{width:15px;height:15px;color:var(--ok)}
+.stage{position:relative;height:640px;perspective:1400px}
+.rig{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s var(--ease)}
+.phone{position:absolute;width:250px;aspect-ratio:9/16;border-radius:34px;padding:8px;background:linear-gradient(160deg,#2a2d36,#101116);box-shadow:0 50px 90px -30px #000,inset 0 0 0 1px #ffffff1a}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover;border-radius:27px;background:#000}
+.phone.p1{left:50%;top:40px;margin-left:-125px;z-index:3;width:270px;margin-left:-135px}
+.phone.p2{left:2%;top:120px;transform:rotate(-9deg) translateZ(-120px);z-index:2;opacity:.9}
+.phone.p3{right:2%;top:110px;transform:rotate(8deg) translateZ(-120px);z-index:2;opacity:.9}
+.float{position:absolute;z-index:5;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:#12151cdd;border:1px solid var(--line2);backdrop-filter:blur(10px);font:700 14px var(--G);box-shadow:0 20px 50px -20px #000;white-space:nowrap}
+.float .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#3dd6e81f;color:var(--ac)}.float .ic svg{width:17px;height:17px}
+.float small{display:block;font:500 11px var(--M);color:var(--ink2);letter-spacing:.04em}
+.wave{display:flex;gap:3px;align-items:center;height:18px}.wave i{width:3px;border-radius:2px;background:var(--ac);animation:wv 1s ease-in-out infinite}
+.wave i:nth-child(2){animation-delay:-.2s}.wave i:nth-child(3){animation-delay:-.4s}.wave i:nth-child(4){animation-delay:-.6s}.wave i:nth-child(5){animation-delay:-.8s}
+@keyframes wv{0%,100%{height:4px}50%{height:18px}}
+.bar{width:90px;height:6px;border-radius:9px;background:#ffffff14;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));animation:fill 3.2s var(--ease) infinite}
+@keyframes fill{0%{width:0}70%,100%{width:100%}}
+.dots i{display:inline-block;width:5px;height:5px;margin-left:3px;border-radius:50%;background:var(--ac);animation:dt 1.2s infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes dt{0%,100%{opacity:.25}50%{opacity:1}}
+.bob{animation:bob 6s ease-in-out infinite}.bob.d2{animation-delay:-2s}.bob.d3{animation-delay:-4s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+/* marquee */
+.mq{padding:30px 0 10px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq .track{display:flex;gap:16px;width:max-content;animation:mq 50s linear infinite}
+.mq img{width:150px;aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:1px solid var(--line2);opacity:.85}
+.mq img:nth-child(odd){transform:translateY(18px) rotate(-2deg)}.mq img:nth-child(even){transform:rotate(2deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq p{text-align:center;color:var(--ink2);font:600 14px var(--G);margin-top:40px}
+/* how */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.steps::before{content:"";position:absolute;top:58px;left:16%;right:16%;height:2px;background:linear-gradient(90deg,var(--ac),var(--ac2));transform-origin:left;transform:scaleX(var(--p,0));opacity:.6}
+.step{position:relative;text-align:left;padding:24px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,var(--card2),var(--card));overflow:hidden}
+.step .n{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--ac);color:var(--acink);font:900 18px var(--G);box-shadow:0 0 0 6px #3dd6e822;margin-bottom:18px;position:relative;z-index:1}
+.step p{color:var(--ink2);font-size:15.5px;margin-top:8px}
+.demo{margin-top:20px;height:200px;border-radius:16px;background:#07080c;border:1px solid var(--line);padding:16px;font:500 14px var(--M);position:relative;overflow:hidden}
+.type{color:var(--ink)}.type::after{content:"";display:inline-block;width:8px;height:16px;margin-left:2px;background:var(--ac);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.demo .hint{position:absolute;left:16px;bottom:14px;color:var(--ink2);font-size:12px}
+.pipe div{display:flex;align-items:center;gap:10px;margin-bottom:11px;color:var(--ink2)}.pipe b{width:96px;font-weight:500}
+.pipe .bar{flex:1;width:auto}.pipe .bar i{animation:none;transition:width .6s var(--ease)}
+.pipe svg{width:16px;height:16px;color:var(--ok);opacity:0;transition:opacity .3s}.pipe .done svg{opacity:1}.pipe .done b{color:var(--ink)}
+.demo.vid{padding:0;display:flex;justify-content:center;align-items:center;background:radial-gradient(circle at 50% 60%,#123742,#07080c 70%)}
+.demo.vid video{height:180px;aspect-ratio:9/16;border-radius:14px;object-fit:cover;border:1px solid var(--line2)}
+.demo .out{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:6px}
+.demo .out span{font:600 11px var(--M);padding:4px 8px;border-radius:8px;background:#ffffff0d;color:var(--ink2)}
+/* examples */
+.cats{display:inline-flex;gap:6px;padding:6px;border-radius:16px;border:1px solid var(--line);background:#ffffff06;margin-bottom:34px}
+.cats button{border:0;background:none;color:var(--ink2);font:700 15px var(--G);padding:10px 18px;border-radius:11px;cursor:pointer;transition:.2s}.cats button.on{background:var(--ac);color:var(--acink)}
+.cat[hidden]{display:none!important}
+.reels{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.reels figure{width:200px;text-align:left;transition:transform .4s var(--ease)}.reels figure:hover{transform:translateY(-8px)}
+.reels .ph{aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid var(--line2);background:#000;box-shadow:0 30px 60px -30px #000}
+.reels video{width:100%;height:100%;object-fit:cover}
+.reels figcaption{margin-top:12px;font:700 15px var(--G)}.reels small{display:block;color:var(--ink2);font-weight:500;font-size:13px}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(190px,auto);gap:18px;text-align:left}
+.tile{position:relative;padding:24px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,var(--card2),var(--card));overflow:hidden;transition:border-color .3s,transform .4s var(--ease)}
+.tile:hover{border-color:#3dd6e855;transform:translateY(-4px)}
+.tile .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#3dd6e81a;color:var(--ac);margin-bottom:16px}.tile .ic svg{width:24px;height:24px}
+.tile p{color:var(--ink2);font-size:15px;margin-top:6px}
+.tile.big{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column}
+.tile.big .vids{flex:1;display:flex;gap:12px;margin-top:20px;align-items:flex-end}
+.tile.big video{flex:1;min-width:0;aspect-ratio:9/16;object-fit:cover;border-radius:16px;border:1px solid var(--line2)}
+.tile.wide{grid-column:span 2}
+.tag{position:absolute;top:20px;right:20px;font:700 12px var(--G);padding:4px 10px;border-radius:999px;background:var(--ok);color:#03150d}
+.thumbs{display:flex;gap:6px;margin-top:14px}.thumbs img{width:44px;aspect-ratio:9/16;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.spin{animation:spin 8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pl 2.4s ease-in-out infinite}@keyframes pl{50%{transform:scale(1.12)}}
+/* vs */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:left;max-width:980px;margin:0 auto}
+.col{padding:30px;border-radius:24px;border:1px solid var(--line);background:var(--card)}
+.col.win{border-color:#3dd6e855;background:linear-gradient(180deg,#0f2a31,#0c1418);box-shadow:0 30px 80px -40px #3dd6e855}
+.col h3{margin-bottom:16px}.col li{list-style:none;display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line);color:#d3d8e0}
+.col li svg{flex:none;width:20px;height:20px;margin-top:2px}.col .x{color:var(--no)}.col .v{color:var(--ok)}
+/* pricing */
+.pcard{max-width:560px;margin:0 auto;text-align:left;padding:34px;border-radius:28px;border:1px solid #3dd6e866;background:linear-gradient(180deg,#10262d,#0b1115 60%);position:relative;box-shadow:0 40px 120px -40px #3dd6e866}
+.pcard::before{content:"Everything included";position:absolute;top:-14px;left:34px;padding:5px 12px;border-radius:999px;background:var(--ac);color:var(--acink);font:800 12px var(--G)}
+.pcard .amt{font:900 72px/1 var(--G);letter-spacing:-.05em;margin:12px 0 4px}.pcard .amt small{font:500 16px var(--G);color:var(--ink2);letter-spacing:0;margin-left:8px}
+.pcard ul{margin:22px 0 26px}.pcard li{list-style:none;display:flex;gap:12px;padding:9px 0;color:#dbe0e8}.pcard li svg{flex:none;width:20px;height:20px;color:var(--ok);margin-top:2px}
+.pcard .btn{width:100%}
+.dfy{max-width:560px;margin:18px auto 0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;border-radius:18px;border:1px solid var(--line);background:var(--card);text-align:left}
+.dfy span{display:block;color:var(--ink2);font-size:14px}
 /* faq */
-.faq{max-width:800px;margin:44px auto 0;text-align:left}
-.faq details{border-bottom:1px solid var(--line);padding:22px 0}
-.faq summary{cursor:pointer;list-style:none;font:700 20px var(--G);letter-spacing:-.02em;display:flex;justify-content:space-between;gap:20px}
-.faq summary::after{content:"+";color:var(--ac);font-weight:400;font-size:26px;line-height:1;transition:transform .3s var(--ease)}
-.faq details[open] summary::after{transform:rotate(45deg)}.faq p{color:var(--ink2);margin-top:12px;font-size:16px}
-.end{padding:120px 0 140px}.end img{width:150px;margin:0 auto 10px;display:block}
-footer{border-top:1px solid var(--line);padding:30px 0;color:var(--ink2);font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-[data-r]{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}[data-r].in{opacity:1;transform:none}
-@media(max-width:900px){.hero .wrap,.vs{grid-template-columns:1fr}.steps,.tiers{grid-template-columns:1fr}.bens{grid-template-columns:1fr 1fr}.hero .mascot{display:none}.fchip{display:none}.hero{padding-top:40px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}[data-r]{opacity:1;transform:none}}
+.faq{max-width:760px;margin:0 auto;text-align:left}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}.faq summary{cursor:pointer;font:700 18px var(--G);list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::after{content:"+";color:var(--ac);font-size:24px;line-height:1;transition:transform .3s}.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--ink2);margin-top:10px}
+/* end */
+.end h2{max-width:780px;margin:0 auto}
+footer{padding:40px 0 110px;color:var(--ink2);font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mbar{display:none}
+/* reveal */
+[data-r]>*{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease) calc(var(--i,0)*100ms),transform .9s var(--ease) calc(var(--i,0)*100ms)}
+[data-r].in>*{opacity:1;transform:none}
+@media(max-width:980px){.hero .wrap{grid-template-columns:1fr}.stage{height:520px}.top nav{display:none}.steps,.vs{grid-template-columns:1fr}.steps::before{display:none}.bento{grid-template-columns:1fr 1fr}.tile.big{grid-row:span 1}}
+@media(max-width:620px){.bento{grid-template-columns:1fr}.tile.big,.tile.wide{grid-column:span 1}.phone.p2,.phone.p3{width:180px}.phone.p1{width:220px;margin-left:-110px}.float.hide-s{display:none}.top .price{display:none}
+  .mbar{display:flex;transform:translateY(140%);transition:transform .4s var(--ease);position:fixed;left:12px;right:12px;bottom:12px;z-index:50;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 18px;border-radius:18px;background:#0e1015ee;border:1px solid var(--line2);backdrop-filter:blur(14px)}.mbar b{font-size:22px}.mbar small{display:block;color:var(--ink2);font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}[data-r]>*{opacity:1;transform:none}}
 </style></head><body>
-<header class="top"><div><a class="logo" href="/"><img src="/media/devs/tito1.png" alt="">tito.devs</a><a class="btn sm" href="#price">Get the folder →</a></div></header>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-cube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4"/></symbol>
+<symbol id="i-cc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 10.5a2 2 0 1 0 0 3M17 10.5a2 2 0 1 0 0 3"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 4 9 8 12 8zm0 0s2-5 4.5-4S15 8 12 8z"/></symbol>
+</defs></svg>
+<div class="bg"><div class="orb a" data-sp="-.15"></div><div class="orb b" data-sp=".2"></div></div>
+
+<header class="top"><div>
+  <a class="logo" href="/"><img src="/media/devs/tito1.png" alt="">tito.devs</a>
+  <nav><a href="#how">How it works</a><a href="#examples">Examples</a><a href="#inside">What's inside</a><a href="#faq">FAQ</a></nav>
+  <span class="price">$49 <small>one-time</small></span>
+  <a class="btn sm" href="#price">Get the folder</a>
+</div></header>
 
 <section class="hero"><div class="wrap">
-  <div>
-    <span class="badge"><i>✦</i> The Explainer Folder · for Claude</span>
+  <div data-r>
+    <span class="badge"><b>NEW</b> The folder behind @tito.devs</span>
     <h1 style="margin-top:22px">Type a topic. Get a <em>3D explainer reel.</em></h1>
-    <p class="lead">No editor. No After Effects. No filming. Claude writes it, voices it and animates every frame, the same way every @tito.devs reel is made.</p>
-    <div style="margin-top:34px"><a class="btn xl" href="#price">Get the folder →</a>
-      <div class="small"><span><b>One-time</b> payment</span><span><b>7-day</b> money-back guarantee</span><span>Runs in your Claude</span></div></div>
-    <div class="proof"><div class="stat"><b>1 prompt</b><span>in, one finished<br>1080×1920 reel out</span></div><div class="stat"><b>0</b><span>stock clips. Every frame<br>is drawn for your topic</span></div><div class="stat"><b>20M+</b><span>views across<br>my AI pages</span></div></div>
+    <p class="lead">Claude researches it, writes the script, records the voice and animates every frame in 3D. You post it.</p>
+    <div class="buy">
+      <div class="row">
+        <div class="amt">$49<small>one-time</small></div>
+        <a class="btn xl" href="https://buy.stripe.com/cNieV59jxd538O83pbg3603" style="flex:1">Get the folder <svg width="18" height="18"><use href="#i-bolt"/></svg></a>
+      </div>
+      <div class="inc">
+        <span class="chip"><svg><use href="#i-cube"/></svg>3D explainer styles</span>
+        <span class="chip"><svg><use href="#i-search"/></svg>Fact-checked scripts</span>
+        <span class="chip"><svg><use href="#i-mic"/></svg>Voice + sound</span>
+        <span class="chip"><svg><use href="#i-gift"/></svg>Content Engine included</span>
+      </div>
+      <div class="trust"><span><svg><use href="#i-shield"/></svg>7-day money-back</span><span><svg><use href="#i-check"/></svg>Pay once, no subscription</span><span><svg><use href="#i-check"/></svg>Runs in your Claude</span></div>
+    </div>
   </div>
-  <div class="stage">
-    <div class="ph"><video autoplay muted loop playsinline poster="/media/devs/gps.jpg" src="/media/devs/gps.mp4"></video></div>
-    <div class="fchip" style="left:-70px;top:70px"><i>●</i>Script written</div>
-    <div class="fchip" style="left:-40px;top:190px"><i>●</i>Voice recorded</div>
-    <div class="fchip" style="right:-60px;top:300px"><i>●</i>Every frame animated</div>
+  <div class="stage" id="stage">
+    <div class="rig" id="rig">
+      <div class="phone p2" data-sp=".08"><video autoplay muted loop playsinline poster="/media/devs/r_tap.jpg" src="/media/devs/r_tap.mp4"></video></div>
+      <div class="phone p3" data-sp=".12"><video autoplay muted loop playsinline poster="/media/devs/r_quartz.jpg" src="/media/devs/r_quartz.mp4"></video></div>
+      <div class="phone p1" data-sp="-.05"><video autoplay muted loop playsinline poster="/media/devs/r_faceid.jpg" src="/media/devs/r_faceid.mp4"></video></div>
+      <div class="float bob" style="left:-10px;top:40px" data-sp="-.25"><span class="ic"><svg><use href="#i-search"/></svg></span><div>Researching<small>3 sources checked</small></div><span class="dots"><i></i><i></i><i></i></span></div>
+      <div class="float bob d2" style="right:-10px;top:200px" data-sp="-.4"><span class="ic"><svg><use href="#i-mic"/></svg></span><div>Voice recorded<small>0:52</small></div><span class="wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+      <div class="float bob d3 hide-s" style="left:0;bottom:120px" data-sp="-.3"><span class="ic"><svg><use href="#i-cube"/></svg></span><div>Animating 3D<small>1,560 frames</small></div><span class="bar"><i></i></span></div>
+      <div class="float bob hide-s" style="right:20px;bottom:40px" data-sp="-.18"><span class="ic"><svg><use href="#i-film"/></svg></span><div>reel.mp4<small>1080×1920 · ready</small></div></div>
+    </div>
   </div>
 </div></section>
 
-<section id="see" class="c"><div class="wrap">
-  <span class="mono">What it makes</span>
-  <h2 style="margin-top:16px">Pick a look. <em>Claude does the rest.</em></h2>
-  <div class="cats" role="tablist">
-    <button class="on" data-c="3d">3D Explainers</button><button data-c="mg">Motion Graphics</button><button data-c="pr">Product Reveals</button>
-  </div>
-  <div class="reels cat" data-c="3d"><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/faceid2.jpg" data-src="/media/devs/faceid2.mp4"></video></div><figcaption>How Face ID sees you<small>Cutaways, live readings, camera dives</small></figcaption></figure><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/gps.jpg" data-src="/media/devs/gps.mp4"></video></div><figcaption>How GPS finds you<small>A city map that builds itself, then space</small></figcaption></figure></div>
-  <div class="reels cat" data-c="mg" hidden><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/iso.jpg" data-src="/media/styles/iso.mp4"></video></div><figcaption>Isometric<small>Systems, flows, how a business runs</small></figcaption></figure><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/reddoc.jpg" data-src="/media/styles/reddoc.mp4"></video></div><figcaption>Red Documentary<small>Exposés and hard truths</small></figcaption></figure><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/cartoon.jpg" data-src="/media/styles/cartoon.mp4"></video></div><figcaption>Night Cartoon<small>Friendly stories that sell</small></figcaption></figure></div>
-  <div class="reels cat" data-c="pr" hidden><figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/product.jpg" data-src="/media/devs/product.mp4"></video></div><figcaption>Sneaker drop<small>Fly-in, light sweep, spec callouts, price</small></figcaption></figure><div class="step" style="width:300px;align-self:center;text-align:left"><span class="n">HOW</span><h3>One product photo in</h3><p>Claude cuts it out, builds the studio, adds the light sweep and spec callouts, and counts up your price. A launch reel without a photoshoot.</p></div></div>
-  <p class="small" style="justify-content:center;margin-top:30px"><span><b>+ 10 more styles</b> included in every folder</span></p>
-</div></section>
+<div class="mq"><div class="track" id="track"></div><p>Real reels made with the folder: <b>3D explainers</b> + <b>11 Content Engine styles</b></p></div>
 
 <section id="how" class="c"><div class="wrap">
-  <span class="mono">How it works</span>
-  <h2 style="margin-top:16px">Topic in. <em>Reel out.</em></h2>
-  <div class="steps" data-r>
-    <div class="step"><span class="n">01</span><h3>Name a topic</h3><p>Anything people wonder about. Claude researches it and writes a hook-first script with real numbers.</p><code>/explainer how does GPS work</code></div>
-    <div class="step"><span class="n">02</span><h3>Claude builds it</h3><p>It records the voiceover, draws one animated world for your topic, times captions to every word and mixes the sound.</p></div>
-    <div class="step"><span class="n">03</span><h3>Post it</h3><p>You get a 1080×1920 mp4 plus captions for Instagram, TikTok and YouTube. Change anything by asking.</p></div>
+  <div class="head" data-r><span class="mono">How it works</span><h2>Three steps. <em>Zero editing.</em></h2></div>
+  <div class="steps" id="steps" data-r>
+    <div class="step" style="--i:0"><span class="n">1</span><h3>Type a topic</h3><p>Anything people wonder about. One line is enough.</p>
+      <div class="demo"><span style="color:var(--ac)">›</span> <span class="type" id="typed"></span><span class="hint">in your Claude</span></div></div>
+    <div class="step" style="--i:1"><span class="n">2</span><h3>Claude builds it</h3><p>Research, script, voice, 3D scenes and sound, all in one go.</p>
+      <div class="demo pipe" id="pipe">
+        <div><b>Research</b><span class="bar"><i></i></span><svg><use href="#i-check"/></svg></div>
+        <div><b>Script</b><span class="bar"><i></i></span><svg><use href="#i-check"/></svg></div>
+        <div><b>Voice</b><span class="bar"><i></i></span><svg><use href="#i-check"/></svg></div>
+        <div><b>3D scenes</b><span class="bar"><i></i></span><svg><use href="#i-check"/></svg></div>
+        <div><b>Sound</b><span class="bar"><i></i></span><svg><use href="#i-check"/></svg></div>
+      </div></div>
+    <div class="step" style="--i:2"><span class="n">3</span><h3>Post it</h3><p>A finished vertical reel plus captions for Instagram, TikTok and YouTube.</p>
+      <div class="demo vid"><video muted loop playsinline preload="none" poster="/media/devs/r_tap.jpg" data-src="/media/devs/r_tap.mp4"></video><div class="out"><span>IG</span><span>TikTok</span><span>Shorts</span></div></div></div>
+  </div>
+</div></section>
+
+<section id="examples" class="c"><div class="wrap">
+  <div class="head" data-r><span class="mono">Examples</span><h2>Made with the folder. <em>Not edited by hand.</em></h2></div>
+  <div class="cats" role="tablist"><button class="on" data-c="3d">3D explainers</button><button data-c="mg">Motion graphics</button><button data-c="pr">Product reveals</button></div>
+  <div class="reels cat" data-c="3d" data-r>
+    <figure style="--i:0"><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/r_shark.jpg" data-src="/media/devs/r_shark.mp4"></video></div><figcaption>Sharks vs the internet<small>Subsea cable cutaway</small></figcaption></figure>
+    <figure style="--i:1"><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/r_gps.jpg" data-src="/media/devs/r_gps.mp4"></video></div><figcaption>GPS needs Einstein<small>Satellites, clocks, relativity</small></figcaption></figure>
+    <figure style="--i:2"><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/r_faceid.jpg" data-src="/media/devs/r_faceid.mp4"></video></div><figcaption>30,000 lasers<small>How Face ID maps you</small></figcaption></figure>
+    <figure style="--i:3"><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/r_tap.jpg" data-src="/media/devs/r_tap.mp4"></video></div><figcaption>No battery inside<small>How tap to pay works</small></figcaption></figure>
+    <figure style="--i:4"><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/r_quartz.jpg" data-src="/media/devs/r_quartz.mp4"></video></div><figcaption>A vibrating rock<small>Inside a quartz watch</small></figcaption></figure>
+  </div>
+  <div class="reels cat" data-c="mg" hidden id="mg"></div>
+  <div class="reels cat" data-c="pr" hidden>
+    <figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/devs/product.jpg" data-src="/media/devs/product.mp4"></video></div><figcaption>Sneaker drop<small>Fly-in, light sweep, spec callouts</small></figcaption></figure>
+    <div class="tile" style="width:300px;align-self:center"><div class="ic"><svg><use href="#i-spark"/></svg></div><h3>One product photo in</h3><p>Claude cuts it out, builds a 3D stage around it and animates the reveal with your specs and price.</p></div>
+  </div>
+</div></section>
+
+<section id="inside" class="c"><div class="wrap">
+  <div class="head" data-r><span class="mono">What's inside</span><h2>Everything you need. <em>One folder.</em></h2></div>
+  <div class="bento" data-r>
+    <div class="tile big" style="--i:0"><div class="ic"><svg class="spin" style="animation-duration:14s"><use href="#i-cube"/></svg></div><h3>3D explainer styles</h3><p>One 3D world per topic, with real objects, a moving camera, cutaways and big numbers. The exact look of @tito.devs.</p>
+      <div class="vids"><video muted loop playsinline preload="none" poster="/media/devs/r_shark.jpg" data-src="/media/devs/r_shark.mp4"></video><video muted loop playsinline preload="none" poster="/media/devs/r_gps.jpg" data-src="/media/devs/r_gps.mp4" style="transform:translateY(-24px)"></video></div></div>
+    <div class="tile" style="--i:1"><div class="ic"><svg class="pulse"><use href="#i-search"/></svg></div><h3>Research + fact-check</h3><p>Finds the story, checks every number against real sources.</p></div>
+    <div class="tile" style="--i:2"><div class="ic"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span></div><h3>Voice + sound</h3><p>Voiceover, word-timed captions and sound effects on every move.</p></div>
+    <div class="tile" style="--i:3"><div class="ic"><svg class="pulse"><use href="#i-spark"/></svg></div><h3>Hooks that stop the scroll</h3><p>Hook-first scripts with a title card in the first second.</p></div>
+    <div class="tile" style="--i:4"><div class="ic"><svg><use href="#i-cc"/></svg></div><h3>Captions for every app</h3><p>Post text for Instagram, TikTok and YouTube, written for you.</p></div>
+    <div class="tile wide" style="--i:5"><span class="tag">Included</span><div class="ic"><svg><use href="#i-grid"/></svg></div><h3>The full Content Engine</h3><p>11 designed styles for business reels, the reel scout, scripts in your voice and the comment-to-DM guide. Download it right after checkout.</p>
+      <div class="thumbs" id="thumbs"></div></div>
+    <div class="tile" style="--i:6"><div class="ic"><svg><use href="#i-chat"/></svg></div><h3>Comment-to-DM</h3><p>Turn every comment into a follower and a lead.</p></div>
+    <div class="tile" style="--i:7"><div class="ic"><svg class="pulse"><use href="#i-gift"/></svg></div><h3>New styles, free</h3><p>Every new style we make lands in your folder.</p></div>
   </div>
 </div></section>
 
 <section class="c"><div class="wrap">
-  <span class="mono">Why it's different</span>
-  <h2 style="margin-top:16px">Not another <em>AI slop</em> editor.</h2>
+  <div class="head" data-r><span class="mono">Why it's different</span><h2>Not another <em>AI slop</em> editor.</h2></div>
   <div class="vs" data-r>
-    <div class="col"><h3>The usual way</h3><ul>
-      <li>Hire an editor and wait days for each reel</li><li>Stock footage everyone has already seen</li><li>Template motion that looks like every other AI video</li><li>Monthly subscriptions that add up</li></ul></div>
-    <div class="col win"><h3>The Explainer Folder</h3><ul>
-      <li>A finished reel from one prompt, in your own Claude</li><li>Every frame drawn for your topic: cutaways, counters, physics</li><li>Motion modelled on reels with millions of views</li><li>Pay once, make as many as you want</li></ul></div>
-  </div>
-</div></section>
-
-<section class="c"><div class="wrap">
-  <h2>What it does <em>for you.</em></h2>
-  <div class="bens" data-r>
-    <div class="ben"><b>Grow on autopilot</b><span>Explainers get saved and sent. Post more of them without filming anything.</span></div>
-    <div class="ben"><b>Look expensive</b><span>Cutaways, live readings and rolling counters, the motion big pages pay editors for.</span></div>
-    <div class="ben"><b>Keep your voice</b><span>Use your own ElevenLabs voice, or a stock one. Your scripts, your topics.</span></div>
-    <div class="ben"><b>Own it</b><span>It lives in your Claude. No new app, no monthly fee, yours to keep.</span></div>
+    <div class="col" style="--i:0"><h3>The usual way</h3><ul>
+      <li><svg class="x"><use href="#i-x"/></svg>Pay an editor and wait days for each reel</li><li><svg class="x"><use href="#i-x"/></svg>Stock clips everyone has seen</li><li><svg class="x"><use href="#i-x"/></svg>Template motion that looks like every AI video</li><li><svg class="x"><use href="#i-x"/></svg>Monthly fees that keep adding up</li></ul></div>
+    <div class="col win" style="--i:1"><h3>The Explainer Folder</h3><ul>
+      <li><svg class="v"><use href="#i-check"/></svg>A finished reel from one topic, in your own Claude</li><li><svg class="v"><use href="#i-check"/></svg>Every frame drawn for your topic, in 3D</li><li><svg class="v"><use href="#i-check"/></svg>Motion modelled on reels with millions of views</li><li><svg class="v"><use href="#i-check"/></svg>Pay once, make as many as you want</li></ul></div>
   </div>
 </div></section>
 
 <section id="price" class="c"><div class="wrap">
-  <span class="mono">Pricing</span>
-  <h2 style="margin-top:16px">Pay once. <em>Make reels forever.</em></h2>
-  <div class="tiers" data-r>
-    <div class="tier hot"><h3>Explainer Folder</h3><div class="p">$49 <small>one-time</small></div><p class="who">For animated explainers like @tito.devs.</p>
-      <ul><li>The full Content Engine included (11 business reel styles, scout, hooks, captions, sound, comment-to-DM)</li><li>3D explainer and product reveal styles</li><li>Research and fact-checked scripts</li><li>Original story scripts and 3D scenes</li><li>New styles added free</li></ul>
-      <a class="btn" href="https://buy.stripe.com/cNieV59jxd538O83pbg3603">Get the folder →</a></div>
+  <div class="head" data-r><span class="mono">Pricing</span><h2>One price. <em>Everything in it.</em></h2></div>
+  <div class="pcard" data-r>
+    <h3>The Explainer Folder</h3>
+    <div class="amt">$49<small>one-time</small></div>
+    <p style="color:var(--ink2)">For anyone who wants explainers like @tito.devs.</p>
+    <ul>
+      <li><svg><use href="#i-check"/></svg>3D explainer and product reveal styles</li>
+      <li><svg><use href="#i-check"/></svg>Research and fact-checked, hook-first scripts</li>
+      <li><svg><use href="#i-check"/></svg>Voice, word-timed captions and sound effects</li>
+      <li><svg><use href="#i-check"/></svg>Post captions for Instagram, TikTok and YouTube</li>
+      <li><svg><use href="#i-check"/></svg>The full Content Engine: 11 business reel styles, scout and comment-to-DM</li>
+      <li><svg><use href="#i-check"/></svg>New styles added free</li>
+    </ul>
+    <a class="btn xl" href="https://buy.stripe.com/cNieV59jxd538O83pbg3603">Get the folder for $49</a>
+    <div class="trust" style="justify-content:center"><span><svg><use href="#i-shield"/></svg>7-day money-back</span><span><svg><use href="#i-check"/></svg>Needs Claude Pro or above</span></div>
   </div>
   <div class="dfy"><div><b>Want it done for you?</b><span>We script, animate and post for your brand. From $1,200.</span></div><a class="btn ghost sm" href="https://orcaagentics.xyz">Talk to Orca →</a></div>
-  <div class="small" style="justify-content:center;margin-top:22px"><span><b>7-day</b> money-back guarantee</span><span>Needs a paid Claude plan (Pro or above)</span></div>
 </div></section>
 
-<section class="c"><div class="wrap">
-  <h2>Questions, <em>answered.</em></h2>
-  <div class="faq">
-    <details><summary>Do I need to know how to edit?</summary><p>No. You type a topic and Claude does the script, voice, animation, captions and sound. You can still change anything by asking in plain words.</p></details>
+<section id="faq" class="c"><div class="wrap">
+  <div class="head" data-r><h2>Questions, <em>answered.</em></h2></div>
+  <div class="faq" data-r>
+    <details><summary>Do I need to know how to edit?</summary><p>No. You type a topic and Claude does the research, script, voice, animation, captions and sound. You can change anything by asking in plain words.</p></details>
     <details><summary>What do I need?</summary><p>A paid Claude plan (Pro or above). For your own voice, an ElevenLabs account; otherwise Claude uses a stock voice.</p></details>
+    <details><summary>How do I get it?</summary><p>The Content Engine downloads right after checkout. The 3D explainer folder is emailed to you within 24 hours, with a short setup guide.</p></details>
     <details><summary>How long does one reel take?</summary><p>Minutes of your time. Claude writes, records and renders it, then shows you stills to check before the final file.</p></details>
     <details><summary>Can I use the reels on my business page?</summary><p>Yes. Everything you make is yours to post, on any platform, as often as you like.</p></details>
-    <details><summary>What if it's not for me?</summary><p>Send a DM to @tito.devs within 7 days and you get your money back.</p></details>
+    <details><summary>What if it's not for me?</summary><p>DM @tito.devs within 7 days and you get your money back.</p></details>
   </div>
 </div></section>
 
-<section class="end c"><div class="wrap">
-  <img src="/media/devs/tito2.png" alt="">
-  <h2>Your first explainer <em>can be up tonight.</em></h2>
-  <div style="margin-top:30px"><a class="btn xl" href="#price">Get the folder →</a></div>
+<section class="end c"><div class="wrap" data-r>
+  <h2>Your first 3D explainer <em>can be up tonight.</em></h2>
+  <div style="margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="btn xl" href="https://buy.stripe.com/cNieV59jxd538O83pbg3603">Get the folder · $49</a></div>
+  <div class="trust" style="justify-content:center"><span><svg><use href="#i-shield"/></svg>7-day money-back</span><span><svg><use href="#i-gift"/></svg>Content Engine included</span></div>
 </div></section>
 
 <footer><div class="wrap"><span>© tito.devs · a titoro project · created by orca.agentics</span><span><a href="/disclosure/">Disclosure</a> · Not affiliated with Anthropic.</span></div></footer>
+<div class="mbar"><div><b>$49</b><small>one-time · Content Engine included</small></div><a class="btn sm" href="https://buy.stripe.com/cNieV59jxd538O83pbg3603">Get the folder</a></div>
 
 <script>
-document.querySelectorAll('.cats button').forEach(b => b.onclick = () => { document.querySelectorAll('.cats button').forEach(x => x.classList.toggle('on', x === b));
-  document.querySelectorAll('.cat').forEach(c => { c.hidden = c.dataset.c !== b.dataset.c; c.querySelectorAll('video').forEach(v => { if (!c.hidden) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }); }); });
-// play videos only while on screen; reveal sections on scroll
-const io = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) { if (!v.src && v.dataset.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }), { rootMargin: '200px' });
-document.querySelectorAll('video[data-src]').forEach(v => io.observe(v));
-const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } }), { threshold: .15 });
-document.querySelectorAll('[data-r]').forEach(el => ro.observe(el));
+const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// marquee posters + content engine thumbs + motion graphics tab
+const R = ['shark', 'gps', 'faceid', 'tap', 'quartz'].map(k => `/media/devs/r_${k}.jpg`);
+const ST = [['iso', 'Isometric'], ['reddoc', 'Red doc'], ['archive', 'Archive'], ['cartoon', 'Cartoon'], ['explainer', 'Explainer'], ['ghost', 'Ghost'], ['glow', 'Glow'], ['paper', 'Paper'], ['pixel', 'Pixel'], ['ransom', 'Ransom'], ['symbols', 'Symbols']];
+const all = [...R, ...ST.map(s => `/media/styles/${s[0]}.jpg`)];
+$('#track').innerHTML = [...all, ...all].map(src => `<img src="${src}" alt="" loading="lazy">`).join('');
+$('#thumbs').innerHTML = ST.slice(0, 7).map(s => `<img src="/media/styles/${s[0]}.jpg" alt="" loading="lazy">`).join('');
+$('#mg').innerHTML = ST.map(s => `<figure><div class="ph"><video muted loop playsinline preload="none" poster="/media/styles/${s[0]}.jpg" data-src="/media/styles/${s[0]}.mp4"></video></div><figcaption>${s[1]}<small>Content Engine style</small></figcaption></figure>`).join('');
+// tabs
+$$('.cats button').forEach(b => b.onclick = () => { $$('.cats button').forEach(x => x.classList.toggle('on', x === b));
+  $$('.cat').forEach(c => { c.hidden = c.dataset.c !== b.dataset.c; c.classList.add('in'); $$('video', c).forEach(v => c.hidden ? v.pause() : play(v)); }); });
+// lazy videos: play only on screen
+const play = v => { if (!v.src && v.dataset.src) v.src = v.dataset.src; v.play().catch(() => {}); };
+const vo = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? play(e.target) : e.target.pause()), { rootMargin: '150px' });
+$$('video[data-src]').forEach(v => vo.observe(v));
+// reveal on scroll
+const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } }), { threshold: .12 });
+$$('[data-r]').forEach(el => { [...el.children].forEach((c, i) => c.style.getPropertyValue('--i') || c.style.setProperty('--i', i)); ro.observe(el); });
+// mobile buy bar shows once the hero price card is off screen
+const mb = $('.mbar'); new IntersectionObserver(([e]) => mb.style.transform = e.isIntersecting ? '' : 'none').observe($('.buy'));
+// typing demo
+const lines = ['/explainer how does tap to pay work', '/explainer why GPS needs Einstein', '/explainer what\u2019s inside a quartz watch'];
+let li = 0, ci = 0, del = false; const ty = $('#typed');
+(function tick() { const L = lines[li]; if (!del) { ci++; if (ci > L.length) { del = true; return setTimeout(tick, 1600); } } else { ci--; if (ci === 0) { del = false; li = (li + 1) % lines.length; } }
+  ty.textContent = L.slice(0, ci); setTimeout(tick, del ? 22 : 55); })();
+// pipeline demo
+const rows = $$('#pipe > div'); let pi = 0;
+setInterval(() => { if (pi === rows.length) { rows.forEach(r => { r.classList.remove('done'); $('i', r).style.width = '0'; }); pi = 0; return; }
+  const r = rows[pi++]; $('i', r).style.width = '100%'; setTimeout(() => r.classList.add('done'), 500); }, 800);
+// parallax on scroll + tilt on mouse
+if (!RM) {
+  const P = $$('[data-sp]'), steps = $('#steps');
+  let ticking = false;
+  const upd = () => { const vh = innerHeight; P.forEach(el => { const r = el.getBoundingClientRect(), d = (r.top + r.height / 2 - vh / 2); el.style.translate = `0 ${(d * +el.dataset.sp).toFixed(1)}px`; });
+    const sr = steps.getBoundingClientRect(); steps.style.setProperty('--p', Math.min(1, Math.max(0, (vh * .85 - sr.top) / (sr.height + vh * .3))).toFixed(3)); ticking = false; };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true }); upd();
+  const st = $('#stage'), rig = $('#rig');
+  st.addEventListener('mousemove', e => { const r = st.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; rig.style.transform = `rotateY(${x * 10}deg) rotateX(${-y * 8}deg)`; });
+  st.addEventListener('mouseleave', () => rig.style.transform = '');
+}
 </script>
 </body></html>
