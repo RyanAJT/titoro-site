@@ -140,6 +140,11 @@ section{padding:110px 0;position:relative}
 .faq p{color:var(--ink2);margin-top:10px}
 /* end */
 .end h2{max-width:780px;margin:0 auto}
+.end{padding-top:30px}
+.endbox{max-width:980px;margin:0 auto;padding:64px 28px;border-radius:32px;border:1px solid #3dd6e855;background:radial-gradient(80% 120% at 50% 0%,#12343d,#0b1116 70%);box-shadow:0 40px 120px -50px #3dd6e866,inset 0 1px 0 #ffffff14;position:relative;overflow:hidden}
+.endbox::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(ellipse at 50% 0%,#000,transparent 70%);pointer-events:none}
+.endbox>*{position:relative}
+@media(max-width:620px){.endbox{padding:48px 20px;border-radius:26px}.end{padding:60px 0}}
 footer{padding:40px 0 110px;color:var(--ink2);font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .mbar{display:none}
 /* reveal */
@@ -301,11 +306,11 @@ footer{padding:40px 0 110px;color:var(--ink2);font-size:14px}footer .wrap{displa
   </div>
 </div></section>
 
-<section class="end c"><div class="wrap" data-r>
+<section class="end c"><div class="wrap"><div class="endbox" data-r>
   <h2>Your first 3D explainer <em>can be up tonight.</em></h2>
   <div style="margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="btn xl" href="https://buy.stripe.com/cNieV59jxd538O83pbg3603">Get the folder · $49</a></div>
   <div class="trust" style="justify-content:center"><span><svg><use href="#i-shield"/></svg>7-day money-back</span><span><svg><use href="#i-gift"/></svg>Content Engine included</span></div>
-</div></section>
+</div></div></section>
 
 <footer><div class="wrap"><span>© tito.devs · a titoro project · created by orca.agentics</span><span><a href="/disclosure/">Disclosure</a> · Not affiliated with Anthropic.</span></div></footer>
 <div class="mbar"><div><b>$49</b><small>one-time · Content Engine included</small></div><a class="btn sm" href="https://buy.stripe.com/cNieV59jxd538O83pbg3603">Get the folder</a></div>
