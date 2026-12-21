@@ -2700,8 +2700,8 @@ free for you to use. Want me to do the rest of your products?
 ```
 No pitch, no price in the first message. The free sample does the selling.
 
-## Step 4: charge per photo
-A simple start: **US$5 per photo**. Ten photos for one shop is $50. Ten shops is $500. Then ask every happy shop: "Know another shop who'd want this?"
+## Step 4: charge per shop
+A simple start: **US$25 for five photos** (US$5 each). Twenty shops a month is $500. Then ask every happy shop: "Know another shop who'd want this?"
 
 ## Good to know
 - **ChatGPT Free has a daily image limit.** Start free; upgrade only once someone is paying you.
