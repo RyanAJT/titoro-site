@@ -2634,6 +2634,39 @@ Write a Wan 2.2 video prompt for this idea: [your idea].
 Use one sentence each for: subject and action, camera move, lighting, setting, style.
 Keep it under 80 words. Give me 3 versions.
 ```'''),
+  dict(kw='LOCAL', cat='basics', mins=6, plan='Free (needs about 18-24 GB of memory)', reel=None,
+  title='Run Qwen 4 on your own laptop, free and offline',
+  desc="Alibaba's Qwen 4 (Qwen4-35B-A3B) is free and open source. With the free Unsloth Desktop app it runs on a laptop with about 24 GB of memory, and keeps working with the Wi-Fi off.",
+  get=['What Qwen 4 is', 'Which version to pick for your laptop', 'Setup in Unsloth Desktop', 'When to use it instead of Claude'],
+  tools=['claude'], related='NOTES', pack=None,
+  body='''## What it is
+**Qwen4-35B-A3B** is the first open-weight model in Alibaba's Qwen 4 family, released on 4 December 2026 under the **Apache 2.0** licence. You can download it, run it on your own computer and use it for client work.
+
+It runs on your laptop, so there's no account, no monthly bill, and nothing you type leaves your machine.
+
+## Will my laptop run it?
+[Unsloth](https://unsloth.ai/docs/models/qwen4) keeps part of the model (its "engram" lookup table) on your SSD when memory is tight. That's what lets it fit on normal hardware.
+
+| Version | Memory needed (about) | Good for |
+|---|---|---|
+| 3-bit | 18 GB | Laptops with 24 GB of memory |
+| 4-bit (MLX, Mac) | 24 GB Mac | Apple-silicon Macs with 24 GB |
+| Bigger versions | 32 GB+ | Desktops, more accuracy |
+
+Rule of thumb: pick the biggest version that fits in your memory. If it's slow, step down one size.
+
+## Setup
+1. Download **[Unsloth Desktop](https://unsloth.ai/docs/desktop)** (free, open source, Mac, Windows and Linux).
+2. Open it and search for **Qwen4-35B-A3B**.
+3. Pick the version that fits your laptop (see the table) and download it.
+4. Press **Run** and start chatting.
+5. Turn your Wi-Fi off and try it. It still answers.
+
+## When to use it
+- **Private stuff:** contracts, client files, your notes. It never leaves your laptop.
+- **Long, boring jobs:** summarising, rewriting, sorting, where you'd burn through paid limits.
+- **Hard stuff:** for the hardest reasoning and coding, a frontier model like Claude is still stronger. Many people use both.
+'''),
   dict(kw='PHOTO', cat='business', mins=5, plan='Free to start (ChatGPT Free has a daily image limit)', reel=None,
   title='Sell studio product photos to small shops with ChatGPT',
   desc="Small shops shoot their products on a messy table. ChatGPT turns one of those photos into a studio shot in about a minute. Here's how to turn that into a side income: who to find, the exact prompt, the message to send and how to price it.",
