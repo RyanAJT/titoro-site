@@ -3008,4 +3008,95 @@ Tell me exactly which DNS records to add at my domain registrar.
 ## Before you share the link
 - Never commit passwords or API keys: keep them in Vercel's **Environment Variables**.
 - Open the live link on your phone and test every button.'''),
+  dict(kw='SHEETS', cat='business', mins=5, plan='Free (Claude Sheets is rolling out to every plan)', reel=None,
+  title='Claude Sheets: 5 prompts that build your business spreadsheets',
+  desc='Claude Sheets builds a whole spreadsheet from one sentence: tabs, formulas and totals. It is rolling out to every Claude plan, free included. Here are five prompts to paste in.',
+  get=['What Claude Sheets is and who gets it', 'How to start a sheet', '5 copy-paste prompts for a small business', 'What the free plan can and cannot do'],
+  tools=['claude'], related='LAYERS', pack=None,
+  body='''## What it is
+**Claude Sheets** is a spreadsheet built into Claude. You describe the sheet you need and Claude builds it: the tabs, the formulas and the totals. Then you ask for changes in plain words.
+
+Anthropic made it generally available on **17 December 2026** and is rolling it out to **every Claude plan, Free included**. The rollout is gradual, so if you don't see it yet, check again in a few days. Work in a sheet counts toward your normal Claude usage limits.
+
+## How to start
+1. Open [Claude](https://claude.ai) and ask for a spreadsheet, or pick Sheets if you see it in the menu.
+2. Paste one of the prompts below and fill in your numbers.
+3. Ask for changes in plain words: "add a column for delivery fees", "turn the totals green".
+4. Download it as an Excel (.xlsx) or CSV file when you're done.
+
+## 5 prompts to paste in
+**1. Monthly budget**
+```
+Build me a monthly budget for my [type of business]. Columns: rent, stock, staff, other costs, and what's left. One row per month from January to December. My monthly income is about $[amount]. Add a totals row and highlight any month that goes negative.
+```
+**2. Stock tracker**
+```
+Build a stock tracker. Columns: product, units in stock, units sold this week, reorder level, and a "reorder now" flag that turns on when stock drops below the reorder level.
+```
+**3. Staff roster**
+```
+Build a weekly staff roster for [number] staff. One tab per week. Show who works each shift (morning, afternoon, evening), total hours per person, and a warning if anyone goes over [number] hours.
+```
+**4. Invoice log**
+```
+Build an invoice log. Columns: invoice number, client, date sent, amount, due date, paid (yes/no), and days overdue. Add a summary tab with the total owed and the total paid this month.
+```
+**5. Sales report**
+```
+Build a sales report from this data: [paste your sales or attach a CSV]. One tab with sales by month, one with sales by product, and a top-5 products list.
+```
+
+## What the free plan can and can't do
+- **Can:** build and edit sheets, import a CSV or Excel file, and download as .xlsx or CSV.
+- **Share a view-only link:** on Free, once your account is 30 days old.
+- **Needs Pro or higher:** refreshing a sheet with live data from a connected app.
+- It's simple spreadsheet functionality for now. For heavy models with macros, use Excel or Google Sheets.
+'''),
+  dict(kw='LAYERS', cat='content', mins=5, plan='Free (Gemini app, up to 4 images per request)', reel=None,
+  title="Edit product photos in layers for free with Google's Nano Banana 3",
+  desc="Google's Nano Banana 3 splits a flat product photo into layers: background, product and text. Swap the background, recolour by hex code or change the font, free in the Gemini app. The exact prompts.",
+  get=['What Nano Banana 3 does', 'Where it is free', 'The exact prompts I use', 'The limits'],
+  tools=['gemini'], related='PHOTO', pack=None,
+  body='''## What it is
+**Nano Banana 3** is Google's new image generation and editing model, released on **8 December 2026**. The big change for product photos: it can split a flat image into **layers** (background, objects and text), so you can change one part and leave the rest exactly as it was.
+
+- Pick one object by tapping it, doodling on it or describing it, and only that part changes.
+- Recolour by **hex code** and change a font **by name**.
+- Get a **transparent background** for a clean cut-out.
+
+## Where it's free
+It's free in the **[Gemini app](https://gemini.google.com)**: up to **4 images per request** on the free tier (10 on Pro and Ultra). Using it inside Docs, Slides and Drive needs a paid Google AI plan.
+
+## The exact prompts
+Upload your product photo first, then paste one of these.
+
+**Split it into layers**
+```
+Split this photo into separate layers: background, product, and text. Keep the product exactly as it is.
+```
+**Swap the background**
+```
+Replace only the background with [a soft beige studio backdrop / a marble counter / a beach at sunset]. Do not change the product, its label, its shape or its colours.
+```
+**Recolour by hex code**
+```
+Change the colour of the [jar / box / bottle] to #E2523F. Keep the label, lighting and shadows the same.
+```
+**Change the font**
+```
+Change the headline text to the font Lora, italic. Keep the same words, size and position.
+```
+**Clean cut-out**
+```
+Remove the background and give me the product on a transparent background as a PNG.
+```
+**Four versions at once**
+```
+Give me 4 versions of this product photo with different backgrounds: studio white, warm wood, pastel blue, and outdoor daylight. Keep the product identical in all 4.
+```
+
+## Worth knowing
+- It makes images at 1K and 2K. The 4K and 8K options are upscales, not new detail.
+- Always check labels and small text on your product after an edit, and keep your original photo.
+'''),
 ]
