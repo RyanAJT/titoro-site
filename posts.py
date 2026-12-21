@@ -2634,6 +2634,47 @@ Write a Wan 2.2 video prompt for this idea: [your idea].
 Use one sentence each for: subject and action, camera move, lighting, setting, style.
 Keep it under 80 words. Give me 3 versions.
 ```'''),
+  dict(kw='PHOTO', cat='business', mins=5, plan='Free to start (ChatGPT Free has a daily image limit)', reel=None,
+  title='Sell studio product photos to small shops with ChatGPT',
+  desc="Small shops shoot their products on a messy table. ChatGPT turns one of those photos into a studio shot in about a minute. Here's how to turn that into a side income: who to find, the exact prompt, the message to send and how to price it.",
+  get=['Who to look for', 'The copy-paste prompt', 'The message to send (free sample first)', 'How to price it'],
+  tools=['chatgpt'], related='ZAP', pack=None,
+  body='''## The idea
+Lots of small shops on Instagram and Shopee shoot their products on a kitchen counter or an unmade bed. ChatGPT can turn one of those photos into a clean studio shot. You do that for them, and charge per photo.
+
+## Step 1: find ten shops
+Look for small shops whose photos are clearly taken at home: bakeries, candle makers, small clothing brands, handmade jewellery. Search their category on Instagram or Shopee and save ten of them.
+
+## Step 2: make the sample
+1. Save one of their product photos.
+2. Open ChatGPT, tap **+** and upload it.
+3. Paste this prompt:
+```
+Keep this product exactly the same: same shape, colours, label and details.
+Put it on a clean studio background with soft light. Add a soft shadow
+under it. Make it look like a premium e-commerce product photo.
+Do not add any text or logos.
+```
+4. If something changed on the product itself, reply: "The product changed. Keep it exactly like the original photo and only change the background."
+
+Always check the result against the original. The product must look the same, or the shop can't use it.
+
+## Step 3: send it for free
+Send the before and after in a DM:
+```
+Hi! I love your [product]. I made this from one of your photos,
+free for you to use. Want me to do the rest of your products?
+```
+No pitch, no price in the first message. The free sample does the selling.
+
+## Step 4: charge per photo
+A simple start: **US$5 per photo**. Ten photos for one shop is $50. Ten shops is $500. Then ask every happy shop: "Know another shop who'd want this?"
+
+## Good to know
+- **ChatGPT Free has a daily image limit.** Start free; upgrade only once someone is paying you.
+- Only edit photos the shop sent you or agreed you can use.
+- Tell shops the photos are edited with AI. Most won't mind; some marketplaces ask sellers to show the real product, so keep the product itself unchanged.
+'''),
   dict(kw='ZAP', cat='business', mins=5, plan='Free (Pro trial on free accounts until 31 Dec 2026)', reel=None,
   title='Let Claude build your Zapier automations: agent-built Zaps',
   desc="Zapier's agent-built Zaps (public beta since 1 Dec 2026): describe the job in a chat, Claude drafts and tests the Zap, you approve it, and Zapier keeps it running.",
