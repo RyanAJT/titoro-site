@@ -2634,6 +2634,110 @@ Write a Wan 2.2 video prompt for this idea: [your idea].
 Use one sentence each for: subject and action, camera move, lighting, setting, style.
 Keep it under 80 words. Give me 3 versions.
 ```'''),
+  dict(kw='ZAP', cat='business', mins=5, plan='Free (Pro trial on free accounts until 31 Dec 2026)', reel=None,
+  title='Let Claude build your Zapier automations: agent-built Zaps',
+  desc="Zapier's agent-built Zaps (public beta since 1 Dec 2026): describe the job in a chat, Claude drafts and tests the Zap, you approve it, and Zapier keeps it running.",
+  get=['How agent-built Zaps work', 'How to set it up in Claude', 'Three starter prompts for a small business'],
+  tools=['claude'], related='NOTES', pack=None,
+  body='''## What changed
+On 1 December 2026 Zapier opened the public beta of **agent-built Zaps** (also called Next Gen Zaps). You describe an automation in a chat with Claude, ChatGPT or Cursor, the agent builds it through Zapier MCP, and Zapier runs it on its own servers, on a trigger, a webhook or a schedule. It keeps running after you close the chat or your laptop.
+
+- **Build:** the agent drafts the Zap and asks you to connect any app it needs, such as Gmail or HubSpot.
+- **Test:** it tests the steps before anything goes live.
+- **Approve:** nothing goes live until you approve it.
+- **Repair:** you choose which fixes Zapier may apply on its own, and each fix is saved as a version you can review.
+
+The beta is open to all free and paid Zapier accounts. Until **31 December 2026** every free account gets a Pro trial. Runs count against your plan's task allowance.
+
+## Set it up
+1. Sign in to Zapier (a free account is fine).
+2. In Claude, open Settings, then Connectors, and add **Zapier**. Sign in when it asks.
+3. Start a new chat and describe the job in plain words, like the prompts below.
+4. Connect the apps Claude asks for, check the test run, then approve.
+
+## Starter prompts
+```
+Build me a Zap: when a new form entry comes in, add it as a row to my
+"Leads" Google Sheet and email me the name, phone and message.
+Test it with a sample entry, then ask me to approve.
+```
+```
+Build me a Zap: every Monday at 9am, send me an email with last week's
+new rows from my "Orders" sheet, totalled by product.
+```
+```
+Build me a Zap: when someone books on my Calendly, add them to HubSpot
+as a contact and send them a thank-you email from my Gmail.
+```
+
+Tip: say exactly which app, which sheet and which email address. The more specific the request, the fewer questions Claude has to ask.'''),
+  dict(kw='IMAGE', cat='content', mins=6, plan='Free (needs a 24 GB GPU or a rented one)', reel=None,
+  title='Ideogram 4.6 Dev: a free image model that edits just the part you describe',
+  desc="Ideogram released 4.6 Dev as open weights on 9 Dec 2026. Describe one change in a sentence and it edits only that part. Fits a 24 GB GPU; free for businesses under US$1M a year.",
+  get=['What it can do', 'What hardware you need and which download to pick', 'How to run your first edit', 'The licence in plain words'],
+  tools=['claude'], related='WAN', pack=None,
+  body='''## What it is
+[Ideogram 4.6 Dev](https://github.com/ideogram-oss/ideogram4.6) is a 9.3B open-weights image model from Ideogram, released 9 December 2026. It makes images from text, and it **edits** an image from one sentence ("change the coat to deep green, keep everything else the same") while leaving the rest of the picture alone.
+
+## What you need
+| Download | Size | Runs on |
+|---|---|---|
+| Ideogram-4.6-dev (full) | 38 GB | All |
+| Ideogram-4.6-dev-fp8 | 21 GB | All |
+| Ideogram-4.6-dev-nf4 | 14 GB | NVIDIA (CUDA) or AMD (ROCm) |
+
+With the fp8 or nf4 version the whole model fits on a single **24 GB** graphics card. No such card? Rent one by the hour from a cloud GPU service.
+
+## Run your first edit
+1. Install PyTorch for your hardware, then in the [repo](https://github.com/ideogram-oss/ideogram4.6) run `pip install .`
+2. On Hugging Face, open the model page and click **Agree and access repository**, then log in with a token.
+3. Edit a picture:
+```bash
+python run_inference.py \\
+  --prompt "change the coat to deep green, keep everything else the same" \\
+  --reference-image photo.png \\
+  --output edited.png
+```
+To keep editing, pass the result back in as the next `--reference-image`.
+
+Stuck? Paste this into Claude Code and let it do the setup:
+```
+Set up Ideogram 4.6 Dev on this computer from github.com/ideogram-oss/ideogram4.6.
+Pick the fp8 or nf4 weights so it fits my GPU, walk me through the Hugging Face
+licence step, then run one test edit on photo.png and show me the result.
+```
+
+## The licence in plain words
+The code is Apache-2.0. The model weights use Ideogram's own licence: free for non-commercial use, and **commercial use is allowed for companies with less than US$1M in annual revenue**. Offering it as an API or hosted service needs a separate agreement with Ideogram. Read the licence in the repo before you use it for work.'''),
+  dict(kw='NOTES', cat='basics', mins=4, plan='Free (open source)', reel=None,
+  title='Yogurt: free AI meeting notes that stay on your computer',
+  desc='Yogurt by Frigade is a free, open-source (MIT) meeting notetaker for Mac, Windows and Linux. It records your calls, writes the transcript and summary on your own computer, and no bot joins the call.',
+  get=['What it does', 'How to install it', 'Settings worth changing first'],
+  tools=[], related='ZAP', pack=None,
+  body='''## What it is
+[Yogurt](https://github.com/FrigadeHQ/yogurt) is a free, open-source (MIT) desktop app for AI meeting notes, made by Frigade. It records your microphone and the call audio, writes a live transcript, then summarises the meeting, all on your own computer. It names speakers on Zoom, Teams and Meet calls.
+
+- **No bot joins your call.** That also means nobody is told automatically, so let the others know you're recording.
+- **Stays on your computer.** Recordings, transcripts and notes are kept locally, and the AI runs locally. It goes online only to download its models, check for updates, and read a calendar link if you add one.
+- **Ask questions across meetings**, with links back to the source.
+- **99 languages**, folders and search, Markdown export.
+
+## Install
+| Computer | What you need |
+|---|---|
+| Mac | Apple silicon, macOS 14.4 or newer |
+| Windows | 64-bit Windows 10 (version 2004) or newer |
+| Linux | 64-bit Ubuntu 22.04 or newer |
+
+Every option needs at least 8 GB of memory.
+
+1. Go to the [releases page](https://github.com/FrigadeHQ/yogurt/releases) and download the DMG (Mac), EXE (Windows) or AppImage (Linux). On a Mac you can also run `brew install --cask frigadehq/yogurt/yogurt`.
+2. Open it and let it download its models. After that it works offline.
+3. Join a call. Yogurt detects Zoom, Teams and Meet; for anything else, start a recording by hand.
+
+## Worth knowing
+- The optional MCP server (so Claude can read your notes) is **off by default**. If you turn it on, apps connected that way can read your notes and may send what they read to their own online models.
+- Check the recording-consent rules where you and the people on the call live before you record.'''),
   dict(kw='PAPER', cat='content', mins=6, plan='Free (Claude plan you already use)', reel=None,
   title='Sketch to paper-cutout reel: the prompt and storyboard template',
   desc='Draw your beats as stick figures, hand Claude the storyboard and a paper style guide, and it writes and renders a paper-cutout explainer video. The template, the style guide and the prompt.',
