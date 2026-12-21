@@ -2859,4 +2859,153 @@ Show me 3 still frames from each beat before the full render.
 
 ## Change one line
 After the first render, ask for small changes in plain words: "make the paper teal", "slow beat 2 down", "swap the robot for a phone". Claude edits the code and renders again.'''),
+dict(kw='API', cat='basics', mins=5, plan='Free Claude plan', reel=None,
+  title='What an API is, in plain English (and the prompts to use one in your business)',
+  desc='An API is the waiter between your app and someone else\'s data. What it is, where your business already uses one, and the exact prompts to get Claude to wire one up for you.',
+  get=['APIs explained with one simple picture', '5 APIs a small business actually uses', 'Copy-paste prompts to add payments, maps and sign-in'],
+  tools=['claude'], related='MCP', pack='Content Engine',
+  body='''Your weather app doesn't know the weather. It **asks** another computer for it, and gets an answer back. The thing that carries the question and the answer is called an **API**.
+
+## The picture to remember
+Think of a restaurant.
+1. **You** (your app) want food.
+2. **The kitchen** (a server somewhere) has the food.
+3. You don't walk into the kitchen. You tell **the waiter**.
+4. The waiter takes your order in, and brings your food back.
+
+The API is the waiter. Your app sends a **request** ("weather, Kuala Lumpur"), the server checks its data and sends back a **response** ("31 degrees, rain at 4").
+
+## What a request and a response look like
+```
+Request:   GET https://api.weather.example/current?city=Kuala%20Lumpur
+Response:  { "city": "Kuala Lumpur", "temp_c": 31, "rain_at": "16:00" }
+```
+That's it. Text goes in, text comes back. Your app just shows it.
+
+## APIs your business already uses
+- **Sign in with Google**: your app asks Google "is this really them?"
+- **Card payments** (Stripe, Billplz, PayPal): your site asks the payment company to charge a card.
+- **Maps and delivery** (Google Maps, Grab): the app asks for a route and a driver.
+- **WhatsApp and email**: tools that send messages for you use the WhatsApp Business or email APIs.
+- **AI**: when an app "uses ChatGPT or Claude", it is calling their API.
+
+## Three words you'll see
+- **API key**: a password for your app. Keep it secret; never paste it into a public page.
+- **Endpoint**: the address you send a request to.
+- **Rate limit**: how many requests you can send per minute.
+
+## Let Claude wire it up
+You don't need to write the code. In Claude Code (or Claude with a project folder), paste one of these:
+```
+Add Stripe card payments to my website.
+Use Stripe Checkout, test mode first. Explain where my API keys go,
+keep them out of the public code, and show me how to test a payment.
+```
+```
+Add a map to my contact page that shows our shop location and a
+"Get directions" button. Use the Google Maps API. Tell me which API key
+I need and how to restrict it to my domain.
+```
+```
+I want customers to sign in with Google on my site.
+Set it up step by step, explain every setting you change,
+and tell me what I need to create in the Google Cloud console.
+```
+
+## Before you go live
+1. Test with **test keys** first (Stripe has a test mode).
+2. Put keys in environment variables, never in the page itself.
+3. Check the price page of every API: many are free up to a limit, then charge per request.'''),
+dict(kw='MCP', cat='basics', mins=5, plan='Free Claude plan (some connectors need a paid plan)', reel=None,
+  title='What MCP is, and the best Claude connectors for your business',
+  desc='MCP is one standard plug that lets Claude use your apps: email, calendar, files, Notion, GitHub. What it is, who uses it, and how to connect your first apps in two minutes.',
+  get=['MCP explained in one picture', 'How to connect your first app in Claude', 'The 8 most useful connectors for a small business, with a prompt each'],
+  tools=['claude'], related='API', pack='Content Engine',
+  body='''On its own, an AI is stuck in a box. It can't read your email, see your files or open your calendar. **MCP** (Model Context Protocol) is the plug that lets it in.
+
+## The picture to remember
+Before MCP, every AI app needed its own custom wiring for every tool. MCP is **one standard plug**, like USB-C but for AI. Each app gets an **MCP server**; any AI that speaks MCP can plug into it.
+
+- Anthropic released MCP in **November 2024**.
+- OpenAI adopted it in **March 2025**, and Google committed to it in **April 2025**.
+- In **December 2025** Anthropic donated it to the Linux Foundation's Agentic AI Foundation, so no single company owns it.
+
+## In Claude, MCP is called Connectors
+1. Open Claude and go to **Connectors** (or the **Directory** at claude.ai/directory).
+2. Pick an app, for example Gmail or Google Calendar.
+3. Click **Connect**, sign in to that app, and allow access.
+4. Done. Ask Claude something that needs that app.
+
+You can turn a connector off at any time, and Claude asks before it sends or changes things for you.
+
+## 8 connectors worth adding for a small business
+- **Gmail**: "Find every unpaid invoice email from this month and list who owes what."
+- **Google Calendar**: "Find me two free hours next week for a supplier visit and draft the invite."
+- **Google Drive**: "Summarise the price list in my Drive and flag anything we sell below cost."
+- **Notion**: "Turn this week's meeting notes into a task list in my Notion."
+- **Slack**: "What did the team decide about the January promo? Give me the thread links."
+- **Canva**: "Make three Instagram post designs for our year-end sale."
+- **Stripe**: "How much did we take in card payments last week, and how many refunds?"
+- **GitHub**: "What changed in my website repo this week, in plain English?"
+
+## A first prompt to try
+```
+Look through my Gmail and Calendar for this week.
+List every meeting, every email I haven't replied to that needs an answer,
+and draft short replies for the three most urgent ones. Don't send anything.
+```
+
+## Good habits
+- Connect only the apps you need, and check what access each one asks for.
+- Ask Claude to **draft**, then send yourself, until you trust the setup.'''),
+dict(kw='DEPLOY', cat='basics', mins=6, plan='Free plans (Vercel Hobby, GitHub Free)', reel=None,
+  title='How to take your app live: localhost to a real link, step by step',
+  desc='Your app works on your laptop but nobody else can open it. What localhost means, how deploying works, and the exact steps and prompts to get a real link with GitHub and Vercel.',
+  get=['What localhost actually means', 'The deploy flow in 4 steps', 'Copy-paste prompts so Claude does the setup with you'],
+  tools=['claude'], related='API', pack='Content Engine',
+  body='''Your app works. But only on your laptop. That address you see, **localhost:3000**, means "this computer". Nobody else can open it: not your friends, not your customers.
+
+## What localhost means
+- **Local** = this computer.
+- **Host** = the program that serves the app.
+- **3000** = the "door" (port) it is served on.
+
+So localhost is your laptop talking to itself. Great for building, useless for sharing.
+
+## How deploying works
+1. **Your code goes up to GitHub.** GitHub stores every version of your project online.
+2. **Vercel grabs it** from GitHub and **builds** it.
+3. Vercel puts it on servers around the world and gives you a **real link** like `your-app.vercel.app`.
+4. **Every time you push a change** to GitHub, Vercel builds and updates the live site by itself.
+
+## Step by step
+1. Make a free **GitHub** account.
+2. Make a **Vercel** account and choose "Continue with GitHub".
+3. Put your project on GitHub (Claude can do this for you, prompt below).
+4. In Vercel, click **Add New → Project**, pick your repo, then **Deploy**.
+5. Open the link on your phone. Share it.
+
+## Prompts for Claude Code
+```
+Put this project on GitHub in a new private repo called my-app.
+Commit everything with a clear message and push it.
+Explain each command you run in one line.
+```
+```
+Deploy this project to Vercel. Check it builds without errors first,
+tell me which settings to pick in Vercel, and give me the live link at the end.
+```
+```
+Connect my own domain (mybusiness.com) to the Vercel project.
+Tell me exactly which DNS records to add at my domain registrar.
+```
+
+## What it costs
+- **Vercel Hobby is $0**, and it is meant for personal, non-commercial projects. It's enough for a side project or a test.
+- For a business site that takes money, use Vercel's paid **Pro** plan; check vercel.com/pricing for today's price.
+- GitHub's free plan includes private repos.
+
+## Before you share the link
+- Never commit passwords or API keys: keep them in Vercel's **Environment Variables**.
+- Open the live link on your phone and test every button.'''),
 ]
