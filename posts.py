@@ -3099,4 +3099,53 @@ Give me 4 versions of this product photo with different backgrounds: studio whit
 - It makes images at 1K and 2K. The 4K and 8K options are upscales, not new detail.
 - Always check labels and small text on your product after an edit, and keep your original photo.
 '''),
+  dict(kw='MOTION', cat='business', mins=6, plan='ChatGPT Plus ($20/month): GPT-6.3 Astra is not on Free', reel=None,
+  title='Sell motion design from one ChatGPT chat with GPT-6.3 Astra',
+  desc='GPT-6.3 Astra writes animation as code, so one ChatGPT chat can make a 10-second launch film in 16:9 and 9:16, then help you pitch it to brands through Gmail. Both prompts, step by step.',
+  get=['What GPT-6.3 Astra is and who gets it', 'How to pick it in ChatGPT', 'Prompt 1: make the film', 'Prompt 2: sell it through Gmail', 'What to check before you send anything'],
+  tools=['chatgpt'], related='PHOTO', pack=None,
+  body='''## What it is
+**GPT-6.3 Astra** is OpenAI's newest model, released on **11 December 2026**. OpenAI calls it its best model yet for coding and visual design. Because it writes animation as code, it can build a short motion piece for you inside one chat and render the video file.
+
+It's in ChatGPT on the **Plus, Pro and Business** plans. It is **not** on Free or Go. On Plus you get it on the Light and Medium effort settings.
+
+## Step 1: pick the model
+1. Open [ChatGPT](https://chatgpt.com) and start a **New chat**.
+2. Click the model name **below the message box**.
+3. Pick **GPT-6.3 Astra**, then pick **Medium**.
+
+## Step 2: save 3 references
+Search Pinterest (or Behance, or Instagram) for the style you want, for example "motion design poster" or "kinetic typography". Save **3** pieces you like and drop the images into the chat.
+
+Use them as style references only. Don't copy someone else's design.
+
+## Step 3: paste prompt 1 and send
+```
+You are a senior motion designer. Study the 3 references I uploaded: palette, typography, pacing and transitions.
+1. Write a shot-by-shot plan: 6 to 8 shots with timing for each.
+2. Build every shot as animated graphics in code: kinetic type, shapes, smooth easing, 60 fps.
+3. The film is a 10-second launch piece for [brand name], a [what they sell]. Use [their colours or "a palette that fits the references"].
+4. Render the final video in 16:9 and 9:16 and give me both files.
+```
+Astra studies the references, plans the shots and renders both files. Watch the result and ask for changes in plain words: "slower intro", "bigger logo at the end".
+
+## Step 4: connect Gmail
+Open **Plugins** in the ChatGPT sidebar, find **Gmail** and click **Connect**. Approve the access it asks for.
+
+## Step 5: paste prompt 2 in the same chat
+```
+Now help me sell this. Using the film from this chat:
+1. Make me a one-page motion designer resume with this film as my first piece. My name is [name].
+2. Find 5 small brands that are launching a product soon and would need a short launch video. Give me each brand, what they're launching, and where you found it.
+3. For each one, draft a short email in Gmail: say what you saw they're launching, that you made a 10-second launch film idea, attach the video, and offer the full version this week. Keep it short and human. No hype.
+Do not send anything. Leave every email as a draft for me to check.
+```
+
+## Before you send anything
+- **Check every brand yourself.** Make sure the launch is real and the email address is right.
+- **Read every draft.** Make sure it sounds like you, then send it yourself.
+- **Make the sample for them.** Put their name and colours in the film so it's clearly made for them.
+- **Price:** people charge around **$300** for a short launch film. Start lower while you build a portfolio.
+- Don't spam. A few well-picked brands a day beats a hundred copy-paste emails.
+'''),
 ]
