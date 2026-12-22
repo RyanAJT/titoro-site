@@ -2864,7 +2864,7 @@ dict(kw='API', cat='basics', mins=5, plan='Free Claude plan', reel=None,
   desc='An API is the waiter between your app and someone else\'s data. What it is, where your business already uses one, and the exact prompts to get Claude to wire one up for you.',
   get=['APIs explained with one simple picture', '5 APIs a small business actually uses', 'Copy-paste prompts to add payments, maps and sign-in'],
   tools=['claude'], related='MCP', pack='Content Engine',
-  body='''Your weather app doesn't know the weather. It **asks** another computer for it, and gets an answer back. The thing that carries the question and the answer is called an **API**.
+  body='''Google spent years mapping the entire planet. You can put that map inside your own app in minutes, because your app can **ask** Google for it and get an answer back. The thing that carries the question and the answer is called an **API**.
 
 ## The picture to remember
 Think of a restaurant.
@@ -2873,12 +2873,12 @@ Think of a restaurant.
 3. You don't walk into the kitchen. You tell **the waiter**.
 4. The waiter takes your order in, and brings your food back.
 
-The API is the waiter. Your app sends a **request** ("weather, Kuala Lumpur"), the server checks its data and sends back a **response** ("31 degrees, rain at 4").
+The API is the waiter. Your app sends a **request** ("show this address"), Google's servers do the hard work and send back a **response** (the map).
 
 ## What a request and a response look like
 ```
-Request:   GET https://api.weather.example/current?city=Kuala%20Lumpur
-Response:  { "city": "Kuala Lumpur", "temp_c": 31, "rain_at": "16:00" }
+Request:   GET https://maps.example.com/geocode?address=Eiffel%20Tower
+Response:  { "name": "Eiffel Tower", "lat": 48.8584, "lng": 2.2945 }
 ```
 That's it. Text goes in, text comes back. Your app just shows it.
 

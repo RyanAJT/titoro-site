@@ -16,7 +16,7 @@
   <div class="pmedia" data-speed="-.08"><img class="kwcard pcover" src="/media/covers/api.jpg" alt="What an API is, in plain English (and the prompts to use one in your business)" loading="lazy"></div>
 </header>
 <section class="wrap postwrap" data-b="post">
-  <article class="pbody"><p>Your weather app doesn't know the weather. It <b>asks</b> another computer for it, and gets an answer back. The thing that carries the question and the answer is called an <b>API</b>.</p>
+  <article class="pbody"><p>Google spent years mapping the entire planet. You can put that map inside your own app in minutes, because your app can <b>ask</b> Google for it and get an answer back. The thing that carries the question and the answer is called an <b>API</b>.</p>
 <h2>The picture to remember</h2>
 <p>Think of a restaurant.</p>
 <ol>
@@ -25,10 +25,10 @@
 <li>You don't walk into the kitchen. You tell <b>the waiter</b>.</li>
 <li>The waiter takes your order in, and brings your food back.</li>
 </ol>
-<p>The API is the waiter. Your app sends a <b>request</b> ("weather, Kuala Lumpur"), the server checks its data and sends back a <b>response</b> ("31 degrees, rain at 4").</p>
+<p>The API is the waiter. Your app sends a <b>request</b> ("show this address"), Google's servers do the hard work and send back a <b>response</b> (the map).</p>
 <h2>What a request and a response look like</h2>
-<div class="prompt"><span class="mono">Copy-paste prompt</span><pre>Request:   GET https://api.weather.example/current?city=Kuala%20Lumpur
-Response:  { "city": "Kuala Lumpur", "temp_c": 31, "rain_at": "16:00" }</pre><button class="copy">Copy prompt</button></div>
+<div class="prompt"><span class="mono">Copy-paste prompt</span><pre>Request:   GET https://maps.example.com/geocode?address=Eiffel%20Tower
+Response:  { "name": "Eiffel Tower", "lat": 48.8584, "lng": 2.2945 }</pre><button class="copy">Copy prompt</button></div>
 <p>That's it. Text goes in, text comes back. Your app just shows it.</p>
 <h2>APIs your business already uses</h2>
 <ul>
