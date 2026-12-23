@@ -3337,7 +3337,7 @@ Now make a one-page proposal in the same style for [project]. Sections: the prob
 - Check the client's name and the date.
 - Open the PDF on your phone. If you have to zoom in, ask for bigger text.
 
-Designs count toward your normal Claude usage. "Pinehouse Interiors" in the video is a made-up example.
+Designs count toward your normal Claude usage. "Maya Bakes" in the video is a made-up example.
 
 Source: [Get started with Claude Design](https://support.claude.com/en/articles/14604416).
 '''),
