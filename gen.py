@@ -306,13 +306,13 @@ for p in POSTS:
              f'<div class="kwcard"><span class="mono">Comment</span><b>{k}</b></div>')
     pack = next((x for x in PACKS if x[0] == p['pack']), None)
     rel = P[p['related']]
-    side = f'''<div class="sbox"><span class="mono">Tools in this playbook</span>{"".join(tile(t, True) for t in p["tools"])}</div>
+    side = f'''{'<div class="sbox"><span class="mono">Tools in this playbook</span>' + "".join(tile(t, True) for t in p["tools"]) + '</div>' if p["tools"] else ''}
 <a class="sbox rel" href="/free/{rel["kw"].lower()}/"><span class="mono">Next playbook</span><b>{rel["kw"]}</b><p>{rel["title"]}</p></a>''' + (f'''
 <a class="sbox packbox" href="/engines/"><span class="mono">Let Claude run it</span><b>{pack[0]}</b><p>{pack[2]} {pack[1]}.</p><span class="lnk">See the Engine {ARROW}</span></a>''' if pack else '')
     page(f'free/{k.lower()}/index.html', f'{p["title"]} · titoro', p['desc'], f'''
 <header class="wrap posthd" data-b="header">
   <div><p class="mono crumbs"><a href="/free/">Free playbooks</a> / {k}</p>
-  <p class="mono eyebrow"><b>Comment {k}</b> {p["mins"]}-minute read · {p["plan"]}</p>
+  <p class="mono eyebrow"><b>Comment {p.get("say", k)}</b> {p["mins"]}-minute read · {p["plan"]}</p>
   <h1>{p["title"]}</h1>
   <div class="get"><span class="mono">What you'll get</span><ul>{"".join(f"<li>{g}</li>" for g in p["get"])}</ul></div></div>
   <div class="pmedia" data-speed="-.08">{media}</div>

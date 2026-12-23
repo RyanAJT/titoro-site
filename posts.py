@@ -3148,6 +3148,488 @@ Do not send anything. Leave every email as a draft for me to check.
 - **Price:** people charge around **$300** for a short launch film. Start lower while you build a portfolio.
 - Don't spam. A few well-picked brands a day beats a hundred copy-paste emails.
 '''),
+dict(kw='DOUBLE', cat='basics', mins=5, plan='Claude Pro, Max, Ultra, Team or seat-based Enterprise', reel=None,
+  title='Claude usage is doubled until 3 January: 10 big jobs to run now',
+  desc='From 21 December 2026 to 3 January 2027, eligible paid Claude plans count usage at half. Some accounts also got one free limit reset that expires on 24 December, Pacific time. How to check yours, and ten big jobs worth running.',
+  get=['Who gets the 2x usage and when it ends', 'Where to find the one-time reset', 'The best moment to press it', '10 big jobs to copy and paste'],
+  tools=['claude'], related='LIMIT', pack=None,
+  body='''## The short version
+- **When:** 21 December 2026 to **3 January 2027, 4 PM Pacific**.
+- **What:** everything you do counts **half** toward your five-hour limit and your weekly limit. It turns on by itself.
+- **Who:** Pro, Max, Ultra, Team and seat-based Enterprise, if the account or organization existed before 21 December (10 AM Pacific). Free plans aren't included.
+- **Not covered:** the API and usage credits.
+
+## The one-time reset (this part expires first)
+Some accounts also got **one free limit reset**. It takes your five-hour and weekly usage back to zero.
+
+1. Open Claude and go to **Settings > Usage**.
+2. If you have a reset, it shows there. If you don't see one, your account didn't get one.
+3. It expires on **24 December 2026 at 11:59 PM Pacific**. That's **3:59 PM on 25 December in Kuala Lumpur and Singapore**.
+
+**Use it at the right time.** Pressing it at 10% used wastes it. Work until you're close to your limit, then press it. If you have usage credits turned on, Claude may not offer the reset when you hit the limit, but the button is still in Settings > Usage.
+
+## 10 big jobs to run while it counts half
+**1. Clean up a year of receipts**
+```
+Here are my receipts from this year. Put them in one sheet: date, shop, category, amount. Total each category and flag anything that looks like a duplicate.
+```
+**2. Plan 30 days of posts**
+```
+Plan 30 days of Instagram posts for my [business]. My customers are [who]. For each day give me the hook, the idea and the call to action. No repeats.
+```
+**3. Build a price-list page**
+```
+Build me a clean one-page price list for my [business] that works on a phone. Here are my services and prices: [paste].
+```
+**4. Check a contract**
+```
+Read this contract line by line. List every date, fee and penalty, and explain anything unusual in plain words. Tell me what to ask a lawyer about.
+```
+**5. Rewrite your whole FAQ**
+```
+Here are 50 real customer messages. Find the 15 questions people ask most and write a short, friendly answer to each one.
+```
+**6. Turn one long video into a week of content**
+```
+Here's a transcript. Give me 5 short scripts, 2 carousels and 1 newsletter from it. Keep my way of talking.
+```
+**7. Compare suppliers**
+```
+Research 5 suppliers for [product] that ship to [country]. Make a table with price, minimum order, delivery time and where you found it.
+```
+**8. Write your staff handbook**
+```
+Interview me with 15 questions, then write a simple staff handbook for my [business].
+```
+**9. Build a small tool**
+```
+Build me a quote calculator for my [service]. The customer picks options and sees the price. Make it work on a phone.
+```
+**10. Plan next year**
+```
+Here are my numbers for this year: [paste]. Tell me what worked, what didn't, and give me a one-page plan for the next 12 months.
+```
+
+Source: [Claude's holiday promotion page](https://support.claude.com/en/articles/19096155).
+'''),
+dict(kw='GIFT', cat='content', mins=4, plan='Any Claude plan to build it. Pro, Max or Ultra to share it as a link', reel=None,
+  title='5 last-minute gifts Claude can build for one person',
+  desc='Forgot a gift? Claude can build a tiny game or page about one person in a single message. Five prompts to copy, and how to send it.',
+  get=['5 copy-paste gift prompts', 'How to add a secret message', 'How to send it as a link', 'What to do on the free plan'],
+  tools=['claude'], related='BUILD', pack=None,
+  body='''## How it works
+You describe a small game or page about one person. Claude builds it in the chat and you can play it right there. Then you send it.
+
+The trick is the detail. One pet, one food or one inside joke beats a long list.
+
+## The 5 prompts
+**1. The pet game (the one in the video)**
+```
+Make a tiny Christmas game for [name], where their [cat/dog] catches falling [favourite food]. It must work with a finger on a phone. Keep score. When they reach 10, show a card that says: "[your secret message]".
+```
+**2. Our year on a map**
+```
+Make a page for [name] with a simple illustrated map of the places we went this year: [list 5 places]. When they tap a place, show one line about it: [one line each].
+```
+**3. The playlist story**
+```
+Make a page for [name] called "[title]". Show these 6 songs as cards: [song names and artists]. Under each one, add my note about why it's on the list: [your notes]. Don't include any lyrics.
+```
+**4. The family recipe quiz**
+```
+Make a 7-question quiz for my family about [grandma's cooking / our trips / our traditions]. Here are the questions and answers: [paste]. Add a funny result at the end for each score.
+```
+**5. The trip countdown**
+```
+Make a countdown page for our trip to [place] on [date]. Show the days left in big numbers and a packing checklist they can tick.
+```
+
+## Make it feel personal
+- Use a name and one real detail.
+- Ask for a secret message at the end.
+- Say what to change in plain words: "slower", "bigger letters", "make the cat orange".
+
+## How to send it
+**On Pro, Max or Ultra:** open the finished game on the web or desktop, click **Share**, choose **Anyone with the link**, then copy the link. Most games open without an account.
+
+**On the free plan:** ask Claude to give you the game as one HTML file, download it and send the file.
+
+Test it on your own phone before you send it.
+'''),
+dict(kw='BUILD3D', say='BUILD', cat='content', mins=6, plan='Claude Pro, Max or Ultra (beta)', reel=None,
+  title='10 useful things to design in Claude 3D Builds and print',
+  desc='Claude 3D Builds turns a sentence into a 3D-printable object you can spin, resize and test. Ten things to make first, with the prompts.',
+  get=['What 3D Builds is and who gets it', 'How to go from a sentence to a print file', '10 prompts to copy', 'What not to print'],
+  tools=['claude'], related='GIFT', pack=None,
+  body='''## What it is
+**3D Builds** came out in beta on **21 December 2026**. You describe an object and Claude models it in 3D. You can turn it around, change the sizes, test it, and download a file to print.
+
+It's on **Pro, Max and Ultra**. Free, Team and Enterprise don't have it yet. If you're on a paid plan and don't see it, check that code execution and file creation is on in Settings > Capabilities.
+
+## From a sentence to a print
+1. Open a normal chat (not incognito) and describe the object. Give real sizes in millimetres.
+2. Spin the model and check it. Ask for changes, or change a size yourself.
+3. Ask Claude to test if the part will hold the weight you need.
+4. Open **Build it**, pick your printer from the menu (some Bambu, Prusa and Creality models are listed, or choose Other and type your bed size).
+5. Download the file and open it in your printer's software.
+
+**No printer?** Send the STL file to a local 3D print shop or an online print service.
+
+## 10 things to make first
+Measure first. A cheap digital caliper helps a lot.
+
+1. `A phone stand that leans back 15 degrees, 80 mm wide, with a 22 mm hole for the charging cable.`
+2. `A clip that holds a [6] mm cable to the edge of a [25] mm thick desk.`
+3. `A replacement drawer knob, 35 mm wide, for a [4] mm screw.`
+4. `A shelf clip that matches this one. The peg is [5] mm wide and [8] mm long. [attach a photo with a ruler]`
+5. `A small box, 100 x 60 x 40 mm inside, with a lid that snaps shut.`
+6. `A wall hook for headphones with two holes for [4] mm screws.`
+7. `A divider for a drawer that is [300] mm wide and [60] mm high, with 4 sections.`
+8. `A stand for my business cards that holds 40 cards, with my shop name on the front: [name].`
+9. `A plant label with the word [basil], 100 mm tall, that pushes into soil.`
+10. `A bag clip, 90 mm long, that stays closed.`
+
+## Don't print these
+- Anything that holds a person, a child or something heavy overhead.
+- Anything near heat, like oven or stove parts. Common printing plastic goes soft.
+- Anything for food contact, medical use or electrical safety.
+
+The test inside Claude is a guide, not a guarantee. Try the part gently before you trust it.
+
+Source: [Get started with Claude 3D Builds](https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds).
+'''),
+dict(kw='DESIGN', cat='business', mins=4, plan='Any Claude plan, Free included', reel=None,
+  title='Turn an ugly quote into one clients say yes to, with Claude Design',
+  desc='Upload your plain quote, ask Claude to redesign it with your logo and colors, fix it by clicking, and send the PDF. The exact prompt.',
+  get=['The exact redesign prompt', 'How to change text and colors by clicking', 'Follow-up prompts for invoices and proposals', 'What to check before you send it'],
+  tools=['claude'], related='SHEETS', pack=None,
+  body='''## What it is
+**Claude Design** is now built into Claude, on every plan including Free. You ask for a design in a normal chat and Claude builds it next to the conversation, where you can edit it yourself.
+
+## The exact prompt
+Upload your old quote (Word, PDF or a screenshot) and your logo, then paste this:
+```
+Redesign this quote as a clean one-page design.
+- Use my logo and these colors: [your colors, or "take them from my logo"].
+- Keep every word, price and date exactly the same.
+- Put my business name and logo at the top, the items in a clear list, and the total in the biggest box on the page.
+- Add one friendly line at the bottom: "[your line]".
+Leave plenty of space. No stock photos.
+```
+
+## Fix it by hand
+- **Click any text** to change it.
+- **Click a color** to change it.
+- Or just say it: "make the total bigger", "use a warmer green".
+
+When it's right, export it as a **PDF** and send it.
+
+## Use the same look everywhere
+```
+Now make an invoice in the same style. Add a due date and my bank details as placeholders I can fill in.
+```
+```
+Now make a one-page proposal in the same style for [project]. Sections: the problem, what we'll do, the price, the next step.
+```
+
+## Before you send it
+- Check every price and total against the old quote.
+- Check the client's name and the date.
+- Open the PDF on your phone. If you have to zoom in, ask for bigger text.
+
+Designs count toward your normal Claude usage. "Pinehouse Interiors" in the video is a made-up example.
+
+Source: [Get started with Claude Design](https://support.claude.com/en/articles/14604416).
+'''),
+dict(kw='HERMES', cat='basics', mins=6, plan='Free and open source (MIT)', reel=None,
+  title='Hermes Agent 1.0: install it, start free, and 3 first jobs',
+  desc='Hermes Agent is a free, open-source AI agent for your own computer. Version 1.0 lets a first install start with no account and no API key. Install lines, the one setup question, and three jobs to try.',
+  get=['Install lines for Mac, Linux and Windows', 'What the free option really gives you', '3 first jobs to paste in', 'The safety setting to keep on'],
+  tools=[], related='LOCAL', pack=None,
+  body='''## What it is
+**Hermes Agent** is an open-source AI agent from Nous Research (MIT license). It runs on your computer, works with your files, runs steps for you and remembers what it learned. Version 1.0 came out on **8 December 2026**. The project has more than 270,000 stars on GitHub.
+
+## Install it
+Easiest: download **Hermes Desktop** for Mac, Windows or Linux from [hermesagent.com](https://hermesagent.com/desktop).
+
+Prefer a terminal?
+
+**Mac or Linux**
+```
+curl -fsSL https://hermesagent.com/install.sh | bash
+```
+**Windows (PowerShell)**
+```
+iex (irm https://hermesagent.com/install.ps1)
+```
+Only copy these from the official site or the [official GitHub page](https://github.com/NousResearch/hermes-agent).
+
+## The one question
+Setup asks: **"How do you want to power Hermes?"** Pick **"Free, start now"**. No account, no API key.
+
+**What to know about the free option:**
+- It's for a **first install**. If you've used Hermes on that computer before, it may not show up.
+- It uses one starter model that runs on **Nous Research's servers**, not on your laptop. Don't give it private client files.
+- When you want more, you can sign in for more models, or connect your own key or subscription.
+
+## 3 first jobs
+**1. A morning briefing**
+```
+Every weekday at 8 AM, give me a short briefing: today's weather in [city], 3 headlines about [my industry], and anything I asked you to remind me about.
+```
+**2. Tidy a folder**
+```
+Look in my Downloads folder. Group the files by type and month. Show me the plan first. Don't move or delete anything until I say yes.
+```
+**3. Compare options**
+```
+Research 5 [tools or suppliers] for [my need]. Make a table with price, main limits and links. Tell me which one you'd pick and why.
+```
+
+## The setting to keep on
+Hermes can control your computer, but that's **off by default**. If you turn it on, go to **Settings > Machines > Your computer** and choose **Ask every time**. Then nothing happens on your screen without your OK.
+'''),
+dict(kw='STUDIO', cat='content', mins=4, plan='The Content Engine is $19, once. It needs a paid Claude plan', reel=None,
+  title='Why AI animations look cheap, and the 3 things studios fix',
+  desc='Movement, light and sound are what separate a cheap AI animation from a studio one. What to ask for, and the skill pack that does it for you.',
+  get=['The 3 things that make motion look expensive', 'What to ask Claude for on each one', 'What is inside the Content Engine'],
+  tools=['claude', 'elevenlabs'], related='MOTION', pack=None,
+  body='''## Why it looks cheap
+"Make a cool animation" gives Claude nothing to decide with, so it plays it safe: things slide in at one speed, everything is lit the same, and there's no sound.
+
+Studios fix three things.
+
+## 1. Movement
+Nothing real starts at full speed. It pulls back a little, moves fast, then settles.
+```
+Every object winds up before it moves, travels fast in the middle, and overshoots slightly before it settles. Nothing moves at a constant speed.
+```
+
+## 2. Light
+If everything is bright, the eye has nowhere to go.
+```
+One thing is lit in each shot. Everything else is darker or simpler. The brightest spot is always the thing the voice is talking about.
+```
+
+## 3. Sound
+Sound is what gives motion weight.
+```
+Every move gets a sound on the exact frame it happens: a whoosh when something travels, a thud when it lands, a click when it's pressed. Never the same sound twice in a row.
+```
+
+## Want it done for you?
+I put all three into **[the Content Engine](https://titoro.xyz/content-engine/)**, the skill pack behind reels like this one. You type one idea. It writes the hook and script, designs the motion in 11 styles, and renders a finished 9:16 reel.
+
+- **$19, one time.** 7-day refund.
+- Needs a **paid Claude plan** (Pro or higher).
+- Add your own voiceover if you want one.
+
+[Get the Content Engine](https://titoro.xyz/content-engine/)
+'''),
+dict(kw='WIDGET', cat='basics', mins=5, plan='Claude Pro, Max or Ultra (beta)', reel=None,
+  title='10 phone widgets Claude can make for you',
+  desc='Claude can build your own Home Screen widgets from one sentence, on iPhone, iPad and Android. How to add one, and ten to copy.',
+  get=['What you need first', 'How to add it on iPhone', 'How to add it on Android', '10 widget prompts to copy'],
+  tools=['claude'], related='CONTEXT', pack=None,
+  body='''## What you need
+- A **Pro, Max or Ultra** plan. Widgets are in beta.
+- The latest Claude app.
+- **iPhone or iPad:** iOS or iPadOS **26.4** or later. **Android:** Android **12** or later.
+
+## Make it
+Open a normal chat (not incognito) and describe the widget:
+```
+Make me a Home Screen widget that shows my next meeting and a button to join.
+```
+If it needs your calendar or another app, connect that app and tap **Allow** when Claude asks. Each widget can use one connected app.
+
+## Add it on iPhone or iPad
+1. Open the Claude app once so your phone gets the widget.
+2. Touch and hold the Home Screen, then tap **Edit**.
+3. Tap **Add Widget** and choose **Claude**.
+4. Swipe to **Widgets** in the size you want and tap **Add Widget**.
+5. Tap **Choose**, then tap your widget. Tap outside to close.
+
+## Add it on Android
+Tap **Add to Home Screen** on the finished widget, pick a size and confirm.
+
+## 10 widgets to copy
+1. `Show my next meeting and a button to join.`
+2. `A water tracker. Tap to add a cup. Goal: 8 cups a day.`
+3. `Count down the days to [trip] on [date].`
+4. `My top 3 tasks for today, with checkboxes.`
+5. `A grocery list I can type into, sorted by aisle.`
+6. `A streak counter for [habit]. Tap once a day.`
+7. `A new quote about [topic] every morning.`
+8. `How many new order emails I got today.`
+9. `The next 3 birthdays, with days left.`
+10. `A bedtime reminder that counts down to [10:30 PM].`
+
+## Good to know
+- Want a change? Ask in the same chat: "make it green", "bigger text".
+- New data usually arrives every 15 to 60 minutes. Your phone decides.
+- Making and changing widgets counts toward your Claude usage.
+- Numbers you type in are saved on that phone only. Deleting the app removes them.
+- You can't share a widget with someone else yet.
+
+Sources: [iPhone and iPad](https://support.claude.com/en/articles/18999074), [Android](https://support.claude.com/en/articles/18999073).
+'''),
+dict(kw='TRANSLATE', cat='business', mins=4, plan='Claude Pro, Max or Ultra (beta)', reel=None,
+  title='Talk to any customer with Claude live translation (plus a counter sign)',
+  desc='Put one phone on the counter and Claude translates both sides out loud, in 50 languages. The setup, what to say first, and a sign to print.',
+  get=['The 1-minute setup', 'What to tell the customer first', 'A counter sign to print', 'When not to use it'],
+  tools=['claude'], related='WIDGET', pack=None,
+  body='''## What it does
+Two people share **one phone**. You talk, Claude says it in their language. They talk, Claude says it in yours. It also shows the words on screen, and you don't tap anything between turns.
+
+It's in beta on **Pro, Max and Ultra**, on **iPhone and Android**, in all **50** voice mode languages.
+
+## The setup
+1. Update the Claude app and start a chat.
+2. Type or say:
+```
+Help me talk with someone who speaks French.
+```
+3. A card shows two languages. Check them. Tap one to change it.
+4. Tell the other person that an AI is translating and that the text is saved in your chat.
+5. Put the phone between you and tap **Start**.
+
+## A sign for your counter
+Paste this in Claude and print the result:
+```
+Design a small A5 counter sign for my shop. Big line: "Speak your language. We'll understand." Under it, the same line in French, Chinese, Spanish and Japanese, plus [your other languages]. Small line at the bottom: "We use an AI translator on this phone. It can make mistakes." Use my logo and colors: [details].
+```
+Ask someone who speaks each language to check the sign before you print it.
+
+## Tips for a busy shop
+- Speak in short sentences and wait your turn.
+- For prices, show the number on a calculator or till too.
+- It uses the phone's own speaker and microphone, even with headphones connected.
+- It counts toward your normal Claude usage.
+
+## When not to use it
+Don't rely on it for **medical, legal or emergency** situations. It can make mistakes. For contracts or anything with a lot of money in it, use a real interpreter.
+
+Source: [Use live translation](https://support.claude.com/en/articles/19080023).
+'''),
+dict(kw='PLUS', cat='basics', mins=4, plan='Free (sign-up needed)', reel=None,
+  title='Qwen Chat: free chat, images and video, and the prompts to start with',
+  desc='Qwen Chat from Alibaba gives you chat, web search, images and short videos with no paid plan. How to start, the first prompts to try, and what to keep out of it.',
+  get=['How to start in a minute', 'Prompts for chat, images and video', 'Where it falls short of ChatGPT Plus', 'What not to paste in'],
+  tools=[], related='LOCAL', pack=None,
+  body='''## What it is
+**Qwen Chat** (also called Qwen Studio) is Alibaba's AI assistant at [chat.qwen.ai](https://chat.qwen.ai). It can chat, search the web, read files, make images and make short videos. When we checked in December 2026, it had **no paid plan** for normal users.
+
+ChatGPT Plus is **$20 a month**.
+
+## Start
+1. Go to [chat.qwen.ai](https://chat.qwen.ai) and click **Sign up**.
+2. Pick the model at the top left. The default is fine to begin.
+3. Type in the box, or press **+** to add a file.
+
+## Prompts to start with
+**Compare**
+```
+Search the web and compare 3 [invoice apps] for a tiny shop. Make a table: price, best feature, biggest problem, link.
+```
+**Read a file**
+```
+Read this file. List the 5 most important points and anything I should worry about.
+```
+**Make an image**
+```
+Product photo of [two amber glass candles] on a plain peach background, soft window light, close up, no text.
+```
+**Make a video:** upload the image, then
+```
+Slow push in. The flames flicker gently. Nothing else moves. 5 seconds.
+```
+
+## Be honest about it
+- **Video is slow.** Expect to wait a few minutes. At busy times it can take longer.
+- **Free doesn't mean no limits.** Usage caps can change at any time.
+- ChatGPT Plus still does things Qwen Chat doesn't, like GPT-6.3 Astra and its plugins. If you use those every day, keep Plus. If you mostly chat and make pictures, try a month without it.
+
+## Don't paste this in
+Client contracts, passwords, ID numbers, bank details or anything you've promised to keep private. That goes for **any** free chat app. For private files, run a model on your own laptop instead: [see the LOCAL guide](https://titoro.xyz/free/local/).
+'''),
+dict(kw='CONTEXT', cat='basics', mins=4, plan='Any Claude plan', reel=None,
+  title='The handoff prompt: fix a long Claude chat in ten seconds',
+  desc='Long chats make Claude slip and use up your limit faster. The handoff prompt moves everything that matters into a fresh chat.',
+  get=['The handoff prompt', 'When to start a new chat', 'What belongs in a project', 'Why long chats cost more'],
+  tools=['claude'], related='LIMIT', pack=None,
+  body='''## What's going wrong
+Claude works with the whole conversation each time you send a message. The longer the chat, the more there is to go through. Two things follow:
+
+- **It starts to miss things.** One important number from message 4 is buried under 76 other messages.
+- **Your limit runs out faster.** Conversation length is one of the things that decides how much usage a message takes.
+
+Very long chats also get **summarized automatically** to make room. That helps you keep going, but small details can get lost, and it uses more of your limit.
+
+## The handoff prompt
+Paste this at the end of the long chat:
+```
+Sum up this chat so a fresh chat can continue without it. Ten lines, no more:
+- what we're making and who it's for
+- what we decided
+- the exact numbers, names and dates
+- what I said I don't want
+- what's still open
+- the next step
+```
+Read the ten lines and fix anything wrong. Then copy them, open a **new chat**, paste, and add:
+```
+Continue from here. Ask me if anything is unclear before you start.
+```
+
+## Three habits
+1. **New topic, new chat.** Don't mix your logo and your taxes.
+2. **Do a handoff when it slips.** If you're repeating yourself, it's time.
+3. **Put weekly files in a project.** Price list, brand voice, FAQ. Claude pulls in the parts it needs, so you don't upload them again.
+
+## Do you need to keep the old chat?
+Yes, keep it. You can always go back, and on paid plans Claude can search your past chats.
+
+Source: [How usage and length limits work](https://support.claude.com/en/articles/11647753).
+'''),
+dict(kw='SIZE', cat='basics', mins=5, plan='Free', reel=None,
+  title='Which AI model size fits your laptop? The full chart',
+  desc='Running AI on your own laptop is mostly about picking the right size. A simple chart by memory, what Q4 means, and how to download one in LM Studio.',
+  get=['The size chart by memory', 'What 4B, 12B and Q4 mean', 'How to download one in LM Studio', 'What to do if it is still slow'],
+  tools=[], related='LOCAL', pack=None,
+  body='''## The chart
+- **8 GB:** about 4B. Try **Qwen3.5 4B** (about a 3 GB download).
+- **16 GB:** about 12B. Try **Gemma 4 12B** (about 8 GB).
+- **32 GB:** about 27B. Try **Qwen3.8 27B** (about 17 GB).
+- **64 GB:** about 70B. Try **Llama 3.1 70B** (about 43 GB).
+
+This is a starting point. If you have a graphics card, its own memory matters most. LM Studio recommends **at least 16 GB**, so on 8 GB stay small and close your other apps.
+
+## The words, in plain English
+- **4B, 12B, 27B:** the size of the model, in billions. Bigger is usually smarter and slower.
+- **Q4 (or Q4_K_M):** the squeezed version. It's roughly a quarter to a third of the full size and almost as good for everyday use.
+- **GGUF:** the file type LM Studio uses.
+
+**Quick rule:** the size number times 0.6 is about the download in GB. A 12B is about 7 to 8 GB. Leave a few GB free for everything else on your laptop.
+
+## Check your memory
+- **Mac:** Apple menu > About This Mac > Memory.
+- **Windows:** Settings > System > About > Installed RAM.
+
+## Download one
+1. Get [LM Studio](https://lmstudio.ai). It's free.
+2. Search for the model from the chart.
+3. Pick a file with **Q4_K_M** in the name and press **Download**.
+4. Open a chat and pick the model. After the download, it works with your Wi-Fi off.
+
+## Still slow?
+- Go down one size.
+- Close your browser tabs.
+- Ask shorter questions and start new chats often.
+- On a Mac with Apple silicon, try the version marked **MLX 4bit**.
+
+A small model on your laptop won't match the big paid ones. It's great for private notes, summaries, rewriting and simple questions.
+'''),
 ]
 
 # ---- tito.devs, 23-27 Dec 2026
