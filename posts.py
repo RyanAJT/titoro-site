@@ -3149,3 +3149,317 @@ Do not send anything. Leave every email as a draft for me to check.
 - Don't spam. A few well-picked brands a day beats a hundred copy-paste emails.
 '''),
 ]
+
+# ---- tito.devs, 23-27 Dec 2026
+POSTS += [
+dict(kw='SANTA', cat='basics', mins=2, plan='Free', reel=None, title='Track Santa live with the US military (times, map and phone number)', desc='NORAD tracks Santa every Christmas Eve. Here is the live map, the phone number, the start time in your time zone, and the true story behind it.', get=['The official live map and app', 'Start times for 8 cities', 'A prompt that writes your kid a letter from Santa'], tools=['claude'], related='IMAGE', pack='Content Engine', body='''
+NORAD is the US and Canadian command that watches the sky for missiles. One night a year, it watches for a sleigh.
+
+## Where to watch
+1. **Live map:** [noradsanta.org](https://www.noradsanta.org) (9 languages, games and a countdown).
+2. **App:** search "NORAD Tracks Santa" in the App Store or Google Play.
+3. **Call a real person:** 1-877-446-6723 (1-877-HI-NORAD). Outside North America, use the call button on the website instead.
+
+## When it starts
+The phone lines open at **4 a.m. Mountain Time on 24 December** and close at midnight. In your city, that is:
+- **Los Angeles:** 3 a.m., 24 Dec
+- **New York:** 6 a.m., 24 Dec
+- **London:** 11 a.m., 24 Dec
+- **Dubai:** 3 p.m., 24 Dec
+- **Mumbai:** 4:30 p.m., 24 Dec
+- **Kuala Lumpur and Singapore:** 7 p.m., 24 Dec
+- **Tokyo:** 8 p.m., 24 Dec
+- **Sydney:** 10 p.m., 24 Dec
+
+## The true story
+In 1955 a store in Colorado Springs ran an ad telling kids to call Santa. A child's call reached the air defense base instead, and Colonel Harry Shoup picked up. People still argue about the details: the popular version says the ad printed the wrong number, others say the child dialed it wrong. That Christmas, his team said they were tracking Santa, and the base has done it every year since.
+
+## Bonus: a letter from Santa
+Paste this into Claude (the free plan is fine):
+```
+Write a short letter from Santa to my child.
+Name: [name]. Age: [age]. One good thing they did this year: [thing].
+One thing they asked for: [gift, but do not promise it].
+Warm, funny, under 120 words, easy to read out loud.
+Mention that NORAD spotted the sleigh on radar.
+```
+'''),
+dict(kw='KEY', cat='basics', mins=3, plan='Free', reel=None, title='Stop your car being stolen through your key (the full checklist)', desc='Thieves can stretch the signal from a keyless car key and drive off without breaking in. Here is how to check your car and block it, starting with a free test.', get=['How to tell if your car is at risk', 'The tin test, step by step', '6 fixes from free to paid'], tools=['claude'], related='WIFI', pack='Content Engine', body='''
+This is called a **relay attack**. One box near your front door picks up your key. One box near your car repeats it. The car thinks the key is right there.
+
+## Is your car at risk?
+- **Yes, possibly:** the doors open when you walk up or touch the handle, and the key stays in your pocket.
+- **No, not from this:** you have to press a button on the key to unlock.
+
+Not every keyless car can be fooled. Some newer keys go to sleep when they stop moving, and some measure distance properly.
+
+## The tin test (2 minutes)
+1. Put the key in a metal tin and close the lid.
+2. Stand right next to your car, holding the tin.
+3. Try the door handle.
+4. **It opens?** The tin leaks. Try another tin, or buy a signal-blocking (Faraday) pouch.
+5. **It stays locked?** Good. That is where the key lives from now on.
+6. Do the same with your **spare key**. People forget that one.
+
+## The checklist
+1. Keep both keys away from the front door and windows.
+2. Keep them in a tin or pouch that passed the test.
+3. Turn off keyless entry if your car allows it. Look in the car's settings, the manual, or ask the dealer.
+4. Ask the dealer if there is a key with a motion sensor for your model.
+5. Use a steering wheel lock. It is slow and loud to remove.
+6. Test the pouch again every few months. The lining wears out.
+
+Skip the microwave and the freezer. They can ruin the key.
+
+## Find the setting for your car
+```
+My car is a [year, make, model].
+1. Does it have keyless entry, keyless start, or both?
+2. Can I turn off keyless entry, or put the key to sleep? Give me the exact steps from the owner's manual.
+3. Link the source for each answer. If you are not sure, say so and tell me what to ask the dealer.
+```
+'''),
+dict(kw='QR', cat='basics', mins=4, plan='Free', reel=None, title='Make your own QR code for free (with your logo, and it never expires)', desc='Many free QR sites make codes that stop working when the trial ends. Here is how to make one that is yours forever, with a logo in the middle and level H backup.', get=['A prompt that builds you a private QR maker', 'Which backup level to pick', 'A 5-point check before you print'], tools=['claude'], related='LOGO', pack='Content Engine', body='''
+If you scanned the ripped code in the reel: yes, it worked. Here is why, and how to make your own.
+
+## Why a broken code still scans
+A QR code carries spare data. If part of it is missing, your phone does the math and fills the gap. You choose how much spare data to add:
+- **Level L:** survives about 7% damage
+- **Level M:** about 15%
+- **Level Q:** about 25%
+- **Level H:** about 30%. **Pick this one** if you want a logo in the middle.
+
+The logo is damage. Level H is what repairs it.
+
+## The trap with "free" QR sites
+Some sites give you a **dynamic** code. It points to their link, and their link points to yours. Stop paying, and the code on your printed menu dies.
+A **static** code holds your link directly. Nobody can switch it off.
+
+## Make your own QR maker
+Paste this into Claude and use the page it builds:
+```
+Build me a one-page QR code maker I can use in the browser.
+- I type a link, it draws a static QR code (no redirect, no tracking).
+- Error correction level H.
+- I can upload a logo. Keep it under 20% of the code's width squared, centred, on a white rounded square.
+- Dark modules on a white background, with a white border 4 modules wide.
+- Buttons to download PNG (2000 px) and SVG.
+After drawing it, decode the finished image in the page and show a green tick only if it reads back the same link.
+```
+
+## Before you print
+1. Scan it with **two different phones**, one of them old.
+2. Keep the white border. Codes fail without it.
+3. Dark on light. Light on dark fails on some phones.
+4. Size: at least 2 cm wide in the hand. For a poster, about one tenth of the distance people stand from it.
+5. Print one copy and scan the paper before you print a thousand.
+'''),
+dict(kw='TOKENS', cat='basics', mins=4, plan='Any AI plan', reel=None, title='The token cheat sheet: make your AI limit last longer', desc='AI does not read words, it reads tokens, and tokens are what your limit is made of. Here are the simple habits that stop you wasting them.', get=['Tokens explained in 30 seconds', '8 habits that save your limit', 'A handover prompt for starting a fresh chat'], tools=['claude'], related='LIMIT', pack='Content Engine', body='''
+AI chops your text into chunks called **tokens** and turns each chunk into a number. In English, one token is about 4 letters, so 100 tokens is roughly 75 words.
+
+## Why long chats burn your limit
+Every time you hit send, the AI reads the chat again from the top. Message 40 carries the 39 before it. Apps reuse some of that work behind the scenes, but a long chat still costs more than a short one.
+
+## 8 habits
+1. **New topic, new chat.** This is the big one.
+2. **Paste the page, not the book.** Only give it the part it needs.
+3. **Edit your message instead of sending a correction.** The wrong turn gets replaced, not stacked.
+4. **Ask for everything in one message.** Three questions in one go beats three messages.
+5. **Say how long.** "Answer in 5 bullet points" saves tokens on the way out too.
+6. **Put things you reuse in a Project** instead of pasting them every time.
+7. **Turn off tools you are not using.** Search and connectors add text to the chat.
+8. **Use a smaller model for small jobs.** Save the big one for hard thinking.
+
+## Move to a fresh chat without losing anything
+When a chat gets long, send this, then paste the answer into a new chat:
+```
+Summarise this chat so I can continue in a new one.
+Include: the goal, what we decided, the current version of the work,
+what is left to do, and anything I told you not to do.
+Under 300 words. No filler.
+```
+
+## Try it yourself
+See your own words turn into numbers: search for "OpenAI tokenizer" and type **strawberry**. The chunks are different in every AI, but the idea is the same.
+'''),
+dict(kw='SONG', cat='content', mins=3, plan='Free', reel=None, title="Free music for your videos that won't get muted", desc='Apps find songs by their fingerprint, even under talking. Here is where to get music you are allowed to use, and which library is safe on which app.', get=['4 free music libraries', 'Which one works on which app', 'What to do if a video is already muted'], tools=['claude'], related='FILM', pack='Content Engine', body='''
+Every song has a fingerprint: a few bright points and the gaps between them. Apps check your upload the way Shazam checks a bar. Turning the song down, or talking over it, usually doesn't hide it.
+
+## Why business accounts see fewer songs
+The famous songs inside Instagram are licensed for **personal** use. If you are selling something, you need music cleared for **commercial** use.
+
+## Where to get it
+1. **Meta Sound Collection:** over 14,000 songs and sounds, free, fine for business and ads. **Only for Facebook and Instagram.**
+2. **TikTok Commercial Music Library:** made for business accounts. **Only for TikTok.**
+3. **YouTube Audio Library:** inside YouTube Studio. Made for YouTube. Some tracks need a credit in the description.
+4. **Pixabay Music:** free for commercial use and not tied to one app. Download the **licence certificate** and keep it. Now and then a track still gets a claim, and that paper is how you win it.
+
+## The simple rule
+- Posting to one app? Use that app's own library.
+- Posting the same video everywhere? Use a library that isn't tied to one app, or no music at all. Voice and sound effects work fine.
+
+## Already muted?
+1. Open the notice and see which song was found.
+2. **You have a licence?** Dispute it and attach the certificate.
+3. **You don't?** Swap the audio in the app if it lets you, or post it again with safe music. Don't dispute a song you don't own.
+
+## Pick a track that fits
+```
+Here is my video script: [paste].
+Tell me: the mood, the tempo in BPM, 3 instruments to look for,
+and 5 search words I can type into a royalty-free music library.
+Also tell me the exact word in the script where the music should drop.
+```
+'''),
+dict(kw='MAPS', cat='basics', mins=4, plan='Free', reel=None, title='Use Google Maps to find your busy hours (and your competitor\'s)', desc='Google knows when your shop is full because phones tell it. Here is how to read that data for free and use it to plan staff, posts and ads.', get=['Where to find busy hours for any shop', 'How to claim your own shop on Maps', 'A prompt that turns it into a weekly plan'], tools=['claude'], related='SELL', pack='Content Engine', body='''
+In 2020 the artist Simon Weckert pulled 99 phones down a street in Berlin in a little wagon. Google Maps showed a traffic jam. It was only counting phones.
+
+The same trick runs under every shop on the map, and you can read it for free.
+
+## See the busy hours of any shop
+1. Open Google Maps and search for the shop.
+2. Scroll down to **Popular times**.
+3. Tap each day. A **Live** bar shows how busy it is right now.
+
+No chart? The place doesn't get enough visits yet for Google to show one.
+
+## Use it on your competitors
+1. Pick 3 shops like yours nearby.
+2. Write down their busiest and quietest hour for each day.
+3. Look for the hour they are **full**. That is when people are out and looking.
+4. Post, or run your ad, **one to two hours before** that.
+
+## Get your own shop on the map
+1. Go to **business.google.com** and add or claim your business.
+2. Verify it (Google picks the method: video, phone, email or post).
+3. Fill in hours, photos, a phone number and what you sell.
+4. Reply to every review. New customers read the replies.
+
+## Turn it into a weekly plan
+```
+I run a [type of shop] in [area]. These are the Popular times from Google Maps:
+Mine: [paste per day]
+Competitor 1: [paste]
+Competitor 2: [paste]
+Give me a one-week plan: when to post, when to run a small offer,
+and when I can have fewer staff. One table, one reason per row.
+Don't invent numbers I didn't give you.
+```
+
+## Don't want to be counted?
+Tap your photo in Google Maps, then **Turn on Incognito mode**. For your history, open **Your Timeline** in the same menu and turn it off.
+'''),
+dict(kw='PIXEL', cat='basics', mins=4, plan='Free', reel=None, title='See who tells Facebook about you, switch it off, or use it to sell', desc='A tiny dot on most shop websites reports your visit to Facebook. Here is the list of who reported you, the off switch, and how to set up the same dot for your own shop.', get=['The list of shops that reported you', 'How to switch it off in 1 minute', 'How to use the dot to sell'], tools=['claude'], related='PRIVACY', pack='Content Engine', body='''
+The dot is called the **Meta Pixel**. A shop adds it to its website. When you visit, it tells Facebook what you looked at, and the shop can show you that thing again.
+
+## See your list
+1. Open Facebook or Instagram, then **Settings**.
+2. Tap **Accounts Center**.
+3. Tap **Your information and permissions**.
+4. Tap **Your activity off Meta technologies**.
+5. Open **Recent activity**. That is everyone who reported you.
+
+## Switch it off
+1. On the same screen, tap **Manage future activity**.
+2. Choose **Disconnect future activity** and confirm.
+3. It can take up to 48 hours.
+
+Good to know: this also clears your past activity, and it can log you out of apps where you use "Log in with Facebook". You will still see ads. They just won't be built from your visits to other websites. If you only want to block one shop, choose **Disconnect specific activity** instead.
+
+## Use it for your own shop
+1. Open **Meta Events Manager** and connect a new **web** data source. This makes your pixel.
+2. Add it to your site. Shopify, WordPress and Wix all have an official Meta app or plugin, so there is no code to touch.
+3. Install the **Meta Pixel Helper** extension in Chrome and open your own site. It should show PageView.
+4. Add something to the cart. It should show AddToCart.
+5. In Ads Manager, make a **custom audience** from your website: people who added to cart in the last 14 days but didn't buy.
+6. Show those people one simple ad. They already want it.
+
+## Do it properly
+Tell visitors you use it. In many countries you need a cookie banner that lets people say no first.
+```
+I run a shop at [website] selling to customers in [countries].
+I want to use the Meta Pixel. Write me:
+1. A short, plain cookie banner with Accept and Decline.
+2. The paragraph for my privacy policy.
+3. A list of the rules I should check with a lawyer in those countries.
+```
+
+The shoe in the reel is a 3D model © 2021 Shopify, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+'''),
+dict(kw='SAFE', cat='basics', mins=10, plan='Free', reel=None, title='The 10 minute password fix', desc='One leaked password opens every account that shares it. Here is the quick fix, in order: check, change the 3 that matter, and never remember a password again.', get=['How to check if you were leaked', 'The 3 accounts to fix first', 'How to stop reusing passwords for good'], tools=['claude'], related='PRIVACY', pack='Content Engine', body='''
+A safe website never stores your password. It stores the gibberish you get when it runs through a one-way grinder called a **hash**. If a site can email you your real password, it kept the real one.
+
+## Minute 0 to 1: check
+1. Go to [haveibeenpwned.com](https://haveibeenpwned.com) and type your **email address** (never your password).
+2. It lists the leaks your email was in.
+
+## Minute 1 to 4: get a password manager
+You already have one. Pick the one on your phone:
+- **iPhone or Mac:** the Passwords app
+- **Android or Chrome:** Google Password Manager
+- **Mix of devices:** Bitwarden has a free plan
+
+Turn on "suggest strong passwords".
+
+## Minute 4 to 8: fix these 3 first
+1. **Your main email.** Whoever has it can reset everything else.
+2. **Your bank and payment apps.**
+3. **Your main social account.**
+
+Give each one a new password made by the manager. Never the same one twice.
+
+## Minute 8 to 10: add a second lock
+1. On those 3 accounts, open **Security** and turn on **two-step verification**. An app or a **passkey** is better than SMS.
+2. If a site offers a **passkey**, take it. It is your face or fingerprint, and there is nothing to leak.
+3. Save the backup codes on paper.
+
+Fix the rest slowly. Each time you log in somewhere, let the manager change that password.
+
+## If you run a website
+```
+Check how my website stores passwords. Look at the code and tell me:
+1. Are passwords hashed with bcrypt, scrypt or Argon2? If not, what is used?
+2. Is there any place that logs, emails or displays a real password?
+3. The smallest safe change to fix it, and how to move existing users over.
+Show me the plan before you change anything.
+```
+'''),
+dict(kw='AGENTS', cat='basics', mins=6, plan='Claude paid plan for the scheduled part', reel=None, title='Set up your first AI agent (it chases your unpaid invoices)', desc='An agent looks, thinks, acts and checks, again and again, until the job is done. Here is the setup in Claude, with a prompt you can paste, and the final click kept for you.', get=['The setup in 5 steps', 'The invoice-chasing prompt', '5 more boring jobs to hand over'], tools=['claude'], related='COWORK', pack='Content Engine', body='''
+A chatbot answers. An **agent** does the job: it **looks**, **thinks**, **acts** and **checks**, then goes round again.
+
+## Before you start
+Put your invoices in one Google Sheet with these columns: **client, email, amount, due date, status, last reminded**.
+
+## Set it up in Claude
+1. In Claude, open the **+** menu, then **Connectors**. Turn on **Gmail** and **Google Sheets** and sign in.
+2. Leave the approval setting on **ask first** for sending. This is your final click.
+3. Paste the prompt below and run it once by hand.
+4. Check the drafts. Fix the prompt until you would send them as they are.
+5. Then ask Claude to make it a **scheduled task**, every Monday morning. Scheduled tasks need a paid plan.
+
+## The prompt
+```
+Your job: chase my unpaid invoices.
+
+LOOK: open my Google Sheet called "Invoices". Find every row where status is not "Paid" and the due date has passed.
+THINK: sort them by days late. Skip anyone I reminded in the last 7 days.
+ACT: for each one, draft a Gmail reply in our last email thread. Friendly if under 14 days late, firm if over. Include the invoice number, the amount and the due date. Do not send. Show me the drafts first.
+CHECK: search my inbox for replies or payment confirmations from these clients. If someone says they paid, don't draft a reminder. Tell me so I can check the bank.
+
+Finish with one table: client, amount, days late, what you did.
+Never change the status to "Paid" yourself.
+```
+
+## 5 more boring jobs
+1. Sort new enquiries and draft the first reply.
+2. Turn this week's sales sheet into 5 lines for your team.
+3. Find appointments with no confirmation and draft a message.
+4. Check 3 competitor prices and note what changed.
+5. Collect receipts from your inbox into one sheet.
+
+## 3 rules
+1. Start with **one** job, not ten.
+2. Let it draft. **You** send, pay and delete.
+3. If it gets something wrong, fix the prompt, not just the answer.
+'''),
+]
