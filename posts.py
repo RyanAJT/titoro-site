@@ -3218,6 +3218,8 @@ My car is a [year, make, model].
 2. Can I turn off keyless entry, or put the key to sleep? Give me the exact steps from the owner's manual.
 3. Link the source for each answer. If you are not sure, say so and tell me what to ask the dealer.
 ```
+
+The car in the reel is a 3D model © 2024 Darmstadt Graphics Group, by Eric Chadwick, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 '''),
 dict(kw='QR', cat='basics', mins=4, plan='Free', reel=None, title='Make your own QR code for free (with your logo, and it never expires)', desc='Many free QR sites make codes that stop working when the trial ends. Here is how to make one that is yours forever, with a logo in the middle and level H backup.', get=['A prompt that builds you a private QR maker', 'Which backup level to pick', 'A 5-point check before you print'], tools=['claude'], related='LOGO', pack='Content Engine', body='''
 If you scanned the ripped code in the reel: yes, it worked. Here is why, and how to make your own.
@@ -3348,6 +3350,8 @@ Don't invent numbers I didn't give you.
 
 ## Don't want to be counted?
 Tap your photo in Google Maps, then **Turn on Incognito mode**. For your history, open **Your Timeline** in the same menu and turn it off.
+
+The car in the reel is a 3D model © 2024 Darmstadt Graphics Group, by Eric Chadwick, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 '''),
 dict(kw='PIXEL', cat='basics', mins=4, plan='Free', reel=None, title='See who tells Facebook about you, switch it off, or use it to sell', desc='A tiny dot on most shop websites reports your visit to Facebook. Here is the list of who reported you, the off switch, and how to set up the same dot for your own shop.', get=['The list of shops that reported you', 'How to switch it off in 1 minute', 'How to use the dot to sell'], tools=['claude'], related='PRIVACY', pack='Content Engine', body='''
 The dot is called the **Meta Pixel**. A shop adds it to its website. When you visit, it tells Facebook what you looked at, and the shop can show you that thing again.
