@@ -3169,45 +3169,45 @@ Some accounts also got **one free limit reset**. It takes your five-hour and wee
 **Use it at the right time.** Pressing it at 10% used wastes it. Work until you're close to your limit, then press it. If you have usage credits turned on, Claude may not offer the reset when you hit the limit, but the button is still in Settings > Usage.
 
 ## 10 big jobs to run while it counts half
-**1. Clean up a year of receipts**
+**1. Turn 20 receipts into one sheet**
 ```
-Here are my receipts from this year. Put them in one sheet: date, shop, category, amount. Total each category and flag anything that looks like a duplicate.
+Here are my receipts. Put them in one sheet: date, shop, category, amount. Total each category and flag anything that looks like a duplicate.
 ```
 **2. Plan 30 days of posts**
 ```
 Plan 30 days of Instagram posts for my [business]. My customers are [who]. For each day give me the hook, the idea and the call to action. No repeats.
 ```
-**3. Build a price-list page**
+**3. Build a price list page**
 ```
 Build me a clean one-page price list for my [business] that works on a phone. Here are my services and prices: [paste].
 ```
-**4. Check a contract**
+**4. Check a contract line by line**
 ```
 Read this contract line by line. List every date, fee and penalty, and explain anything unusual in plain words. Tell me what to ask a lawyer about.
 ```
-**5. Rewrite your whole FAQ**
+**5. Clean up a messy customer list**
 ```
-Here are 50 real customer messages. Find the 15 questions people ask most and write a short, friendly answer to each one.
+Clean this customer list. Fix the names, put phone numbers in one format, merge duplicates and mark rows with missing details. Give me the clean sheet and a short list of what you changed.
 ```
-**6. Turn one long video into a week of content**
+**6. Write a month of emails**
 ```
-Here's a transcript. Give me 5 short scripts, 2 carousels and 1 newsletter from it. Keep my way of talking.
+Write 4 weekly emails for my [business]. My customers are [who]. One useful tip, one short story and one clear offer in each. Under 150 words. Sound like me: [paste an email you wrote].
 ```
-**7. Compare suppliers**
+**7. Make a staff training guide**
+```
+Interview me with 15 questions, then write a simple training guide for a new person at my [business]. Use short steps and a checklist for the first week.
+```
+**8. Compare five suppliers**
 ```
 Research 5 suppliers for [product] that ship to [country]. Make a table with price, minimum order, delivery time and where you found it.
 ```
-**8. Write your staff handbook**
+**9. Turn a call into a to-do list**
 ```
-Interview me with 15 questions, then write a simple staff handbook for my [business].
+Here's the transcript of my call. Give me every task, who has to do it and the date. Then write the follow-up message I should send.
 ```
-**9. Build a small tool**
+**10. Build a simple booking form**
 ```
-Build me a quote calculator for my [service]. The customer picks options and sees the price. Make it work on a phone.
-```
-**10. Plan next year**
-```
-Here are my numbers for this year: [paste]. Tell me what worked, what didn't, and give me a one-page plan for the next 12 months.
+Build me a simple booking form page for my [business]. Ask for name, phone, service and preferred time. Make it work on a phone, and tell me the easiest way to receive the answers.
 ```
 
 Source: [Claude's holiday promotion page](https://support.claude.com/en/articles/19096155).
@@ -3227,19 +3227,19 @@ The trick is the detail. One pet, one food or one inside joke beats a long list.
 ```
 Make a tiny Christmas game for [name], where their [cat/dog] catches falling [favourite food]. It must work with a finger on a phone. Keep score. When they reach 10, show a card that says: "[your secret message]".
 ```
-**2. Our year on a map**
+**2. A quiz only they can win**
+```
+Make a 7-question quiz that only [name] could win. Here are the questions and answers, all about us: [paste]. Add a funny result at the end for each score.
+```
+**3. A digital scratch card**
+```
+Make a digital scratch card for [name]. They rub the silver part with a finger and it shows my gift: "[dinner on Friday, I booked it]". Add a little confetti when it's done.
+```
+**4. A map of places you went**
 ```
 Make a page for [name] with a simple illustrated map of the places we went this year: [list 5 places]. When they tap a place, show one line about it: [one line each].
 ```
-**3. The playlist story**
-```
-Make a page for [name] called "[title]". Show these 6 songs as cards: [song names and artists]. Under each one, add my note about why it's on the list: [your notes]. Don't include any lyrics.
-```
-**4. The family recipe quiz**
-```
-Make a 7-question quiz for my family about [grandma's cooking / our trips / our traditions]. Here are the questions and answers: [paste]. Add a funny result at the end for each score.
-```
-**5. The trip countdown**
+**5. A countdown to your trip**
 ```
 Make a countdown page for our trip to [place] on [date]. Show the days left in big numbers and a packing checklist they can tick.
 ```
@@ -3278,16 +3278,16 @@ It's on **Pro, Max and Ultra**. Free, Team and Enterprise don't have it yet. If 
 ## 10 things to make first
 Measure first. A cheap digital caliper helps a lot.
 
-1. `A phone stand that leans back 15 degrees, 80 mm wide, with a 22 mm hole for the charging cable.`
-2. `A clip that holds a [6] mm cable to the edge of a [25] mm thick desk.`
-3. `A replacement drawer knob, 35 mm wide, for a [4] mm screw.`
-4. `A shelf clip that matches this one. The peg is [5] mm wide and [8] mm long. [attach a photo with a ruler]`
-5. `A small box, 100 x 60 x 40 mm inside, with a lid that snaps shut.`
-6. `A wall hook for headphones with two holes for [4] mm screws.`
-7. `A divider for a drawer that is [300] mm wide and [60] mm high, with 4 sections.`
-8. `A stand for my business cards that holds 40 cards, with my shop name on the front: [name].`
-9. `A plant label with the word [basil], 100 mm tall, that pushes into soil.`
-10. `A bag clip, 90 mm long, that stays closed.`
+1. **Phone stand:** `A phone stand that leans back 15 degrees, 80 mm wide, with a 22 mm hole for the charging cable.`
+2. **Cable clip:** `A clip that holds a [6] mm cable to the edge of a [25] mm thick desk.`
+3. **Drawer divider:** `A divider for a drawer that is [300] mm wide and [60] mm high, with 4 sections.`
+4. **Wall hook:** `A wall hook for headphones with two holes for [4] mm screws.`
+5. **Bag clip:** `A bag clip, 90 mm long, that stays closed.`
+6. **Plant pot:** `A small plant pot, 90 mm wide and 80 mm tall, with drain holes and a matching saucer.`
+7. **Tap handle:** `A lever that slips over a stiff tap handle and makes it easier to turn. The handle is [40] mm wide. [attach a photo with a ruler]`
+8. **Pen holder:** `A pen holder with 3 sections, 100 mm tall, that won't tip over.`
+9. **Remote holder:** `A holder for 2 remotes that screws to the side of a sofa table. The remotes are [45] mm wide.`
+10. **Replacement knob:** `A replacement drawer knob, 35 mm wide, for a [4] mm screw.`
 
 ## Don't print these
 - Anything that holds a person, a child or something heavy overhead.
@@ -3373,18 +3373,19 @@ Setup asks: **"How do you want to power Hermes?"** Pick **"Free, start now"**. N
 - When you want more, you can sign in for more models, or connect your own key or subscription.
 
 ## 3 first jobs
-**1. A morning briefing**
-```
-Every weekday at 8 AM, give me a short briefing: today's weather in [city], 3 headlines about [my industry], and anything I asked you to remind me about.
-```
-**2. Tidy a folder**
+**1. Sort my downloads**
 ```
 Look in my Downloads folder. Group the files by type and month. Show me the plan first. Don't move or delete anything until I say yes.
 ```
-**3. Compare options**
+**2. Rename 200 photos**
 ```
-Research 5 [tools or suppliers] for [my need]. Make a table with price, main limits and links. Tell me which one you'd pick and why.
+Look at the photos in [folder]. Rename each one with the date and a short description, like 2026-12-24-beach-sunset. Show me the first 10 names before you change anything.
 ```
+**3. Sum up 20 PDFs**
+```
+Read every PDF in [folder]. Make one page with three lines for each file: what it is, the key number or date, and what I need to do about it.
+```
+Keep a copy of the folder the first time you try jobs 1 and 2.
 
 ## The setting to keep on
 Hermes can control your computer, but that's **off by default**. If you turn it on, go to **Settings > Machines > Your computer** and choose **Ask every time**. Then nothing happens on your screen without your OK.
@@ -3528,19 +3529,23 @@ ChatGPT Plus is **$20 a month**.
 3. Type in the box, or press **+** to add a file.
 
 ## Prompts to start with
-**Compare**
+**1. Fix my message**
 ```
-Search the web and compare 3 [invoice apps] for a tiny shop. Make a table: price, best feature, biggest problem, link.
+Rewrite this message so it's short, clear and friendly. Keep my meaning. Give me 2 versions: [paste].
 ```
-**Read a file**
+**2. Find me three suppliers**
 ```
-Read this file. List the 5 most important points and anything I should worry about.
+Search the web and find 3 suppliers for [product] that ship to [country]. Make a table: price, minimum order, delivery time, link.
 ```
-**Make an image**
+**3. Read this price list** (upload the file first)
+```
+Read this price list. Show me the 5 best deals, anything that went up, and anything that looks like a mistake.
+```
+**4. Make a product picture**
 ```
 Product photo of [two amber glass candles] on a plain peach background, soft window light, close up, no text.
 ```
-**Make a video:** upload the image, then
+**5. Make it move** (upload the picture first)
 ```
 Slow push in. The flames flicker gently. Nothing else moves. 5 seconds.
 ```
