@@ -3150,8 +3150,8 @@ Do not send anything. Leave every email as a draft for me to check.
 '''),
 dict(kw='DOUBLE', cat='basics', mins=5, plan='Claude Pro, Max, Ultra, Team or seat-based Enterprise', reel=None,
   title='Claude usage is doubled until 3 January: 10 big jobs to run now',
-  desc='From 21 December 2026 to 3 January 2027, eligible paid Claude plans count usage at half. Some accounts also got one free limit reset that expires on 24 December, Pacific time. How to check yours, and ten big jobs worth running.',
-  get=['Who gets the 2x usage and when it ends', 'Where to find the one-time reset', 'The best moment to press it', '10 big jobs to copy and paste'],
+  desc='From 21 December 2026 to 3 January 2027, eligible paid Claude plans count usage at half. Who gets it, when it ends, and ten big jobs worth running before it does.',
+  get=['Who gets the 2x usage and when it ends', 'How to check your usage', 'How to make the extra usage last', '10 big jobs to copy and paste'],
   tools=['claude'], related='LIMIT', pack=None,
   body='''## The short version
 - **When:** 21 December 2026 to **3 January 2027, 4 PM Pacific**.
@@ -3159,14 +3159,12 @@ dict(kw='DOUBLE', cat='basics', mins=5, plan='Claude Pro, Max, Ultra, Team or se
 - **Who:** Pro, Max, Ultra, Team and seat-based Enterprise, if the account or organization existed before 21 December (10 AM Pacific). Free plans aren't included.
 - **Not covered:** the API and usage credits.
 
-## The one-time reset (this part expires first)
-Some accounts also got **one free limit reset**. It takes your five-hour and weekly usage back to zero.
+## How to get the most out of it
+1. Open Claude and go to **Settings > Usage**. You'll see your five-hour limit and your weekly limit.
+2. Do the biggest job first, while both are fresh.
+3. Start a new chat for each job. Long chats use up more of your limit with every message.
 
-1. Open Claude and go to **Settings > Usage**.
-2. If you have a reset, it shows there. If you don't see one, your account didn't get one.
-3. It expires on **24 December 2026 at 11:59 PM Pacific**. That's **3:59 PM on 25 December in Kuala Lumpur and Singapore**.
-
-**Use it at the right time.** Pressing it at 10% used wastes it. Work until you're close to your limit, then press it. If you have usage credits turned on, Claude may not offer the reset when you hit the limit, but the button is still in Settings > Usage.
+Some accounts also got one free limit reset. It had to be used by 24 December 2026, 11:59 PM Pacific (3:59 PM on 25 December in Kuala Lumpur and Singapore).
 
 ## 10 big jobs to run while it counts half
 **1. Turn 20 receipts into one sheet**
