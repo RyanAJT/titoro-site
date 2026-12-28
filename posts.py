@@ -3473,6 +3473,106 @@ Tap **Add to Home Screen** on the finished widget, pick a size and confirm.
 
 Sources: [iPhone and iPad](https://support.claude.com/en/articles/18999074), [Android](https://support.claude.com/en/articles/18999073).
 '''),
+dict(kw='VOICE', cat='basics', mins=4, plan='Any personal Claude plan, Free included (beta)', reel=None,
+  title='Talk instead of typing: every Claude quick write key, and 10 things to say',
+  desc='Claude can now type what you say in almost any app. The setup, every key for Mac and Windows, 10 things to say, and the switch that saves your limit.',
+  get=['The 1-minute setup', 'Every key, Mac and Windows', '10 things to say', 'How to save your limit', 'Who should keep Wispr Flow'],
+  tools=['claude'], related='LIMIT', pack=None,
+  body='''## What it does
+You hold a key, talk, and let go. Claude types what you said, right where your cursor is, in almost any app. It's called **quick write**. It's in beta on **Free, Pro, Max and Ultra**. It isn't on Team or Enterprise yet.
+
+Wispr Flow Pro does the same job for **$15 a month** (or $144 a year).
+
+## Turn it on
+1. Update the **Claude desktop app**. You need version 19.28495.0 or later. It runs on macOS 14 or later, Windows, and Linux with X11.
+2. Open **Settings**, then **Desktop app**. In the older layout it's under **System**.
+3. Under **Quick write**, turn on **Dictate anywhere**.
+4. Read the note about what gets sent, then confirm.
+5. On a Mac, allow **Accessibility** and **Microphone** when it asks.
+
+## Every key
+**Mac**
+- **Type what I say:** hold Right Command
+- **Ask Claude to write it, by voice:** hold Right Command + Right Option
+- **Ask Claude to write it, by typing:** hold Right Option
+- **Cancel:** Esc
+
+**Windows and Linux**
+- **Type what I say:** hold Right Ctrl
+- **Ask Claude to write it, by voice:** hold Right Ctrl + Right Shift
+- **Ask Claude to write it, by typing:** hold Right Alt
+- **Cancel:** Esc
+
+You can change any of these in the same settings page.
+
+## 10 things to say
+**Hold the first key and just talk.** Claude takes out the "um" and "uh".
+
+**1. A quick reply**
+```
+Um, tell Sam the report's done, I'll, uh, send it tomorrow.
+```
+**2. A change of mind**
+```
+Let's meet at 3, actually, make it 4.
+```
+**3. A list**
+```
+Things to buy, printer paper, two black cartridges, and, oh, tape.
+```
+**4. A long email.** Click into the draft first, then talk for up to two minutes.
+```
+Hi Dana, thanks for the call today. Three things from my side. First...
+```
+**5. A note to yourself**
+```
+Idea for the shop. Free gift wrap in December. Ask Mia what it costs.
+```
+
+**Now hold both keys and tell Claude what you want.** Select some text first if you want it changed.
+
+**6. Reply for me** (select the message first)
+```
+Reply that Thursday works, and ask for the address.
+```
+**7. Make it shorter** (select your text)
+```
+Cut this to two sentences. Keep the price.
+```
+**8. Make it kinder** (select your text)
+```
+Say this in a friendlier way, but keep the deadline.
+```
+**9. Translate it** (select the text)
+```
+Put this in simple Spanish.
+```
+**10. Explain it** (select the text)
+```
+What does this mean in plain words?
+```
+
+## How to save your limit
+Tidied-up dictation and requests **count toward your Claude limit**. Plain dictation doesn't use Claude to tidy, so it's the light option.
+
+Running low? Go to **Settings > Desktop app > Quick write** and turn off **Clean up dictation**. Claude then types your exact words, "um" included. Turn it back on when your limit resets.
+
+## If nothing happens
+- Hold the key a little longer, and don't press anything else with it.
+- Check that Dictate anywhere is on and the microphone is allowed.
+- Not in your settings? Update the app. Work computers may have it switched off.
+- It won't type into terminals, password boxes or password managers. If there's no text box, your words go to the clipboard, so just paste.
+
+## What not to say out loud
+Your voice is sent to Claude while you hold the key, and that includes people talking near you. Don't say passwords, card numbers, or anything you promised to keep private.
+
+## Who should keep Wispr Flow
+- **You dictate on your phone.** Wispr Flow works on iPhone and Android. Quick write is for computers only.
+- **You dictate all day.** Your Claude limit covers everything else you do in Claude too.
+- **Your work account is on Team or Enterprise.** Quick write isn't there yet.
+
+Sources: [Claude help page](https://support.claude.com/en/articles/18981055) and [Wispr Flow pricing](https://wisprflow.ai/pricing), checked 28 December 2026.
+'''),
 dict(kw='TRANSLATE', cat='business', mins=4, plan='Claude Pro, Max or Ultra (beta)', reel=None,
   title='Talk to any customer with Claude live translation (plus a counter sign)',
   desc='Put one phone on the counter and Claude translates both sides out loud, in 50 languages. The setup, what to say first, and a sign to print.',
