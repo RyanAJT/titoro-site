@@ -3473,6 +3473,119 @@ Tap **Add to Home Screen** on the finished widget, pick a size and confirm.
 
 Sources: [iPhone and iPad](https://support.claude.com/en/articles/18999074), [Android](https://support.claude.com/en/articles/18999073).
 '''),
+dict(kw='EFFORT', cat='basics', mins=4, plan='Any Claude plan that shows Effort in the model menu', reel=None,
+  title='The Claude effort list: 15 everyday jobs, and the level for each',
+  desc='One setting next to the send button decides how hard Claude thinks, and how fast your limit goes. 15 everyday jobs and the level to pick for each.',
+  get=['15 jobs and their level', 'Where the setting is, on computer and phone', 'A prompt that sorts your own jobs', 'The other thing that eats your limit'],
+  tools=['claude'], related='LIMIT', pack=None,
+  body='''## Where the setting is
+**On a computer:** click the model name next to the send button, then **Effort**.
+
+**On your phone:** tap the message box, tap the model name, then **Effort** in the same list.
+
+The levels are **Low, Medium, High, Extra high and Max**. Some older models have fewer levels, or none. The one marked **Default** is what Claude picks for you.
+
+## What it changes
+Effort is how much work Claude puts in before it answers. Higher effort takes longer, and it uses up your limit faster. Lower effort is quicker and makes your limit last.
+
+You can change it in the middle of a chat. The next answer uses the new level.
+
+## The 15 jobs
+**Low: quick jobs**
+1. Reply to an email
+2. Write a caption
+3. Ask a quick question
+4. Fix spelling
+5. Translate a message
+
+**Medium: normal work**
+6. Sum up a meeting
+7. Draft a blog post
+8. Compare two products
+9. Plan a week of posts
+10. Clean up a sheet
+
+**High: a mistake would hurt**
+11. Check a contract
+12. Work out pricing
+13. Write a business plan
+14. Fix broken code
+
+**Extra high: rare**
+15. Research a big decision
+
+This is my own list, not an official one. Anthropic's advice is simpler: Low and Medium for routine jobs, High for the best balance of quality and speed.
+
+## Two rules that make it easy
+- **Start low, go up once.** If the answer misses something, raise the level and ask again. That beats running everything on High.
+- **Leave Max alone.** Try High first. Most days you won't need more.
+
+## Sort your own jobs
+```
+Here are the jobs I ask you to do most weeks:
+[paste your list]
+
+Sort them into Low, Medium and High effort.
+Low: quick and easy to check.
+Medium: normal writing and planning.
+High: a mistake would cost me money or time.
+Give me one line of reasoning for each.
+```
+
+## The other leak: connected apps
+Apps you connect to Claude, and its tools, use up your limit too. Turn off the ones a chat doesn't need. If you don't need fresh news or prices, tell Claude not to search the web.
+
+Then switch them back on when you need them. Nothing is lost.
+
+Sources: [Change the model and effort](https://support.claude.com/en/articles/8664678) and [How limits work](https://support.claude.com/en/articles/11647753), checked 31 December 2026.
+'''),
+dict(kw='GUESS', cat='basics', mins=4, plan='Any Claude plan', reel=None,
+  title='Stop Claude guessing: 2 lines to paste, and where to paste them',
+  desc='Claude sometimes fills a gap with a guess that looks real. Two short lines cut that way down. Copy them, and see exactly where they go.',
+  get=['Both lines, ready to paste', 'Where to paste them once', 'A way to check any answer', 'What to always check yourself'],
+  tools=['claude'], related='CONTEXT', pack=None,
+  body='''## Why it guesses
+Claude writes the answer that fits your question. When it doesn't have the fact, it can fill the gap with something that sounds right. It looks the same as a real answer, so you can't tell by reading it.
+
+Giving Claude permission to say "I don't know" is one of the fixes Anthropic itself recommends.
+
+## Line 1: for every chat
+```
+If you're not sure, say "I don't know". Don't fill the gap with a guess. Tell me what you'd need to be sure.
+```
+
+## Where to paste it, once
+1. Click your **initials** in the bottom left corner.
+2. Open **Settings**.
+3. Open **Your Claude**. In the older layout it's called **Account**.
+4. Find **Instructions**. In the older layout it's **Instructions for Claude**.
+5. Paste line 1.
+
+It now applies to all your conversations.
+
+## Line 2: when you give it a file
+```
+Quote the exact line from the file first, then answer. If there's no line that answers it, say so.
+```
+Paste this with the file. Say you ask how much notice your lease needs. You should get the sentence from the lease, then the number. **No quote? Don't trust the answer.**
+
+Then search the file for that quote. It takes five seconds, and it proves the line is really there.
+
+## Check an answer you already have
+```
+Look at your last answer. List every fact, number, name and date in it.
+Next to each one, write: sure, not sure, or guessed.
+```
+
+## What this won't fix
+Claude can still be wrong when it feels sure. These two lines cut the guessing down. They don't remove it. Always check these yourself:
+- **Money:** prices, tax, totals
+- **Contracts:** dates, notice periods, fees
+- **Health:** anything about medicine or symptoms
+- **Names, links and quotes** before you publish them
+
+Sources: [Reduce hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) and [Personal instructions](https://support.claude.com/en/articles/10185728), checked 31 December 2026.
+'''),
 dict(kw='HIRE', cat='business', mins=8, plan='All five skills are free. You need Claude Code (paid plan)', reel=None,
   title='Before you pay a designer: 5 free Claude skills, and what to type in each',
   desc='A website, a clean-up, a logo, a video and a 3D model. Five free Claude skills, the exact install line for each, and prompts you can copy for your own business.',
