@@ -3473,6 +3473,117 @@ Tap **Add to Home Screen** on the finished widget, pick a size and confirm.
 
 Sources: [iPhone and iPad](https://support.claude.com/en/articles/18999074), [Android](https://support.claude.com/en/articles/18999073).
 '''),
+dict(kw='HIRE', cat='business', mins=8, plan='All five skills are free. You need Claude Code (paid plan)', reel=None,
+  title='Before you pay a designer: 5 free Claude skills, and what to type in each',
+  desc='A website, a clean-up, a logo, a video and a 3D model. Five free Claude skills, the exact install line for each, and prompts you can copy for your own business.',
+  get=['All 5 links', 'The install line for each', 'Copy-paste prompts for your business', 'What each one is bad at', 'When to still pay a designer'],
+  tools=['claude'], related='SKILLS', pack=None,
+  body='''## What you need
+**Claude Code.** It comes with the paid Claude plans, and you can use it inside the Claude desktop app. The skills cost nothing on top.
+
+**Node.js**, a free install from nodejs.org. Most install lines below use it. Visualize needs version 24 or newer.
+
+A skill is a set of instructions Claude reads before it does a job. You install it once.
+
+## 1. Scrolltide: a website that moves as you scroll
+**Get it:** [github.com/scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)
+
+Type these two lines inside Claude Code:
+```
+/plugin marketplace add scrolltide/ai-studio-skill
+/plugin install ai-studio@scrolltide
+```
+This is the only one of the five that also explains how to add it to the **normal Claude app**: download the zip from its page, then go to **Customize**, **Skills**, **Upload a skill**. Code execution has to be on.
+
+**What to type:**
+```
+Build a one-page site for my shop. We are [name], we do [what you do], in [city].
+Colours: [two colours]. It should feel [playful / calm / expensive].
+Pick one scroll moment that fits what we sell, and tell me what it is before you build.
+The button should say [Book / Call / Order] and go to [link].
+```
+**Good to know:** twelve designs come free with it. The bigger library is paid, and you don't need it. You can use the free designs for your own site, but don't resell them as templates.
+
+## 2. Unslop: fix a site that looks like AI made it
+**Get it:** [github.com/heydamir/unslop](https://github.com/heydamir/unslop)
+
+Run this in your terminal, then start a new Claude Code session:
+```
+claude plugin install unslop --marketplace heydamir/unslop
+```
+**What to type:**
+```
+/unslop my landing page
+```
+Only have a link?
+```
+/unslop the hero of https://yoursite.com
+```
+It lists everything that looks AI-made, like purple gradients, glows, emoji labels and shouty words. Then it suggests a new direction and **waits for you** before it changes anything.
+
+**Good to know:** if it starts from just a link, it can show you the better version, but somebody still has to put it on your real site. It's made by Damir Sokolovsky ([@heydamir](https://github.com/heydamir/unslop)), licence CC BY 4.0: free for business use if you credit him.
+
+## 3. Antialgorithm: a logo that isn't the obvious one
+**Get it:** [github.com/mankidev/antialgorithm](https://github.com/mankidev/antialgorithm)
+```
+npx skills add mankidev/antialgorithm
+```
+Claude first names its most average idea. Then it moves away from it, for a reason that comes from your business.
+
+**What to type:**
+```
+Design a logo for [name], a [what you do]. Use antialgorithm.
+Tell me the average idea first, then show me 3 that move away from it.
+Save each one as an SVG, and show it small, like an app icon.
+```
+**Good to know:** it needs Python 3, which is free. Ask for a few rounds, because the first try isn't always the good one. Before you print a logo on anything, search that nobody near you uses something close to it.
+
+## 4. Explainer Video: a finished video from one topic
+**Get it:** [github.com/doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)
+```
+npx skills add doorlessai/explainer-video
+```
+It draws the video with code on your own computer, then adds a voice, captions and sound. There is no AI video bill.
+
+**What to type:**
+```
+Using explainer-video, make a 30-second 9:16 video that answers this customer question:
+"[the question people ask you most]"
+Simple words, narration and captions. Show me the script before you render.
+```
+**Good to know:** many of its styles are inspired by famous YouTube channels. Use your own colours and name, and never make people think that channel made it. Check every fact in the script, because the voice will say it with confidence either way.
+
+## 5. Visualize: a 3D model of what you sell
+**Get it:** [github.com/Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)
+```
+npx skills add Aaryan1524/Visualize -g -y
+```
+Start a new session after that.
+
+**What to type:**
+```
+/visualize explain how [your product] works, for a customer who has never seen one.
+Label the parts in plain words.
+```
+You get one file that opens in a browser, even offline. People can turn the model, move the sliders and hear it explained.
+
+**Good to know:** it's best for machines and devices with parts inside. Open it on a computer first, then check it on your phone. It's a teaching model, not an engineering drawing, so have someone who knows the product check it.
+
+## Which one first?
+- **No website yet:** Scrolltide
+- **A website you're embarrassed by:** Unslop
+- **A name but no logo:** Antialgorithm
+- **People keep asking the same question:** Explainer Video
+- **Something hard to explain:** Visualize
+
+Try **one** this week, on a real job.
+
+## When to still pay a designer
+Pay one when it has to be right the first time: packaging you'll print by the thousand, a full rebrand, or anything a lawyer has to check. These five are for getting started, and for the jobs you'd never have hired anyone to do.
+
+## Stay safe
+A skill can run commands on your computer. Install from the links above, not from a copy somebody sends you. Say no to any step you don't understand, and ask Claude what it does first.
+'''),
 dict(kw='VOICE', cat='basics', mins=4, plan='Any personal Claude plan, Free included (beta)', reel=None,
   title='Talk instead of typing: every Claude quick write key, and 10 things to say',
   desc='Claude can now type what you say in almost any app. The setup, every key for Mac and Windows, 10 things to say, and the switch that saves your limit.',
